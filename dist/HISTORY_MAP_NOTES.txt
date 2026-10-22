@@ -1,0 +1,35 @@
+历代地图来源与审核说明
+来源：https://github.com/aourednik/historical-basemaps
+固定来源提交：da7a4b735ecef70aebdc9c73e409d8a2500d50f3
+许可：GPL-3.0；完整 LICENSE 保存在应用根目录及源代码包；保留署名、许可和派生修改说明。
+数据定位：作者明确用于全球/大陆尺度，持续更新中，学术用途应与其他来源比对。
+字段：NAME 原始名称；SUBJECTO 上级/殖民权力或本区名称；PARTOF 文化区域关联；BORDERPRECISION 1=approximate，2=moderately precise，3=determined by international law。保留原字段；值3不等于该年份所有历史图元真实可靠。
+坐标：经度、纬度（EPSG:4326 / CRS84）。几何选择：与73–136°E、18–54°N矩形实际相交且具名的实体；保留原完整几何，不做按现代中国国界裁切。
+简化：Douglas–Peucker 0.018°，坐标四位小数；只用于全国显示。原始文件逐一与GitHub目录git blob SHA1核对，共23份，坐标范围及有限性通过。源文件年月与文件名逐一匹配。
+最终JSON：history-map-snapshots.json；18个年份metadata，只有600、800、1492候选含主要实体几何；其余仅metadata和错误说明。所有候选 defaultDisplay=false，默认自然地形。
+完整工作审核几何：history-map-snapshots-full-audit.json；全部原始下载 history-maps/*.geojson，只作为审计证据，不建议随站点包整体发布。
+不要把Great Khanate静默改名元、把Zhoa改名周、把700年的Sui改名唐，原始形状与年份错误不能靠改标签修正。
+建议呈现：标注“XX年主体概略参考”，淡透明填充/淡虚线边缘；绝不称精确国界或实际控制线。默认自然底图；仅相应政权适用年段且与快照相差不超过100年时可手动开启，并明确提示年份差；不插值，不当作事件当日疆域。
+自然河流、海岸和山地为现代物理参考；古今河道/湖泊/海岸迁移必须在故事证据中另行说明。
+逐年审核：
+-4000 withheld world_bc4000.geojson：中国大陆文化区域覆盖很不完整，仅有台湾等少数具名图元，不能据此画新石器中国全图。
+-2000 withheld world_bc2000.geojson：Xia 被当作有边界的政权多边形；夏代疆域和考古文化对应关系存在争议，不默认画夏疆域。；包含文化、语族与政权的混合分类，不是同一种政治单位。
+-1000 withheld world_bc1000.geojson：原始名称 Zhoa、Sinic 含义/拼写不明确，不能直接改名成西周或商。
+-400 withheld world_bc400.geojson：源数据只给 Zhou states 合并区域，不能表达齐楚燕韩赵魏秦。
+-200 withheld world_bc200.geojson：西汉主体年代与区域大致相容，但 Min-Yue 等邻接范围仍需专门核实；本轮不展示边界。
+100 withheld world_100.geojson：存在 NAME="1" 无有效语义的图元，西域等地范围未完成复核。
+300 withheld world_300.geojson：原始图元出现 Han Zhao（汉赵），与300年不相容，属于明显年代错误。
+400 withheld world_400.geojson：Jin 多边形含长安点；400年长安属后秦，不能当东晋疆域。
+600 overview-candidate world_600.geojson：只展示 Sui Empire 主体的大陆尺度示意，不展示全部邻接国家。；原始 BORDERPRECISION=1；不能表达中央直接控制强度、内部制度或逐年边界变动。
+800 overview-candidate world_800.geojson：只展示 Tang Empire 主体的概略分布，核心节点抽查未发现明显年代冲突。；唐代地方军镇与中央权力关系不能用单一着色推定；不展示吐蕃、回鹘等尚未复核的图元。；源数据将海南另列；此主体图元不是完整唐朝疆域。
+900 withheld world_900.geojson：唐末藩镇的不同控制关系被概括成单一面，东北及边缘区域未充分核实，不展示。
+1000 withheld world_1000.geojson：原始数据使用 Xixia、Nan Chao；西夏1038年建国、南诏已亡，不把标签静默改为西夏前身或大理。
+1100 withheld world_1100.geojson：宋、辽核心节点位置与名称大致相容，但 Xixia 原始范围向西至约85°E，西部边界需要另行核证；不展示宋辽夏全图。
+1279 withheld world_1279.geojson：Great Khanate 把元朝、高丽等不同政治关系概括到一个区域，并另列 Tibet；不能直接当元朝直接控制线。
+1300 withheld world_1300.geojson：Great Khanate 把元朝、高丽等不同政治关系概括到一个区域，并另列 Tibet；不能直接当元朝直接控制线。
+1492 overview-candidate world_1492.geojson：只展示 Ming Empire 主体的大陆势力概略，主要大陆节点归属抽查相容。；岛屿覆盖不完整（海南南部不在主体图元），不能称完整明疆域，不能将空白解读为无统治关系。；使用作者原始边界，不静默加入朝贡、羁縻或其他控制区域。
+1650 withheld world_1650.geojson：原始图元将 Hong Kong 单列且 BORDERPRECISION=3，与清初历史语境不合。；清、南明及地方势力在1650年的具体分布需要专门核验，不展示。
+1800 withheld world_1800.geojson：Qing Empire 只有大陆与海南两个polygon，缺台湾；Hong Kong 另列。不能把它当完整清朝疆域。；源数据 BORDERPRECISION=3 不代表这张历史图已达到精确边界水平；本轮不展示。
+未选额外文件：world_bc1500（Zhoa/Sinic不明）、world_500（Jin Empire陈旧标签）、world_700（Sui Empire陈旧标签）、world_1200（Liao陈旧标签）、world_1400（Great Khanate陈旧标签而非明）。
+原作者README：https://github.com/aourednik/historical-basemaps#readme
+字段定义与局限：https://github.com/aourednik/historical-basemaps#polygons 和 #conceptual-limitations-and-disputed-territories
