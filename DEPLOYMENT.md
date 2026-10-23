@@ -2,7 +2,7 @@
 
 - 网站：https://history.aitina.cn
 - 备用地址：https://shanhe-history-atlas.vercel.app
-- GitHub：https://github.com/tinanait/shanhe-history-atlas （私有）
+- GitHub：https://github.com/faustinahan/shanhe-history-atlas （私有）
 - Vercel 工作区：tinanait
 - Vercel 项目：shanhe-history-atlas
 - 项目设置：https://vercel.com/tinanait/shanhe-history-atlas
@@ -17,7 +17,7 @@ DNS 服务器仍为 DNSPod。新增 history 的 CNAME，目标为 Vercel 项目�
 
 ## 后续发布
 
-已获得仅此仓库的自动部署授权；当前等待浏览器登录仓库所属 GitHub 账号 tinanait 并安装 Vercel 应用，完成前仍可使用下面的手动发布方式。
+已获得仅此仓库的自动部署授权；仓库已转移至 faustinahan 且保持私有，当前等待明确确认 Vercel 官方应用具体权限并安装，完成前仍可使用下面的手动发布方式。
 
 手动发布命令：
 
