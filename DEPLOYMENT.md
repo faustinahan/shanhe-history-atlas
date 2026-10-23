@@ -17,7 +17,7 @@ DNS 服务器仍为 DNSPod。新增 history 的 CNAME，目标为 Vercel 项目�
 
 ## 后续发布
 
-已获得仅此仓库的自动部署授权；仓库已转移至 faustinahan 且保持私有，当前等待明确确认 Vercel 官方应用具体权限并安装，完成前仍可使用下面的手动发布方式。
+Vercel 已连接 faustinahan/shanhe-history-atlas。GitHub 官方 Vercel 应用仅获准访问这一个仓库；Vercel 的 GitHub 登录关联为 faustinahan。推送 main 分支将触发正式部署，其他分支可生成预览部署。
 
 手动发布命令：
 
