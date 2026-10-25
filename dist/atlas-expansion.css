@@ -71,3 +71,5 @@ svg .force-anchor{fill:#536a54;stroke:#fffef9;stroke-width:1;pointer-events:none
 
 .citation-location{display:block;font-size:10px;line-height:1.7;color:var(--muted);margin:3px 0 6px;font-weight:400}
 .evidence-review{padding:12px 14px;background:var(--paper);border-left:2px solid var(--green);font-size:11px;line-height:1.9;color:#596751;margin:0 0 16px}.evidence-review strong{display:block;color:var(--ink);font-weight:500;margin-bottom:4px}
+
+.event-audit{margin:0 0 16px;padding:10px 12px;background:var(--paper);border:1px solid var(--line);font-size:11px;line-height:1.9}.event-audit summary{min-height:44px;display:list-item;cursor:pointer;color:var(--green);font-size:11px;padding:10px 0}.event-audit p{margin:9px 0}.event-audit strong{font-weight:500}.event-audit a{overflow-wrap:anywhere}

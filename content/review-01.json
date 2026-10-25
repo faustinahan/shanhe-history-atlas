@@ -1,0 +1,1817 @@
+{
+  "reviewedAt": "2026-10-25",
+  "scope": "逐条核对主要年代、行动结果、图示节点和现有引用；解释性段落不等于古籍原话，古地确址和数字另列限制。",
+  "events": [
+    {
+      "id": "anc_zhoukoudian",
+      "status": "reviewed",
+      "findings": [
+        "机构说明支持主要活动期和选址背景；不能将骨骼与用火痕迹都当作无争议的人为活动。"
+      ],
+      "evidence": [
+        {
+          "name": "联合国教科文组织世界遗产中心：周口店北京人遗址",
+          "url": "https://whc.unesco.org/en/list/449/",
+          "locator": "Outstanding Universal Value / Brief synthesis；荷兰语简介的700,000–200,000年前年段",
+          "supports": "北京人活动、化石遗存、燕山与华北平原交接的自然环境",
+          "type": "institution"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "本条无军队或行军路线；地图是事件/遗址位置参照。",
+      "uncertainty": "约70万—20万年为概略年段，测年与用火解释仍可更新。"
+    },
+    {
+      "id": "anc_jiahu",
+      "status": "reviewed",
+      "findings": [
+        "补河南省文物考古研究院成果展说明：遗址约距今9000—7500年、聚落遗存、动植物遗骸与鹤骨笛；原先精确的公元前终止年不继续作为唯一方案。"
+      ],
+      "evidence": [
+        {
+          "name": "中国国家博物馆：远古遗响·贾湖骨笛",
+          "url": "https://www.chnmuseum.cn/portals/0/web/duben/101oyrgsgcaxtyi6e7eyh4w.html?neixin=3",
+          "locator": "“远古遗响”简介：文物名称、时代、材质与发现地点",
+          "supports": "贾湖出土鹤骨笛、裴李岗文化归属与音乐研究价值",
+          "type": "institution"
+        },
+        {
+          "name": "河南省文物考古研究院：河南考古成果展（二）·贾湖遗址",
+          "url": "https://www.hnswwkgyjy.cn/NewsView.php?News_ID=740",
+          "locator": "“02 / 贾湖遗址”首段及“骨笛”段（资料来源蓝万里，审核魏兴涛）",
+          "supports": "遗址年代约距今9000—7500年，聚落性质、动植物遗骸及鹤尺骨笛",
+          "type": "institution"
+        }
+      ],
+      "changes": {
+        "dateLabel": "距今约9000—7500年（考古年代范围）"
+      },
+      "routeAssessment": "本条无军队或行军路线；地图是事件/遗址位置参照。",
+      "uncertainty": "不同测年研究的范围有别；时间线以前7000年附近作展示入口，不表示该年建村。器物可以提供音乐实践证据，具体仪式用途仍属解释。"
+    },
+    {
+      "id": "anc_hemudu",
+      "status": "reviewed",
+      "findings": [
+        "稻作、干栏建筑及多种生业材料与展览相符。"
+      ],
+      "evidence": [
+        {
+          "name": "中国国家博物馆：远古江南·海陆山河",
+          "url": "https://www.chnmuseum.cn/portals/0/web/zt/202311hmdwh/",
+          "locator": "展览前言第1—2段及“炭化稻谷”“骨耜”“梁头榫”展项",
+          "supports": "距今六七千年的干栏建筑、人工栽培稻和丰富动植物遗存",
+          "type": "institution"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "本条无军队或行军路线；地图是事件/遗址位置参照。",
+      "uncertainty": "前5000—前3300年为河姆渡文化约年；所核前言未逐期列出终止年代。"
+    },
+    {
+      "id": "anc_banpo",
+      "status": "reviewed",
+      "findings": [
+        "补半坡博物馆本馆简介，年代改为已阅材料支持的“距今约六千多年前”，不再显示未由现引材料核准的前4800—前3900年精确起讫；聚落、建筑、制陶与葬俗有机构及藏品说明。"
+      ],
+      "evidence": [
+        {
+          "name": "中国国家博物馆：人面鱼纹彩陶盆",
+          "url": "https://www.chnmuseum.cn/zp/zpml/kgfjp/202008/t20200824_247218.shtml",
+          "locator": "藏品说明第2—3段：河谷阶地、农业定居与儿童瓮棺盖",
+          "supports": "半坡聚落环境、生业与人面鱼纹陶盆的葬具用途及多种象征解释",
+          "type": "institution"
+        },
+        {
+          "name": "西安半坡博物馆：半坡简介",
+          "url": "https://www.banpomuseum.com.cn/index.php?a=lists&c=index&catid=11&m=content",
+          "locator": "“半坡简介”第1段及第4—5段：距今六千多年前、考古遗迹与陶窑说明",
+          "supports": "仰韶文化半坡聚落的近似年代、生存环境、建筑、生产和埋葬遗存",
+          "type": "institution"
+        }
+      ],
+      "changes": {
+        "dateLabel": "距今约六千多年前（仰韶文化半坡聚落）"
+      },
+      "routeAssessment": "本条无军队或行军路线；地图是事件/遗址位置参照。",
+      "uncertainty": "遗址分期与考古文化类型的年代范围并不完全相同；时间线以前4800年附近作约年入口，不表示精确建村年或完整起讫。图腾、巫师等象征含义仍非定论。"
+    },
+    {
+      "id": "anc_liangzhu",
+      "status": "reviewed",
+      "findings": [
+        "年代与主要考古事实一致；权力运作与文化衰落因果保留解释边界。"
+      ],
+      "evidence": [
+        {
+          "name": "联合国教科文组织世界遗产中心：良渚古城遗址",
+          "url": "https://whc.unesco.org/en/list/1592/",
+          "locator": "简介；Outstanding Universal Value / Brief synthesis",
+          "supports": "约前3300—前2300年、稻作、城址、水利系统和等级墓葬",
+          "type": "institution"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "本条无军队或行军路线；地图是事件/遗址位置参照。",
+      "uncertainty": "水利效益和政治组织的细部属于考古解释；不以单次洪水说明全部衰落。"
+    },
+    {
+      "id": "anc_taosi",
+      "status": "reviewed",
+      "findings": [
+        "所核作者明确区分用水、水控和观念；网站不直接认定尧舜都城，表述较审慎。"
+      ],
+      "evidence": [
+        {
+          "name": "中国社会科学网：陶寺遗址的水资源利用和水控制",
+          "url": "https://www.cssn.cn/lsx/lsx_kgx/202210/t20221024_5552696.shtml",
+          "locator": "何驽《陶寺遗址的水资源利用和水控制》摘要、“一 陶寺早期城址的水资源利用与水控制”及分期段",
+          "supports": "城址分区、汾河支流水资源、早中晚三期及排水导洪设施",
+          "type": "research"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "本条无军队或行军路线；地图是事件/遗址位置参照。",
+      "uncertainty": "不同测年方案有差异；破坏主体与动机不能只凭地层确定。"
+    },
+    {
+      "id": "anc_erlitou",
+      "status": "reviewed",
+      "findings": [
+        "补良渚博物院刊载许宏专访，说明约距今3700—3500年的近似框架；另核许宏2018年公开讲述采用1750—1530 BC区间。保留这一测年方案并明确它不是唯一定年，避免把约年当作精确建城、废弃之年。"
+      ],
+      "evidence": [
+        {
+          "name": "中国社会科学网：青铜时代王朝文明的初霁",
+          "url": "https://www.cssn.cn/kgxc/kgxc_kgsb/202207/t20220728_5431488.shtml",
+          "locator": "许宏《青铜时代王朝文明的初霁》道路、宫城和围垣作坊区各段",
+          "supports": "道路网、宫城、中轴线宫室、铸铜和绿松石专业作坊",
+          "type": "research"
+        },
+        {
+          "name": "良渚博物院：以二里头为坐标探究早期中国文明——访许宏",
+          "url": "https://www.lzmuseum.cn/MeiTiBaoDao/2022183778185.html",
+          "locator": "“二里头考古：深度整合多学科研究”首问的约距今3700—3500年，及许宏谈道路、宫城与夏文化识别的答问",
+          "supports": "二里头文化的近似时代框架、道路宫城与专业作坊，以及与夏王朝不可简单对应的研究边界",
+          "type": "institution"
+        },
+        {
+          "name": "许宏公开讲述：青铜催生中国（三联生活周刊，2018）",
+          "url": "https://www.lifeweek.com.cn/h5/article/detail?artId=42328",
+          "locator": "“青铜催生中国”首段：二里头文化（1750BC～1530BC）遗存及青铜礼容器；文/陈赛，讲述者为时任二里头考古队队长许宏",
+          "supports": "现行前1750—前1530年区间确为研究者使用的一种测年方案，不等于所有研究的共同定论",
+          "type": "research"
+        }
+      ],
+      "changes": {
+        "dateLabel": "约公元前1750—前1530年（一种测年方案，年代有别说）"
+      },
+      "routeAssessment": "本条无军队或行军路线；地图是事件/遗址位置参照。",
+      "uncertainty": "具体绝对年代方案有差异；时间线以前1750年作约年参照，不表示该年建城。二里头与传世夏商王朝的对应仍属研究讨论。"
+    },
+    {
+      "id": "anc_yinxu",
+      "status": "reviewed",
+      "findings": [
+        "主要年代、遗迹和甲骨文作用可由机构说明支持；不把占卜内容视为全体社会的完整记录。"
+      ],
+      "evidence": [
+        {
+          "name": "联合国教科文组织世界遗产中心：殷墟",
+          "url": "https://whc.unesco.org/en/list/1114/",
+          "locator": "简介第1—3段；Outstanding Universal Value / Brief synthesis",
+          "supports": "商代晚期约前1300—前1046年、宫庙与王陵、甲骨文字",
+          "type": "institution"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "本条无军队或行军路线；地图是事件/遗址位置参照。",
+      "uncertainty": "甲骨文记录有王室选择性，具体制度解释须对照出土语境。"
+    },
+    {
+      "id": "anc_sanxingdui",
+      "status": "reviewed",
+      "findings": [
+        "原文强调坑、器物与考古文化年代不完全等同；网站约前1200年宜视为青铜文明展示锚点。"
+      ],
+      "evidence": [
+        {
+          "name": "中国社会科学网：中国青铜时代的三星堆",
+          "url": "https://www.cssn.cn/lsx/202303/t20230303_5601035.shtml",
+          "locator": "施劲松《中国青铜时代的三星堆》摘要及“一、祭祀器物坑与三星堆文化的年代”",
+          "supports": "成都平原区域中心、八坑与殷墟晚期关系、器物和坑年代的区别",
+          "type": "research"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "三星堆（今四川广汉）—殷墟（今河南安阳）：现为战略或制度联系，不作同一部队行军证据",
+      "uncertainty": "祭祀坑年代与性质仍有分歧，不能以单一年份囊括整个遗址。"
+    },
+    {
+      "id": "anc_muye",
+      "status": "reviewed",
+      "findings": [
+        "会战与联合力量可证；关中至牧野仅为东征方向，非逐段军路。"
+      ],
+      "evidence": [
+        {
+          "name": "《史记·周本纪》",
+          "url": "https://zh.wikisource.org/wiki/史記/卷004",
+          "locator": "卷004·周武王：二月甲子昧爽至牧野誓师、殷军败亡段",
+          "supports": "武王至牧野会战、商核心政权败亡、周联军",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "丰镐（今西安西南一带）—牧野（今河南新乡一带，概略）：仅可按相关节点与总体方向阅读；所核文献不支持连续古道和逐日位置",
+      "uncertainty": "前1046年为常用年代方案，商周绝对纪年与兵力数字均保留讨论。"
+    },
+    {
+      "id": "anc_x_zhou_east_campaign",
+      "status": "reviewed",
+      "findings": [
+        "洛邑建置与东征不等于周军在洛邑驻军的直接证据，撤去未经核定的洛邑周军标记。"
+      ],
+      "evidence": [
+        {
+          "name": "《史记·周本纪》",
+          "url": "https://zh.wikisource.org/wiki/史記/卷004",
+          "locator": "卷004·周成王：周公摄政、伐武庚管叔、“三年而毕定”、封卫宋与营洛邑段",
+          "supports": "继承危机、东方战争及战后封建安排",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "forces": []
+      },
+      "routeAssessment": "丰镐（今陕西西安西南，概略）—洛邑／洛阳（今河南洛阳，历代城址有别）—临淄（今山东淄博临淄）：现为战略或制度联系，不作同一部队行军证据",
+      "uncertainty": "史籍为后世编纂；对话、数字和精细战术不视为原始现场记录。"
+    },
+    {
+      "id": "anc_x_gonghe",
+      "status": "reviewed",
+      "findings": [
+        "原文明记周召二相行政；应用同时保留共伯和解释差异。"
+      ],
+      "evidence": [
+        {
+          "name": "《史记·周本纪》",
+          "url": "https://zh.wikisource.org/wiki/史記/卷004",
+          "locator": "卷004·周厉王、周宣王：厉王出奔与二相共和段",
+          "supports": "王权危机与共和行政的传世叙述",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "本条无军队或行军路线；地图是事件/遗址位置参照。",
+      "uncertainty": "前841年为通行连续纪年锚点；共和的实际组织机制仍有不同解释。"
+    },
+    {
+      "id": "anc_zhou-east",
+      "status": "reviewed",
+      "findings": [
+        "东迁主线有据；王室迁徙线已与军队路线区分。"
+      ],
+      "evidence": [
+        {
+          "name": "《史记·周本纪》",
+          "url": "https://zh.wikisource.org/wiki/史記/卷004",
+          "locator": "卷004·周幽王结尾、周平王开篇：共立平王、“东迁于雒邑”段",
+          "supports": "王室危机、东迁洛邑与诸侯强并弱",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "丰镐（今西安西南一带）—洛阳（古城址范围随时期变化）：现为战略或制度联系，不作同一部队行军证据",
+      "uncertainty": "前770年为传统纪年，幽王故事的文学层次与东迁过程仍需出土材料对读。"
+    },
+    {
+      "id": "anc_x_shaoling",
+      "status": "reviewed",
+      "findings": [
+        "楚方在郢都的军队标记没有该段直接支持；保留召陵的盟军相关节点，移除虚推驻军。"
+      ],
+      "evidence": [
+        {
+          "name": "《史记·齐太公世家》",
+          "url": "https://zh.wikisource.org/wiki/史記/卷032",
+          "locator": "卷032·齐桓公三十年：伐蔡、次陉、退次召陵与屈完盟段",
+          "supports": "齐及诸侯军伐蔡后与楚交涉，并于召陵会盟",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "forces": [
+          {
+            "name": "诸侯联军",
+            "place": "anc_x_shaoling",
+            "note": "本事件相关部队的节点级标示；不是完整驻军、每日行军位置或兵力复原。"
+          }
+        ]
+      },
+      "routeAssessment": "临淄（今山东淄博临淄）—召陵（今河南漯河东，概略）：仅可按相关节点与总体方向阅读；所核文献不支持连续古道和逐日位置",
+      "uncertainty": "史籍为后世编纂；对话、数字和精细战术不视为原始现场记录。"
+    },
+    {
+      "id": "anc_x_kuiqiu",
+      "status": "reviewed",
+      "findings": [
+        "会盟主要叙述可证；不把礼仪承认解释成全体诸侯永久服从。"
+      ],
+      "evidence": [
+        {
+          "name": "《史记·齐太公世家》",
+          "url": "https://zh.wikisource.org/wiki/史記/卷032",
+          "locator": "卷032·齐桓公三十五年夏、秋会葵丘及周使赐胙段",
+          "supports": "葵丘会盟、周王使者参与、诸侯关系并不稳定",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "本条无军队或行军路线；地图是事件/遗址位置参照。",
+      "uncertainty": "葵丘确址有考证差异，现有豫东区域参照不作精密地理定位。"
+    },
+    {
+      "id": "anc_x_chengpu",
+      "status": "reviewed",
+      "findings": [
+        "主要会战、盟军与后果可核对；首都—战场—临淄的连线是战略联系，不充作行军轨迹。"
+      ],
+      "evidence": [
+        {
+          "name": "《史记·晋世家》",
+          "url": "https://zh.wikisource.org/wiki/史記/卷039",
+          "locator": "卷039·晋文公五年：楚救曹卫、晋退三舍、四月城濮战与践土段",
+          "supports": "晋楚交战、齐秦宋相关力量与晋的政治收益",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "绛（今山西翼城一带，古城址有讨论）—城濮（今河南濮城一带，位置有讨论）—临淄（今山东淄博临淄）：现为战略或制度联系，不作同一部队行军证据",
+      "uncertainty": "史籍为后世编纂；对话、数字和精细战术不视为原始现场记录。"
+    },
+    {
+      "id": "anc_x_xiao",
+      "status": "reviewed",
+      "findings": [
+        "前627年不应以尚未成为秦都的咸阳作出发参照；改雍背景点，并把可证的灭滑后返程至崤列为军事节点。"
+      ],
+      "evidence": [
+        {
+          "name": "《史记·晋世家》",
+          "url": "https://zh.wikisource.org/wiki/史記/卷039",
+          "locator": "卷039·晋襄公元年：秦袭郑不成、灭滑、晋军败秦于崤段；另核《秦本纪》穆公三十三年",
+          "supports": "秦军远袭、返程被晋军截击与秦将被俘",
+          "type": "primary"
+        },
+        {
+          "name": "《史记》卷005·秦本纪",
+          "url": "https://zh.wikisource.org/wiki/史記/卷005",
+          "locator": "秦德公元年初居雍；秦穆公三十三年东行过周北门、至滑、返而败于崤段",
+          "supports": "雍的时代背景与返程节点，避免咸阳时代错置",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "places": [
+          "anc_x_xiaoshan",
+          "anc_audit_yong",
+          "anc_x_luoyi",
+          "anc_audit_hua"
+        ],
+        "routes": [
+          {
+            "keys": [
+              "anc_audit_hua",
+              "anc_x_xiaoshan"
+            ],
+            "type": "military",
+            "label": "秦军灭滑后返程至崤遇晋军截击的相关节点；非精确返程古道"
+          }
+        ]
+      },
+      "routeAssessment": "已删除咸阳出发锚点；雍仅示当时政治中心。新线只连接《秦本纪》《晋世家》可核的滑国与崤地，不画具体设伏位置。",
+      "uncertainty": "史籍为后世编纂；对话、数字和精细战术不视为原始现场记录。"
+    },
+    {
+      "id": "anc_x_bi",
+      "status": "reviewed",
+      "findings": [
+        "文献支持战区与渡河行动，但未证明郢城是这一支军队出发点；郢—邲线降为战略联系。"
+      ],
+      "evidence": [
+        {
+          "name": "《史记·晋世家》",
+          "url": "https://zh.wikisource.org/wiki/史記/卷039",
+          "locator": "卷039·晋景公三年：救郑至河、先縠主渡、楚晋大战与争渡段",
+          "supports": "晋军渡河及败退、楚晋郑关系与指挥分歧",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "routes": [
+          {
+            "keys": [
+              "anc_x_ying",
+              "anc_x_bi"
+            ],
+            "type": "policy",
+            "label": "楚政治中心与邲战区的战略联系；不表示军队从郢城出发的实证路线"
+          }
+        ]
+      },
+      "routeAssessment": "郢都纪南城（今湖北荆州北）—邲（今河南郑州北一带，概略）：仅可按相关节点与总体方向阅读；所核文献不支持连续古道和逐日位置",
+      "uncertainty": "史籍为后世编纂；对话、数字和精细战术不视为原始现场记录。"
+    },
+    {
+      "id": "anc_x_yanling",
+      "status": "reviewed",
+      "findings": [
+        "主要战果可证；战略连线已不声称同一军队经过晋楚都城。"
+      ],
+      "evidence": [
+        {
+          "name": "《史记·晋世家》",
+          "url": "https://zh.wikisource.org/wiki/史記/卷039",
+          "locator": "卷039·晋厉公六年：伐郑、五月度河、癸巳楚败鄢陵段",
+          "supports": "晋楚因郑交战、楚王受伤、战后诸侯关系",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "绛（今山西翼城一带，古城址有讨论）—鄢陵战场（今河南鄢陵一带，概略）—郢都纪南城（今湖北荆州北）：现为战略或制度联系，不作同一部队行军证据",
+      "uncertainty": "史籍为后世编纂；对话、数字和精细战术不视为原始现场记录。"
+    },
+    {
+      "id": "anc_confucius",
+      "status": "reviewed",
+      "findings": [
+        "约前551—前479年与传统生平框架相符；地图未补造逐日游历。"
+      ],
+      "evidence": [
+        {
+          "name": "《史记·孔子世家》",
+          "url": "https://zh.wikisource.org/wiki/史記/卷047",
+          "locator": "卷047开篇生鲁昌平乡陬邑、鲁襄公二十二年生段；鲁哀公十六年卒段",
+          "supports": "传统生平纪年、鲁地背景和游历讲学主线",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "本条无军队或行军路线；地图是事件/遗址位置参照。",
+      "uncertainty": "生平由后出文本整合，出生年及个别周游时序仍有异说。"
+    },
+    {
+      "id": "anc_x_wu_ying",
+      "status": "reviewed",
+      "findings": [
+        "取郢与持久占领已作区分；吴楚首都间线只应读作总体方向，非完整路线。"
+      ],
+      "evidence": [
+        {
+          "name": "《史记·吴太伯世家》",
+          "url": "https://zh.wikisource.org/wiki/史記/卷031",
+          "locator": "卷031·吴王阖庐九年：与唐蔡西伐楚、至汉水、五战至郢；十年秦越行动与还吴段",
+          "supports": "联军入郢、楚王逃亡、后续撤军与政权恢复",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "姑苏（今江苏苏州）—郢都纪南城（今湖北荆州北）：仅可按相关节点与总体方向阅读；所核文献不支持连续古道和逐日位置",
+      "uncertainty": "史籍为后世编纂；对话、数字和精细战术不视为原始现场记录。"
+    },
+    {
+      "id": "anc_x_yue_end_wu",
+      "status": "reviewed",
+      "findings": [
+        "主要进程可证；会稽至吴都只示攻势方向，不复原包围圈。"
+      ],
+      "evidence": [
+        {
+          "name": "《史记·越王勾践世家》",
+          "url": "https://zh.wikisource.org/wiki/史記/卷041",
+          "locator": "卷041·勾践二十一年与后四年：越复伐吴、围三年、夫差败亡段",
+          "supports": "多年恢复与交战后吴亡、勾践后续政治活动",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "会稽（今浙江绍兴）—姑苏（今江苏苏州）：仅可按相关节点与总体方向阅读；所核文献不支持连续古道和逐日位置",
+      "uncertainty": "前473年为通行归年；卧薪等故事的文本层次不能全部视为同时代记录。"
+    },
+    {
+      "id": "anc_threejin",
+      "status": "reviewed",
+      "findings": [
+        "名分变化与更早的实际分权已区分，未把前403年说成三家突然成立。"
+      ],
+      "evidence": [
+        {
+          "name": "《资治通鉴》卷一：三家列为诸侯",
+          "url": "https://zh.wikisource.org/wiki/資治通鑑/卷001",
+          "locator": "卷001·周威烈王二十三年（前403）第一条：初命魏斯、赵籍、韩虔为诸侯",
+          "supports": "周王授诸侯名分的纪年",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "本条无军队或行军路线；地图是事件/遗址位置参照。",
+      "uncertainty": "史籍为后世编纂；对话、数字和精细战术不视为原始现场记录。"
+    },
+    {
+      "id": "anc_x_wei_daliang",
+      "status": "reviewed",
+      "findings": [
+        "现页称前364年“通常纪年”过强；改为前364年说作时间线参照，提示前361、前339等异说，避免借单篇研究裁定争论。"
+      ],
+      "evidence": [
+        {
+          "name": "《史记·魏世家》",
+          "url": "https://zh.wikisource.org/wiki/史記/卷044",
+          "locator": "卷044·魏惠王三十一年徙治大梁段；并参人大清史研究所转载《魏国徙都大梁年代考》列举四说",
+          "supports": "迁都主线与传世文献纪年差异",
+          "type": "primary"
+        },
+        {
+          "name": "中国人民大学清史研究所：魏国徙都大梁年代考",
+          "url": "https://iqh.ruc.edu.cn/old/zglsdlyj/lsdl_lzjj/xszm/455a5e7166854a7187066f3c335b364c.htm",
+          "locator": "开篇四种纪年说与各自史籍依据；结尾的前361年论证",
+          "supports": "存在不同纪年及现代研究取舍，不能仅引《魏世家》证明前364年",
+          "type": "research"
+        }
+      ],
+      "changes": {
+        "dateLabel": "魏惠王时（前364年说作时间线参照；年代有异说）",
+        "action": "魏惠王时期政治中心迁至大梁，具体城邑建设是持续过程。地图以河东至大梁的中心转移作示意，不能将一条迁移线理解为同时掌握沿线所有城邑，或把现代开封城界当成战国都城。 迁都时间有不同考证：前364年说与前361年说均见研究，《史记·魏世家》另系于惠王三十一年，本站不将某一年写成无争议定年。"
+      },
+      "routeAssessment": "安邑（今山西夏县附近）—大梁／汴州（今河南开封，城址随时期变化）：现为战略或制度联系，不作同一部队行军证据",
+      "uncertainty": "迁都年代有前364、前361、前341、前339等说，文本纪年系统不同。"
+    },
+    {
+      "id": "anc_shangyang",
+      "status": "reviewed",
+      "findings": [
+        "正文已区分规范与执行，亦注明纪年有异说；主要措施与传记相符。"
+      ],
+      "evidence": [
+        {
+          "name": "《史记·商君列传》",
+          "url": "https://zh.wikisource.org/wiki/史記/卷068",
+          "locator": "卷068·商君列传：孝公用鞅、什伍连坐与军功爵段；后文迁都咸阳、县制与统一度量段",
+          "supports": "多年推行的改革措施，而非一次同时完成",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "本条无军队或行军路线；地图是事件/遗址位置参照。",
+      "uncertainty": "前356年是常用改革起点之一，诸措施分期与秦本纪纪年应分别核对。"
+    },
+    {
+      "id": "anc_x_guiling",
+      "status": "reviewed",
+      "findings": [
+        "主要战争进程相符；不将传记中的救围时序当作跨文献无争议定论。"
+      ],
+      "evidence": [
+        {
+          "name": "《史记·孙子吴起列传》",
+          "url": "https://zh.wikisource.org/wiki/史記/卷065",
+          "locator": "卷065·孙膑段：魏伐赵、田忌走大梁、魏去邯郸而战桂陵段",
+          "supports": "援赵、威胁大梁、桂陵胜魏的传记线索",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "临淄（今山东淄博临淄）—大梁／汴州（今河南开封，城址随时期变化）—桂陵（今山东菏泽东北，概略）：现为战略或制度联系，不作同一部队行军证据",
+      "uncertainty": "桂陵确址、魏取邯郸与交还的时序有考证问题；现为区域节点。"
+    },
+    {
+      "id": "anc_x_maling",
+      "status": "reviewed",
+      "findings": [
+        "正文将减灶等细节标为传记叙述，未据此复原阵图。"
+      ],
+      "evidence": [
+        {
+          "name": "《史记·孙子吴起列传》",
+          "url": "https://zh.wikisource.org/wiki/史記/卷065",
+          "locator": "卷065·孙膑段：桂陵后十三岁，魏赵攻韩、齐直走大梁、马陵伏击及庞涓自刎段",
+          "supports": "马陵齐胜魏、庞涓死与减灶故事的文本出处",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "临淄（今山东淄博临淄）—大梁／汴州（今河南开封，城址随时期变化）—马陵战区（今山东西部，确址有争议）：现为战略或制度联系，不作同一部队行军证据",
+      "uncertainty": "前341年为通常纪年，古战场确址与各文本时序尚有研究差异。"
+    },
+    {
+      "id": "anc_qin-shu",
+      "status": "reviewed",
+      "findings": [
+        "原引《秦本纪》没有葭萌的具体通行记载，且不能单独证明军队进入今成都点位；原折线改作关中、葭萌与成都地区的空间联系，撤去成都秦军标记。"
+      ],
+      "evidence": [
+        {
+          "name": "《史记·秦本纪》",
+          "url": "https://zh.wikisource.org/wiki/史記/卷005",
+          "locator": "卷005·秦惠文王后元九年：司马错伐蜀、灭之段",
+          "supports": "前316年秦军伐蜀并兼并的主线",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "routes": [
+          {
+            "keys": [
+              "anc_xianyang",
+              "anc_jiameng",
+              "anc_chengdu"
+            ],
+            "type": "policy",
+            "label": "关中、蜀北通道与成都平原的战略联系；所核本纪未给出完整进军道路"
+          }
+        ],
+        "forces": []
+      },
+      "routeAssessment": "葭萌—成都仅为跨山交通和政治中心参照；未用《秦本纪》的伐蜀一句来证明具体军路或成都驻军。",
+      "uncertainty": "史籍为后世编纂；对话、数字和精细战术不视为原始现场记录。"
+    },
+    {
+      "id": "anc_x_yique",
+      "status": "reviewed",
+      "findings": [
+        "战果主线可证；巨大斩首数字没有直接变成精确兵力图。"
+      ],
+      "evidence": [
+        {
+          "name": "《史记·白起王翦列传》",
+          "url": "https://zh.wikisource.org/wiki/史記/卷073",
+          "locator": "卷073·白起开篇：昭王十四年攻韩魏于伊阙段",
+          "supports": "白起败韩魏联军、虏公孙喜及后续升迁",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "咸阳（今陕西咸阳东北，概略）—洛邑／洛阳（今河南洛阳，历代城址有别）—伊阙（今河南洛阳龙门一带）：现为战略或制度联系，不作同一部队行军证据",
+      "uncertainty": "韩魏双方兵力与具体战场阵位不复原；史籍斩首数不作现代统计。"
+    },
+    {
+      "id": "anc_x_yan_qi",
+      "status": "reviewed",
+      "findings": [
+        "临淄和即墨有明确文本依据；蓟城到临淄的军事箭头未证明实际出发点，改为战略联系。"
+      ],
+      "evidence": [
+        {
+          "name": "《史记·乐毅列传》",
+          "url": "https://zh.wikisource.org/wiki/史記/卷080",
+          "locator": "卷080·乐毅列传：合从伐齐、破济西、燕军独追至临淄及莒即墨未下段",
+          "supports": "联军伐齐、燕军入临淄、齐抵抗据点",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "routes": [
+          {
+            "keys": [
+              "anc_x_jicheng",
+              "anc_x_linzi"
+            ],
+            "type": "policy",
+            "label": "燕政治中心与齐都的战略联系；不将蓟城当作文献已证的单一军队出发点"
+          }
+        ]
+      },
+      "routeAssessment": "蓟城／幽州（今北京西南城区，概略）—临淄（今山东淄博临淄）：仅可按相关节点与总体方向阅读；所核文献不支持连续古道和逐日位置",
+      "uncertainty": "史籍为后世编纂；对话、数字和精细战术不视为原始现场记录。"
+    },
+    {
+      "id": "anc_x_tiandan",
+      "status": "reviewed",
+      "findings": [
+        "反攻方向有据；将原来放在临淄的燕军相关标记改到文献明确的即墨战区。"
+      ],
+      "evidence": [
+        {
+          "name": "《史记·田单列传》",
+          "url": "https://zh.wikisource.org/wiki/史記/卷082",
+          "locator": "卷082·田单列传：骑劫代乐毅、围即墨、田单反攻、迎襄王入临淄段",
+          "supports": "即墨抗燕、燕军在即墨败、齐恢复并回到临淄",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "forces": [
+          {
+            "name": "齐军",
+            "place": "anc_x_jimo",
+            "note": "本事件相关部队的节点级标示；不是完整驻军、每日行军位置或兵力复原。"
+          },
+          {
+            "name": "燕军",
+            "place": "anc_x_jimo",
+            "note": "《田单列传》记燕军围即墨，并在即墨附近被击败；不是临淄驻军复原"
+          }
+        ]
+      },
+      "routeAssessment": "战国即墨（今山东平度东南，概略）—临淄（今山东淄博临淄）：仅可按相关节点与总体方向阅读；所核文献不支持连续古道和逐日位置",
+      "uncertainty": "火牛阵细节属于传世叙事；前279年为常用归年，不能据之定出战当日营阵。"
+    },
+    {
+      "id": "anc_x_qin_ying",
+      "status": "reviewed",
+      "findings": [
+        "秦楚战区有据；应用未将咸阳、南阳、江汉战略线解释为白起逐日实际路径。"
+      ],
+      "evidence": [
+        {
+          "name": "《史记·白起王翦列传》",
+          "url": "https://zh.wikisource.org/wiki/史記/卷073",
+          "locator": "卷073·白起：攻楚拔鄢邓、其明年拔郢、楚王东走徙陈段",
+          "supports": "郢都失守与楚政治中心东移",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "咸阳（今陕西咸阳东北，概略）—宛／南阳（今河南南阳）—郢都纪南城（今湖北荆州北）：现为战略或制度联系，不作同一部队行军证据",
+      "uncertainty": "史籍为后世编纂；对话、数字和精细战术不视为原始现场记录。"
+    },
+    {
+      "id": "anc_changping",
+      "status": "reviewed",
+      "findings": [
+        "主要过程可证；杀俘及兵力数已保留文献层面的限制，未虚构阵列。"
+      ],
+      "evidence": [
+        {
+          "name": "《史记·白起王翦列传》",
+          "url": "https://zh.wikisource.org/wiki/史記/卷073",
+          "locator": "卷073·昭王四十七年：赵军长平、换将、秦分兵绝赵后及粮道、围困段",
+          "supports": "秦赵在长平作战、包围与粮道中断的文本依据",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "军队只在文献所涉战区定位，不表示阵形、营地或完整兵力。",
+      "uncertainty": "换将动因与具体战术细节要辨别传记叙事；古战区为概略区域。"
+    },
+    {
+      "id": "anc_x_handan_siege",
+      "status": "reviewed",
+      "findings": [
+        "前259—前257年跨年战争的概括与主要线索相符；秦都—赵都—魏都仅战略联系。"
+      ],
+      "evidence": [
+        {
+          "name": "《史记·白起王翦列传》",
+          "url": "https://zh.wikisource.org/wiki/史記/卷073",
+          "locator": "卷073·昭王四十八至五十年：王陵与王龁攻邯郸、楚魏援军及秦军失利段",
+          "supports": "围城跨年、赵守城及楚魏救援",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "咸阳（今陕西咸阳东北，概略）—邯郸（今河北邯郸）—大梁／汴州（今河南开封，城址随时期变化）：现为战略或制度联系，不作同一部队行军证据",
+      "uncertainty": "秦历岁首与年内条目不能直接等同公历月份；不把围城部署固定为某一日。"
+    },
+    {
+      "id": "anc_dujiangyan",
+      "status": "reviewed",
+      "findings": [
+        "日期为约年而非精确开工日；今日工程不全归李冰，表述与遗产说明一致。"
+      ],
+      "evidence": [
+        {
+          "name": "联合国教科文组织世界遗产中心：青城山与都江堰",
+          "url": "https://whc.unesco.org/en/list/1001/",
+          "locator": "Outstanding Universal Value / Brief synthesis：around 256 BC、后世改扩建与分水排沙段",
+          "supports": "约前256年、秦代早期工程、历代改扩建和成都平原灌溉",
+          "type": "institution"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "都江堰（今四川都江堰）—成都（今四川成都）：仅可按相关节点与总体方向阅读；所核文献不支持连续古道和逐日位置",
+      "uncertainty": "细部构筑物的始建和重修年代各异，引水线不是完整秦代渠网。"
+    },
+    {
+      "id": "anc_x_fei",
+      "status": "reviewed",
+      "findings": [
+        "原传记仅称宜安，补赵世家肥下条，避免把肥地名称无依据地归给卷081。"
+      ],
+      "evidence": [
+        {
+          "name": "《史记·廉颇蔺相如列传》",
+          "url": "https://zh.wikisource.org/wiki/史記/卷081",
+          "locator": "卷081·附李牧：击秦军于宜安段；并补卷043·赵幽缪王三年“与战肥下”条",
+          "supports": "李牧在宜安—肥下区域击退秦军及封武安君",
+          "type": "primary"
+        },
+        {
+          "name": "《史记》卷043·赵世家",
+          "url": "https://zh.wikisource.org/wiki/史記/卷043",
+          "locator": "赵幽缪王三年：秦攻赤丽、宜安，李牧战肥下却之",
+          "supports": "前233年与肥下地名、李牧战果",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "邯郸（今河北邯郸）—肥之战区域（今河北藁城附近，概略）：现为战略或制度联系，不作同一部队行军证据",
+      "uncertainty": "肥下与宜安具体范围、古城位置仍为区域考证。"
+    },
+    {
+      "id": "anc_x_han_fall",
+      "status": "reviewed",
+      "findings": [
+        "主线与纪年相符；咸阳—新郑未经本文证明为同一部队完整路线，改为秦中心与韩都战略联系。"
+      ],
+      "evidence": [
+        {
+          "name": "《史记·秦始皇本纪》",
+          "url": "https://zh.wikisource.org/wiki/史記/卷006",
+          "locator": "卷006·秦王政十七年：内史腾攻韩、得韩王安、置颍川郡条",
+          "supports": "韩王安被俘与秦兼并韩国",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "routes": [
+          {
+            "keys": [
+              "anc_x_xianyang",
+              "anc_x_xinzheng"
+            ],
+            "type": "policy",
+            "label": "秦政治中心与韩都新郑的战略联系；所核本纪未记具体出兵道路"
+          }
+        ]
+      },
+      "routeAssessment": "咸阳（今陕西咸阳东北，概略）—新郑（今河南新郑）：仅可按相关节点与总体方向阅读；所核文献不支持连续古道和逐日位置",
+      "uncertainty": "史籍为后世编纂；对话、数字和精细战术不视为原始现场记录。"
+    },
+    {
+      "id": "anc_x_zhao_fall",
+      "status": "reviewed",
+      "findings": [
+        "用可核对的井陉与邯郸阶段节点替换未经证明的咸阳出发点，并明确各路不可合成一支军队。"
+      ],
+      "evidence": [
+        {
+          "name": "《史记·秦始皇本纪》",
+          "url": "https://zh.wikisource.org/wiki/史記/卷006",
+          "locator": "卷006·秦王政十八至十九年：王翦下井陉、端和围邯郸、得赵王、赵嘉之代条",
+          "supports": "多路攻赵、邯郸失守与赵嘉在代延续",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "places": [
+          "anc_x_handan",
+          "anc_x_xianyang",
+          "anc_x_dai",
+          "anc_x_jingxing"
+        ],
+        "routes": [
+          {
+            "keys": [
+              "anc_x_jingxing",
+              "anc_x_handan"
+            ],
+            "type": "military",
+            "label": "前229—前228年攻赵阶段的井陉—邯郸相关节点；不表示王翦与杨端和各路为同一支队伍"
+          }
+        ]
+      },
+      "routeAssessment": "咸阳（今陕西咸阳东北，概略）—邯郸（今河北邯郸）：仅可按相关节点与总体方向阅读；所核文献不支持连续古道和逐日位置",
+      "uncertainty": "史籍为后世编纂；对话、数字和精细战术不视为原始现场记录。"
+    },
+    {
+      "id": "anc_x_yan_capital",
+      "status": "reviewed",
+      "findings": [
+        "邯郸至蓟不是该段明确军路；改为前227—前226年易水战区至蓟的阶段联系，避免将各年压为当日路线。"
+      ],
+      "evidence": [
+        {
+          "name": "《史记·秦始皇本纪》",
+          "url": "https://zh.wikisource.org/wiki/史記/卷006",
+          "locator": "卷006·秦王政二十至二十一年：破燕于易水之西、破太子军、取燕蓟城条",
+          "supports": "攻燕的易水战与取蓟、燕王退辽东",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "places": [
+          "anc_x_jicheng",
+          "anc_x_handan",
+          "anc_x_liucheng",
+          "anc_audit_yishui"
+        ],
+        "routes": [
+          {
+            "keys": [
+              "anc_audit_yishui",
+              "anc_x_jicheng"
+            ],
+            "type": "military",
+            "label": "前227—前226年秦攻燕：易水战区—蓟的分阶段节点，非当日行军或连续古道"
+          }
+        ]
+      },
+      "routeAssessment": "邯郸（今河北邯郸）—蓟城／幽州（今北京西南城区，概略）：仅可按相关节点与总体方向阅读；所核文献不支持连续古道和逐日位置",
+      "uncertainty": "史籍为后世编纂；对话、数字和精细战术不视为原始现场记录。"
+    },
+    {
+      "id": "anc_x_wei_fall",
+      "status": "reviewed",
+      "findings": [
+        "水攻主线可证；洛邑并非本段可证的出发地，原箭头改为中原与魏都战略联系。"
+      ],
+      "evidence": [
+        {
+          "name": "《史记·秦始皇本纪》",
+          "url": "https://zh.wikisource.org/wiki/史記/卷006",
+          "locator": "卷006·秦王政二十二年：王贲攻魏，引河沟灌大梁条",
+          "supports": "大梁水攻、魏王投降与秦取魏地",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "routes": [
+          {
+            "keys": [
+              "anc_x_luoyi",
+              "anc_x_daliang"
+            ],
+            "type": "policy",
+            "label": "中原与大梁的战略联系；不将洛邑当作王贲已证出发点"
+          }
+        ]
+      },
+      "routeAssessment": "洛邑／洛阳（今河南洛阳，历代城址有别）—大梁／汴州（今河南开封，城址随时期变化）：仅可按相关节点与总体方向阅读；所核文献不支持连续古道和逐日位置",
+      "uncertainty": "史籍为后世编纂；对话、数字和精细战术不视为原始现场记录。"
+    },
+    {
+      "id": "anc_x_chu_fall",
+      "status": "reviewed",
+      "findings": [
+        "主要进程可证；咸阳至寿春的连线没有足够逐段路径支持，改战略联系，并保留秦末楚战记载的年代差异。"
+      ],
+      "evidence": [
+        {
+          "name": "《史记·白起王翦列传》",
+          "url": "https://zh.wikisource.org/wiki/史記/卷073",
+          "locator": "卷073·王翦段：李信攻楚失败、王翦出征、秦楚相持与追击；并参卷006秦王政二十三至二十四年",
+          "supports": "李信败后再用王翦、攻楚及后续平定",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "routes": [
+          {
+            "keys": [
+              "anc_x_xianyang",
+              "anc_x_shouchun"
+            ],
+            "type": "policy",
+            "label": "秦政治中心与楚都寿春的战略联系；战事跨年前后，非完整军路"
+          }
+        ]
+      },
+      "routeAssessment": "咸阳（今陕西咸阳东北，概略）—寿春（今安徽寿县）：仅可按相关节点与总体方向阅读；所核文献不支持连续古道和逐日位置",
+      "uncertainty": "《秦始皇本纪》与《白起王翦列传》《蒙恬列传》的虏楚王、项燕败亡先后有异；前223年作常用锚点，不表示全部战事同年完成。"
+    },
+    {
+      "id": "anc_qin-unify",
+      "status": "reviewed",
+      "findings": [
+        "前221年的主要节点可证；制度有前期基础并逐步落实的限定应保留。"
+      ],
+      "evidence": [
+        {
+          "name": "《史记·秦始皇本纪》",
+          "url": "https://zh.wikisource.org/wiki/史記/卷006",
+          "locator": "卷006·秦王政二十六年：王贲从燕南攻齐、议皇帝号、郡县及统一标准段",
+          "supports": "灭齐、帝号、郡县与统一措施",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "本条无军队或行军路线；地图是事件/遗址位置参照。",
+      "uncertainty": "史籍中的“天下大定”是政治宣称，不等于各地都已均匀直接控制。"
+    },
+    {
+      "id": "anc_x_qin_north",
+      "status": "reviewed",
+      "findings": [
+        "原主点名“五原郡”是汉代行政名，改以河南地的区域参照；咸阳不作为已证军队出发地。"
+      ],
+      "evidence": [
+        {
+          "name": "《史记·秦始皇本纪》",
+          "url": "https://zh.wikisource.org/wiki/史記/卷006",
+          "locator": "卷006·始皇三十二、三十三年：蒙恬北击、略取河南地及渡河取高阙阳山；卷088蒙恬收河南、居上郡段",
+          "supports": "前215年起的河南地战争与后续边防经营",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "place": "anc_audit_henan",
+        "places": [
+          "anc_audit_henan",
+          "anc_x_xianyang",
+          "anc_x_yunzhong"
+        ],
+        "routes": [
+          {
+            "keys": [
+              "anc_x_xianyang",
+              "anc_audit_henan"
+            ],
+            "type": "policy",
+            "label": "秦政治中心与河南地经营的战略联系；不证明军队从咸阳城直接出发"
+          }
+        ],
+        "forces": [
+          {
+            "name": "秦北边军",
+            "place": "anc_audit_henan",
+            "note": "据北击与收河南记载作战区参照，不以汉代五原郡名标秦代驻地"
+          }
+        ]
+      },
+      "routeAssessment": "咸阳（今陕西咸阳东北，概略）—五原郡相关区域（今内蒙古包头附近，概略）：仅可按相关节点与总体方向阅读；所核文献不支持连续古道和逐日位置",
+      "uncertainty": "河南地范围、城障分期与古地名对应仍有考证，不绘秦代五原郡。"
+    },
+    {
+      "id": "anc_lingqu",
+      "status": "reviewed",
+      "findings": [
+        "前214年与水系、运输用途可由机构简介核对；后世船闸和现代保存状态不能全部上溯秦代。"
+      ],
+      "evidence": [
+        {
+          "name": "联合国教科文组织：考察灵渠和灵渠博物院",
+          "url": "https://www.unesco.org/zh/articles/lianheguojiaokewenzuzhizhuhuadaibiaoxiazehanjiaoshouyixingkaochalingquhelingqubowuyuanbingyuhaizimen",
+          "locator": "UNESCO新闻“灵渠简介”：前214年完工、湘江漓江连通与运粮段；卷006始皇三十三年略陆梁置郡条",
+          "supports": "传统完工纪年、跨流域水运与岭南扩展背景",
+          "type": "institution"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "临湘／长沙（今湖南长沙）—灵渠（今广西兴安）—桂林地区（概略）：仅可按相关节点与总体方向阅读；所核文献不支持连续古道和逐日位置；桂林地区（概略）—番禺（今广州一带）：现为战略或制度联系，不作同一部队行军证据",
+      "uncertainty": "完工年为传统纪年；长沙—灵渠—桂林线为运输区域联系，不证明单支军队沿此全程行进。"
+    },
+    {
+      "id": "anc_x_qin_burning",
+      "status": "reviewed",
+      "findings": [
+        "原文有范围与例外，应用未说全部古籍同时消失；主线可证。"
+      ],
+      "evidence": [
+        {
+          "name": "《史记·秦始皇本纪》",
+          "url": "https://zh.wikisource.org/wiki/史記/卷006",
+          "locator": "卷006·始皇三十四年：淳于越议、李斯请焚民间书及医药卜筮种树例外段",
+          "supports": "焚书令及部分例外",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "本条无军队或行军路线；地图是事件/遗址位置参照。",
+      "uncertainty": "禁令实际执行程度、书籍损失和后世传抄需要不同证据，不从法令文字直接推全国结果。"
+    },
+    {
+      "id": "anc_dazexiang",
+      "status": "reviewed",
+      "findings": [
+        "大泽乡至陈的方向有连续叙事支持；正文已把“失期皆斩”限定为传世记载。"
+      ],
+      "evidence": [
+        {
+          "name": "《史记·陈涉世家》",
+          "url": "https://zh.wikisource.org/wiki/史記/卷048",
+          "locator": "卷048开篇：二世元年七月屯大泽乡、起事、攻蕲并至陈、称张楚段",
+          "supports": "前209年起事与向陈扩展",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "大泽乡（今安徽宿州埇桥）—陈（今河南淮阳）：仅可按相关节点与总体方向阅读；所核文献不支持连续古道和逐日位置",
+      "uncertainty": "出土秦律的具体条款未在本次引用内逐条重校；不据此反推所有徭役迟到的刑罚。"
+    },
+    {
+      "id": "anc_x_julu",
+      "status": "reviewed",
+      "findings": [
+        "主要事实可证；邯郸—巨鹿现为战略联系，未误作楚军自邯郸进军。"
+      ],
+      "evidence": [
+        {
+          "name": "《史记·项羽本纪》",
+          "url": "https://zh.wikisource.org/wiki/史記/卷007",
+          "locator": "卷007·章邯破项梁后围巨鹿、宋义驻安阳、项羽渡河破王离及后续章邯降段",
+          "supports": "巨鹿围攻与救援、切断甬道及后续政治危机",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "邯郸（今河北邯郸）—巨鹿战区（今河北平乡一带，概略）：现为战略或制度联系，不作同一部队行军证据",
+      "uncertainty": "巨鹿主要战事传统归前207年；秦历岁首和阶段划分需区别，破釜沉舟为传世叙事。"
+    },
+    {
+      "id": "anc_x_pengcheng",
+      "status": "reviewed",
+      "findings": [
+        "原来只有洛阳—彭城战略线，新增文献明确的胡陵、萧、彭城回击阶段节点；不照录夸张参战和死亡数。"
+      ],
+      "evidence": [
+        {
+          "name": "《史记·项羽本纪》",
+          "url": "https://zh.wikisource.org/wiki/史記/卷007",
+          "locator": "卷007·汉二年春：汉军入彭城；项羽自鲁出胡陵、西从萧、晨击彭城段",
+          "supports": "汉军入彭城、项羽回师及汉方溃败",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "places": [
+          "anc_x_pengcheng",
+          "anc_x_luoyi",
+          "anc_audit_huling",
+          "anc_audit_xiao"
+        ],
+        "routes": [
+          {
+            "keys": [
+              "anc_x_luoyi",
+              "anc_x_pengcheng"
+            ],
+            "type": "policy",
+            "label": "本事件相关区域的战略联系示意（无行军方向含义，非逐日轨迹）"
+          },
+          {
+            "keys": [
+              "anc_audit_huling",
+              "anc_audit_xiao",
+              "anc_x_pengcheng"
+            ],
+            "type": "military",
+            "label": "项羽回击彭城的胡陵—萧—彭城节点，据《项羽本纪》；非逐日轨迹"
+          }
+        ]
+      },
+      "routeAssessment": "洛邑／洛阳（今河南洛阳，历代城址有别）—彭城（今江苏徐州）：现为战略或制度联系，不作同一部队行军证据",
+      "uncertainty": "史籍为后世编纂；对话、数字和精细战术不视为原始现场记录。"
+    },
+    {
+      "id": "anc_x_jingxing",
+      "status": "reviewed",
+      "findings": [
+        "井陉战区与进攻方向明确；晋阳和邯郸仅战略背景，不能当此次部队必须经过的两个军路点。"
+      ],
+      "evidence": [
+        {
+          "name": "《史记·淮阴侯列传》",
+          "url": "https://zh.wikisource.org/wiki/史記/卷092",
+          "locator": "卷092·淮阴侯列传：与张耳东下井陉、李左车论粮道、出井陉口破赵段",
+          "supports": "韩信东下井陉与赵军在井陉口交战、赵军败",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "晋阳（今山西太原西南）—井陉口（今河北井陉，概略）—邯郸（今河北邯郸）：现为战略或制度联系，不作同一部队行军证据",
+      "uncertainty": "背水阵细节来自传记，水名、阵位与兵力仍不作精密复原。"
+    },
+    {
+      "id": "anc_han-establish",
+      "status": "reviewed",
+      "findings": [
+        "旧补给线用长安城作楚汉战争后方偏于时代错置，改关中区域；线仍为补给联系而非一条有记录的运输古道。"
+      ],
+      "evidence": [
+        {
+          "name": "《史记·高祖本纪》",
+          "url": "https://zh.wikisource.org/wiki/史記/卷008",
+          "locator": "卷008·汉四年至五年：追至固陵、诸侯会垓下、称帝与入都关中段；彭城败后关中兵出段",
+          "supports": "垓下决胜、联盟土地诉求、称帝与关中后方",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "places": [
+          "anc_gaixia",
+          "anc_xianyang",
+          "anc_luoyang",
+          "anc_audit_guanzhong"
+        ],
+        "routes": [
+          {
+            "keys": [
+              "anc_audit_guanzhong",
+              "anc_luoyang",
+              "anc_gaixia"
+            ],
+            "type": "supply",
+            "label": "关中后方与中原战区的供给联系；非一条完整运输古道"
+          }
+        ]
+      },
+      "routeAssessment": "长安（今陕西西安；历代城址有别）—洛阳（古城址范围随时期变化）—垓下（今安徽固镇一带）：仅可按相关节点与总体方向阅读；所核文献不支持连续古道和逐日位置",
+      "uncertainty": "垓下与定都相隔阶段；长安城市及宫殿建设有后续过程。"
+    },
+    {
+      "id": "anc_x_baideng",
+      "status": "reviewed",
+      "findings": [
+        "晋阳—平城—白登的相关战区可证；现线为战略背景，未画虚构包围圈。"
+      ],
+      "evidence": [
+        {
+          "name": "《史记·匈奴列传》",
+          "url": "https://zh.wikisource.org/wiki/史記/卷110",
+          "locator": "卷110·汉初韩王信降匈奴后：攻晋阳、高帝至平城、围白登七日及和亲段",
+          "supports": "刘邦北征、白登被围与随后政策调整",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "长安（今陕西西安，历代城址有别）—晋阳（今山西太原西南）—白登（今山西大同东北一带，概略）：现为战略或制度联系，不作同一部队行军证据",
+      "uncertainty": "兵数、马色阵列和阏氏脱围细节不作实景复原；和亲与战备不是单一路径。"
+    },
+    {
+      "id": "anc_x_lvhou",
+      "status": "reviewed",
+      "findings": [
+        "前187年称制入口有据，正文未把掌权只限于该年，也未复述性别化道德评价作事实。"
+      ],
+      "evidence": [
+        {
+          "name": "《史记·吕太后本纪》",
+          "url": "https://zh.wikisource.org/wiki/史記/卷009",
+          "locator": "卷009·孝惠七年崩、少帝元年号令出太后、太后称制和诸吕封王段",
+          "supports": "吕后在惠帝后期和少帝时期权力扩大、正式称制与吕氏封王",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "本条无军队或行军路线；地图是事件/遗址位置参照。",
+      "uncertainty": "史籍为后世编纂；对话、数字和精细战术不视为原始现场记录。"
+    },
+    {
+      "id": "anc_wenjing",
+      "status": "reviewed",
+      "findings": [
+        "主要概括有据；文景为跨年综合，不是一日政策包。"
+      ],
+      "evidence": [
+        {
+          "name": "《史记·孝文本纪》",
+          "url": "https://zh.wikisource.org/wiki/史記/卷010",
+          "locator": "卷010·文帝十三年除肉刑、后元政策与篇末节俭无增益段；景帝元年追述文帝政绩段",
+          "supports": "节省支出、减刑、惠民措施与文帝政策形象",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "本条无军队或行军路线；地图是事件/遗址位置参照。",
+      "uncertainty": "本纪对文帝有褒扬取向；景帝具体税率和所有地区的恢复程度不能只凭此卷断定。"
+    },
+    {
+      "id": "anc_x_seven_states",
+      "status": "reviewed",
+      "findings": [
+        "把汉梁国都误作开封大梁是地理错配；改睢阳。周亚夫相关军队从彭城移至昌邑南；吴楚军改梁战区，扬州标注改汉代广陵。"
+      ],
+      "evidence": [
+        {
+          "name": "《史记·吴王濞列传》",
+          "url": "https://zh.wikisource.org/wiki/史記/卷106",
+          "locator": "卷106·吴王濞列传：周亚夫壁昌邑南、绝吴饷道、吴楚攻梁壁与会下邑段",
+          "supports": "吴楚攻梁、周亚夫驻昌邑南并断粮、七国战争失败",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "place": "anc_audit_suiyang",
+        "places": [
+          "anc_audit_suiyang",
+          "anc_x_pengcheng",
+          "anc_audit_guangling",
+          "anc_audit_changyi"
+        ],
+        "routes": [
+          {
+            "keys": [
+              "anc_audit_guangling",
+              "anc_x_pengcheng",
+              "anc_audit_suiyang"
+            ],
+            "type": "policy",
+            "label": "吴国、楚国与汉梁国睢阳的战略联系；不是各国军队合并后的单一路线"
+          },
+          {
+            "keys": [
+              "anc_audit_changyi",
+              "anc_audit_suiyang"
+            ],
+            "type": "policy",
+            "label": "周亚夫昌邑南驻军与梁国战区的配合关系，非周亚夫进军救梁路线"
+          }
+        ],
+        "forces": [
+          {
+            "name": "周亚夫所部",
+            "place": "anc_audit_changyi",
+            "note": "据《吴王濞列传》壁昌邑南；不画营垒边界"
+          },
+          {
+            "name": "吴楚军相关战区",
+            "place": "anc_audit_suiyang",
+            "note": "据攻梁壁记载，以睢阳相关战区概略标示，不代表固定营地"
+          }
+        ]
+      },
+      "routeAssessment": "大梁／汴州（今河南开封，城址随时期变化）—彭城（今江苏徐州）—扬州（今江苏扬州）：现为战略或制度联系，不作同一部队行军证据",
+      "uncertainty": "七国不等于一支统一沿线行进军队，图示只用吴楚与梁、昌邑相关战区。"
+    },
+    {
+      "id": "anc_zhangqian",
+      "status": "reviewed",
+      "findings": [
+        "陇西出发方向有直接文本；未把后来河西城镇全部当首使亲历驿站。"
+      ],
+      "evidence": [
+        {
+          "name": "《史记·大宛列传》",
+          "url": "https://zh.wikisource.org/wiki/史記/卷123",
+          "locator": "卷123·张骞开篇：建元中奉命、与堂邑父出陇西、留匈奴十余年、历大宛月氏大夏与归汉段",
+          "supports": "求盟、扣留、脱归与地理信息积累",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "长安（今陕西西安；历代城址有别）—陇西地区（今甘肃东南，概略）：现为战略或制度联系，不作同一部队行军证据",
+      "uncertainty": "前138年为常见起始归年，现卷“去十三岁”的计年与约前126归国须保留约数，不据此推逐年轨迹。"
+    },
+    {
+      "id": "anc_x_tuen",
+      "status": "reviewed",
+      "findings": [
+        "政策动机与渐进机制可证；制度联系线不当作分封国界。"
+      ],
+      "evidence": [
+        {
+          "name": "《汉书·主父偃传》",
+          "url": "https://zh.wikisource.org/wiki/漢書/卷064上",
+          "locator": "卷064上·主父偃：令诸侯得推恩分子弟、实分其国段",
+          "supports": "建议利用分封子弟逐渐分散王国力量",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "长安（今陕西西安，历代城址有别）—彭城（今江苏徐州）—临淄（今山东淄博临淄）：现为战略或制度联系，不作同一部队行军证据",
+      "uncertainty": "前127年通常纪年需要结合《武帝纪》的元朔二年条；传记段本身未精确列日月。"
+    },
+    {
+      "id": "anc_x_shuofang",
+      "status": "reviewed",
+      "findings": [
+        "主要经营事实可证；五原、灵武等现有节点仅战略区域，不能以之证明某支军队的行进次序。"
+      ],
+      "evidence": [
+        {
+          "name": "《史记·匈奴列传》",
+          "url": "https://zh.wikisource.org/wiki/史記/卷110",
+          "locator": "卷110·元朔二年：卫青出云中以西至陇西、取河南地、筑朔方与修秦塞段；卷064上主父偃议朔方段",
+          "supports": "前127年河南地战争和朔方城塞、移民经营",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "长安（今陕西西安，历代城址有别）—灵武（今宁夏灵武一带，概略）—五原郡相关区域（今内蒙古包头附近，概略）：现为战略或制度联系，不作同一部队行军证据",
+      "uncertainty": "朔方郡治与边塞不同阶段的确址尚需专门地理研究，当前保留区域示意。"
+    },
+    {
+      "id": "anc_hexi",
+      "status": "reviewed",
+      "findings": [
+        "旧陇西—武威—张掖单线把不同出击混为沿走廊直进；改春季陇西—焉支、夏季北地—居延—祁连两路，后续屯戍另作供给联系。"
+      ],
+      "evidence": [
+        {
+          "name": "《史记·匈奴列传》",
+          "url": "https://zh.wikisource.org/wiki/史記/卷110",
+          "locator": "卷110·元狩二年前后：春出陇西过焉支、夏过居延攻祁连、秋浑邪部降汉段；卷111元狩二年春夏各路段",
+          "supports": "前121年两次不同方向的出击及后续归降",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "places": [
+          "anc_wuwei",
+          "anc_longxi",
+          "anc_zhangye",
+          "anc_dunhuang",
+          "anc_audit_yanzhi",
+          "anc_audit_beidi",
+          "anc_audit_juyan",
+          "anc_audit_qilian"
+        ],
+        "routes": [
+          {
+            "keys": [
+              "anc_longxi",
+              "anc_audit_yanzhi"
+            ],
+            "type": "military",
+            "label": "前121年春霍去病出陇西、过焉支山；关键区域节点，非精确古道"
+          },
+          {
+            "keys": [
+              "anc_audit_beidi",
+              "anc_audit_juyan",
+              "anc_audit_qilian"
+            ],
+            "type": "military",
+            "label": "前121年夏霍去病出北地、经居延至祁连战区；与春季出击分开阅读"
+          },
+          {
+            "keys": [
+              "anc_wuwei",
+              "anc_zhangye",
+              "anc_dunhuang"
+            ],
+            "type": "supply",
+            "label": "后续走廊屯戍与交通联系"
+          }
+        ],
+        "forces": [
+          {
+            "name": "汉军河西作战相关区域",
+            "place": "anc_audit_qilian",
+            "note": "以夏季祁连战区示意，不把后来张掖城当作当时军营"
+          },
+          {
+            "name": "匈奴河西相关力量",
+            "place": "anc_audit_yanzhi",
+            "note": "以文献所涉河西山地示意，不代表固定王庭或完整兵力"
+          }
+        ]
+      },
+      "routeAssessment": "陇西地区（今甘肃东南，概略）—武威／凉州（今甘肃武威）—张掖（今甘肃张掖）：仅可按相关节点与总体方向阅读；所核文献不支持连续古道和逐日位置；武威／凉州（今甘肃武威）—张掖（今甘肃张掖）—敦煌（今甘肃敦煌）：仅可按相关节点与总体方向阅读；所核文献不支持连续古道和逐日位置",
+      "uncertainty": "古山地与郡域为概略区域，数字和具体山口不复原；河西诸郡设立为后续过程。"
+    },
+    {
+      "id": "anc_x_mobei",
+      "status": "reviewed",
+      "findings": [
+        "定襄是卫青一路可证出发区域，原图未画境外营地或把两军合成一路。"
+      ],
+      "evidence": [
+        {
+          "name": "《史记·卫将军骠骑列传》",
+          "url": "https://zh.wikisource.org/wiki/史記/卷111",
+          "locator": "卷111·元狩四年：改令霍去病出代郡、卫青出定襄、度漠及后勤损耗段",
+          "supports": "前119年两路出发、远征与转输",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "军队只在文献所涉战区定位，不表示阵形、营地或完整兵力。",
+      "uncertainty": "史籍兵马数量、北方古地对应与漠北精细路线仍有争论；本图只示境内相关区域。"
+    },
+    {
+      "id": "anc_x_nanyue",
+      "status": "reviewed",
+      "findings": [
+        "补上原文明确的路博德桂阳—番禺、杨仆豫章—横浦—番禺节点；保留中枢与合浦为战略背景而非同一路军行程。"
+      ],
+      "evidence": [
+        {
+          "name": "《史记·南越列传》",
+          "url": "https://zh.wikisource.org/wiki/史記/卷113",
+          "locator": "卷113·元鼎五年秋各路出军与元鼎六年冬攻番禺段",
+          "supports": "出桂阳、豫章横浦等多路行动，番禺攻守与南越终结",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "places": [
+          "anc_x_panyu",
+          "anc_x_changan",
+          "anc_x_hepu",
+          "anc_audit_guiyang",
+          "anc_audit_yuzhang",
+          "anc_audit_hengpu"
+        ],
+        "routes": [
+          {
+            "keys": [
+              "anc_x_changan",
+              "anc_x_panyu",
+              "anc_x_hepu"
+            ],
+            "type": "policy",
+            "label": "汉中枢、南越都城与岭南海路节点的战略联系（已知节点概览，非精确古道或逐日轨迹）"
+          },
+          {
+            "keys": [
+              "anc_audit_guiyang",
+              "anc_x_panyu"
+            ],
+            "type": "military",
+            "label": "路博德所部出桂阳后抵番禺的关键区域联系；不补造中间水道"
+          },
+          {
+            "keys": [
+              "anc_audit_yuzhang",
+              "anc_audit_hengpu",
+              "anc_x_panyu"
+            ],
+            "type": "military",
+            "label": "杨仆所部出豫章、下横浦后抵番禺的阶段节点；非精确古航道"
+          }
+        ]
+      },
+      "routeAssessment": "长安（今陕西西安，历代城址有别）—番禺（今广东广州）—合浦（今广西合浦）：现为战略或制度联系，不作同一部队行军证据",
+      "uncertainty": "古郡区域并非现代同名县，图用区域中心参照；部分军队未及会战，不把计划全当实际到达。"
+    },
+    {
+      "id": "anc_x_dongyue",
+      "status": "reviewed",
+      "findings": [
+        "《东越列传》支持多个出军方向而不能证明汉军在“建越”这个代表点驻扎；撤去未核定的军队单点，保留战略区域联系。"
+      ],
+      "evidence": [
+        {
+          "name": "《史记·东越列传》",
+          "url": "https://zh.wikisource.org/wiki/史記/卷114",
+          "locator": "卷114·元鼎六年秋余善反、元封元年冬诸路入东越、末尾迁民江淮段",
+          "supports": "前110年东越战事与迁徙政策",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "forces": []
+      },
+      "routeAssessment": "扬州（今江苏扬州）—汉代东越区域（今福建建瓯一带，概略）：现为战略或制度联系，不作同一部队行军证据",
+      "uncertainty": "“东越地遂虚”是文献概括，不证明全境人口清空；东越王城、军路地望仍需考古和专门地理研究。"
+    },
+    {
+      "id": "anc_x_luntai",
+      "status": "reviewed",
+      "findings": [
+        "正文未把诏书扩大为永久全面停止军事行动；轮台线已作政策联系。"
+      ],
+      "evidence": [
+        {
+          "name": "《汉书·西域传下》",
+          "url": "https://zh.wikisource.org/wiki/漢書/卷096下",
+          "locator": "卷096下·武帝末年桑弘羊等奏轮台屯田及随后诏书，特别“今请远田轮台”与“毋乏武备”段",
+          "supports": "拒绝新增远地屯田方案、反思征发与仍保武备",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "长安（今陕西西安，历代城址有别）—轮台（今新疆轮台附近，古城址有讨论）：现为战略或制度联系，不作同一部队行军证据",
+      "uncertainty": "前89年为通行诏书归年；轮台古城、渠犁和今日轮台县不能简单重合。"
+    },
+    {
+      "id": "anc_saltiron",
+      "status": "reviewed",
+      "findings": [
+        "讨论议题有专门原文支持；文本经过整理，不作逐字实录。"
+      ],
+      "evidence": [
+        {
+          "name": "《盐铁论·本议》",
+          "url": "https://zh.wikisource.org/wiki/鹽鐵論/卷01",
+          "locator": "卷01·本议第一：始元六年、文学与大夫围绕盐铁酒榷均输及边费用度争论段",
+          "supports": "前81年会议的记年与主要论争内容",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "本条无军队或行军路线；地图是事件/遗址位置参照。",
+      "uncertainty": "卷01本身不足以独立说明所有会后政策调整；“未全面取消”需结合后续财政制度。"
+    },
+    {
+      "id": "anc_westregions",
+      "status": "reviewed",
+      "findings": [
+        "文本明确乌垒，应用不能以今日轮台城替代确定治所；当前区域点可保留，但说明其仅为轮台地区参照。"
+      ],
+      "evidence": [
+        {
+          "name": "《汉书·西域传上》",
+          "url": "https://zh.wikisource.org/wiki/漢書/卷096上",
+          "locator": "卷096上·宣帝神爵二年：郑吉迎日逐王、并护北道、始号都护及治乌垒城段",
+          "supports": "前60年都护设置、军屯隶属与乌垒治所",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "敦煌（今甘肃敦煌）—轮台地区（今新疆轮台，治所位置有争议）—龟兹（今新疆库车）—疏勒（今新疆喀什一带）：现为战略或制度联系，不作同一部队行军证据；于阗（今新疆和田一带）—疏勒（今新疆喀什一带）：现为战略或制度联系，不作同一部队行军证据",
+      "uncertainty": "乌垒确址、都护活动范围及控制强度有分歧，南北道是联系网络而非均一直接国界。"
+    },
+    {
+      "id": "anc_xin",
+      "status": "reviewed",
+      "findings": [
+        "政策意图与执行后果已区分，未把古制名义直接等同成功改革。"
+      ],
+      "evidence": [
+        {
+          "name": "《汉书·王莽传中》",
+          "url": "https://zh.wikisource.org/wiki/漢書/卷099中",
+          "locator": "卷099中·始建国元年正月去汉号、王田私属禁买卖、货币改制及反复变更段",
+          "supports": "公元9年建新、土地奴婢与币制改革的法令及执行困扰",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "本条无军队或行军路线；地图是事件/遗址位置参照。",
+      "uncertainty": "《王莽传》具有汉朝立场；全国执行程度与覆亡多因不可只凭传记修辞断定。"
+    },
+    {
+      "id": "anc_x_kunyang",
+      "status": "reviewed",
+      "findings": [
+        "原图把围宛的南阳战区误作刘秀回援出发点；改郾、定陵至昆阳的招兵回援方向，宛留作刘縯相关另一战区。"
+      ],
+      "evidence": [
+        {
+          "name": "《后汉书·光武帝纪上》",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷1上",
+          "locator": "卷1上·更始元年三月至六月：徇昆阳定陵郾、出昆阳收兵至郾定陵、六月回攻与城内夹击段",
+          "supports": "前23年昆阳战役、刘秀外收兵再回援及新军溃败",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "places": [
+          "anc_x_kunyang",
+          "anc_x_nanyang",
+          "anc_audit_yan",
+          "anc_audit_dingling"
+        ],
+        "routes": [
+          {
+            "keys": [
+              "anc_audit_yan",
+              "anc_x_kunyang"
+            ],
+            "type": "military",
+            "label": "刘秀至郾收兵后回援昆阳的节点联系；不从围宛军营虚画出发"
+          },
+          {
+            "keys": [
+              "anc_audit_dingling",
+              "anc_x_kunyang"
+            ],
+            "type": "military",
+            "label": "定陵诸营兵回援昆阳的相关节点，非精确古道；与郾方向共同阅读"
+          }
+        ]
+      },
+      "routeAssessment": "宛／南阳（今河南南阳）—昆阳（今河南叶县）：仅可按相关节点与总体方向阅读；所核文献不支持连续古道和逐日位置",
+      "uncertainty": "本纪的巨军、猛兽与天象描述有叙事放大，不据其构建精确战场人数与神异因果。"
+    }
+  ],
+  "places": {
+    "anc_audit_yong": {
+      "name": "雍（今陕西凤翔一带，秦穆公时期政治中心）",
+      "coord": [
+        107.4,
+        34.52
+      ]
+    },
+    "anc_audit_hua": {
+      "name": "滑国（今河南偃师府店一带，概略）",
+      "coord": [
+        112.68,
+        34.6
+      ]
+    },
+    "anc_audit_yishui": {
+      "name": "易水战区（今河北易县东南一带，概略）",
+      "coord": [
+        115.5,
+        39.3
+      ]
+    },
+    "anc_audit_henan": {
+      "name": "河南地（河套南缘，范围概略；非汉代五原郡界）",
+      "coord": [
+        109.6,
+        40.2
+      ]
+    },
+    "anc_audit_huling": {
+      "name": "胡陵（今山东鱼台一带，概略）",
+      "coord": [
+        116.65,
+        35.0
+      ]
+    },
+    "anc_audit_xiao": {
+      "name": "萧（今安徽萧县附近，古城址概略）",
+      "coord": [
+        116.95,
+        34.2
+      ]
+    },
+    "anc_audit_guanzhong": {
+      "name": "关中后方（区域参照，不等同当时已建成的长安城）",
+      "coord": [
+        108.7,
+        34.4
+      ]
+    },
+    "anc_audit_suiyang": {
+      "name": "睢阳（汉梁国都，今河南商丘一带）",
+      "coord": [
+        115.65,
+        34.44
+      ]
+    },
+    "anc_audit_changyi": {
+      "name": "昌邑南（今山东金乡西北一带，战区概略）",
+      "coord": [
+        116.2,
+        35.1
+      ]
+    },
+    "anc_audit_guangling": {
+      "name": "广陵（汉吴国相关中心，今江苏扬州一带）",
+      "coord": [
+        119.43,
+        32.39
+      ]
+    },
+    "anc_audit_yanzhi": {
+      "name": "焉支山（今甘肃山丹一带，山地范围概略）",
+      "coord": [
+        101.5,
+        38.2
+      ]
+    },
+    "anc_audit_beidi": {
+      "name": "北地郡相关区域（今陕甘北部，范围概略）",
+      "coord": [
+        107.3,
+        36.2
+      ]
+    },
+    "anc_audit_juyan": {
+      "name": "居延地区（今内蒙古额济纳一带，范围概略）",
+      "coord": [
+        101.1,
+        41.9
+      ]
+    },
+    "anc_audit_qilian": {
+      "name": "祁连山北麓战区（今甘肃河西南缘，范围概略）",
+      "coord": [
+        100.1,
+        38.4
+      ]
+    },
+    "anc_audit_guiyang": {
+      "name": "桂阳郡出兵相关区域（以今湖南郴州一带示意）",
+      "coord": [
+        113.03,
+        25.8
+      ]
+    },
+    "anc_audit_yuzhang": {
+      "name": "豫章郡出兵相关区域（以今江西南昌一带示意）",
+      "coord": [
+        115.85,
+        28.68
+      ]
+    },
+    "anc_audit_hengpu": {
+      "name": "横浦关相关区域（今粤赣交界梅岭一带，概略）",
+      "coord": [
+        114.31,
+        25.32
+      ]
+    },
+    "anc_audit_yan": {
+      "name": "郾（今河南漯河郾城一带，古城址概略）",
+      "coord": [
+        114.0,
+        33.59
+      ]
+    },
+    "anc_audit_dingling": {
+      "name": "定陵（今河南漯河西北一带，古城址概略）",
+      "coord": [
+        113.94,
+        33.7
+      ]
+    }
+  }
+}

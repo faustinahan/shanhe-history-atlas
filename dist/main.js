@@ -85,7 +85,15 @@
   function inFrame(p,pad=15){return p[0]>-pad&&p[0]<width+pad&&p[1]>-pad&&p[1]<height+pad;}
   function persist(){try{history.replaceState(null,'','?'+new URLSearchParams({event:cur().id,view:state.view,tab:state.tab,lens:lensKeys[state.step],period:state.period,map:state.mapYear}));}catch{}}
   function setFollow(v){$('#follow-event').checked=v;$('#map-tip').textContent=v?'按住拖动 · 滚轮缩放 · 点击地点聚焦':'手动浏览中 · 点击“聚焦本事件”返回解读地点';}
-  function refs(keys){return [...new Set(keys)].map(k=>`<a href="${escape(S[k].url)}" target="_blank" rel="noopener noreferrer">${S[k].role==='background'?'目录入口 · ':''}${escape(S[k].name)} ↗${S[k].locator?`<small class="citation-location">核对位置：${escape(S[k].locator)}</small>`:''}</a>`).join('');}
+  function refs(keys){return [...new Set(keys)].map(k=>{
+    const evidence=cur().audit?.evidence?.filter(x=>x.sourceId===k)||[],locators=[...new Set(evidence.map(x=>x.locator))],locator=locators.length?locators.join('；'):S[k].locator;
+    return `<a href="${escape(S[k].url)}" target="_blank" rel="noopener noreferrer">${S[k].role==='background'?'目录入口 · ':''}${escape(S[k].name)} ↗${locator?`<small class="citation-location">核对位置：${escape(locator)}</small>`:''}</a>`;
+  }).join('');}
+  function auditMarkup(){
+    const audit=cur().audit;if(!audit)return '';
+    return `<details class="event-audit"><summary>逐条核查 · ${audit.status==='reviewed'?'核心史实已对照':'仍有待核项'} · 查看依据与边界</summary><p class="reading-hint">核查日期：${escape(audit.reviewedAt)}。核心史实对照不等于全部细节没有争议。</p>${audit.findings.map(x=>`<p>${escape(x)}</p>`).join('')}<p><strong>军队与路线：</strong>${escape(audit.routeAssessment)}</p><p><strong>解释与不确定性：</strong>${escape(audit.uncertainty)}</p>${audit.evidence.map(x=>`<p><a href="${escape(x.url)}" target="_blank" rel="noopener noreferrer">${escape(x.name)} ↗</a><small class="citation-location">${escape(x.locator)}<br>支撑：${escape(x.supports)}</small></p>`).join('')}<a href="event-reviews.html#${escape(cur().id)}" target="_blank" rel="noopener noreferrer">完整核查清单 ↗</a></details>`;
+  }
+
   function stop(){state.playing=false;clearInterval(timer);timer=null;$('#play').textContent='▶ 播放';$('#play').setAttribute('aria-pressed','false');}
   function jump(i,{pause=true}={}){if(pause)stop();state.index=Math.max(0,Math.min(E.length-1,i));if(state.period!=='all'&&cur().period!==state.period)state.period='all';state.step=state.tab==='politics'?3:0;state.focus=null;state.customPoint=null;state.mapYear='auto';state.polity=null;hideSelection();renderStory();resetMobileReading();renderTime();renderScene();if($('#follow-event').checked)focusScene(false);persist();}
   function setStep(i){state.step=i;$('#mobile-map-hint').textContent=stepNames[i]+' · '+cur().short;state.focus=null;state.customPoint=null;hideSelection();setFollow(true);updateStepCards();renderScene();focusScene(true);persist();}
@@ -135,7 +143,8 @@
       panel.innerHTML=`<p class="reading-hint">先看资料与年代，再区分史实、考古发现与历史解释。</p>${e.readings.map(r=>`<article class="evidence-card"><div class="evidence-kind">${r.interpretation?'历史解释 · 与事实区分':'史料阅读'}</div><h3>${escape(r.label)}</h3><p>${escape(r.text)}</p>${refs(r.refs)}</article>`).join('')}<div class="source-links"><span class="section-label">本事件全部资料</span>${refs(e.sources)}</div><p class="thought">${escape(e.question)}</p>`;
     }else panel.innerHTML=`<span class="section-label">当时的政治变化 · 历史解释</span><p class="politics-copy">${escape(e.politics)}</p><p class="reading-hint">关联不等于唯一原因。点击节点核对先后、行动与制度变化。</p>${linkMarkup()}${reflectionMarkup()}<div class="source-links">${refs(e.sources)}</div>`;
     if(state.tab==='chain')panel.insertAdjacentHTML('afterbegin',routeMarkup());
-    if(e.evidenceNotes)panel.insertAdjacentHTML('afterbegin',`<p class="evidence-review"><strong>史料核对说明</strong>${escape(e.evidenceNotes)}</p>`);
+    if(e.audit)panel.insertAdjacentHTML('afterbegin',auditMarkup());
+    if(e.evidenceNotes&&!e.audit)panel.insertAdjacentHTML('afterbegin',`<p class="evidence-review"><strong>史料核对说明</strong>${escape(e.evidenceNotes)}</p>`);
     wireContent();
   }
   function wireContent(){

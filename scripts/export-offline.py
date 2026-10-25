@@ -27,6 +27,7 @@ for match in re.finditer(r'<script defer src="([^"]+)"></script>', html):
             encoded = base64.b64encode(reference.read_bytes()).decode()
             script = script.replace('"' + reference.name + '"', '"data:image/png;base64,' + encoded + '"')
     if filename == 'main.js':
+        script = script.replace('href="event-reviews.html#', 'href="https://history.aitina.cn/event-reviews.html#')
         script = script.replace('src="assets/${photo.file}"', 'src="${photo.file}"')
         script = script.replace("'assets/'+tile.file", 'tile.file')
     blocks.append('<script>' + script.replace('</script', '<\\/script') + '</script>')

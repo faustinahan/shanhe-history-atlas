@@ -7,6 +7,8 @@ from collections import Counter
 import json,sys
 from urllib.parse import urlsplit,unquote,urlunsplit
 import unicodedata
+import runpy
+review_helpers=runpy.run_path(str(Path(__file__).with_name("review-content.py")))
 ROOT=Path(__file__).resolve().parents[1]
 content=ROOT/'content';content.mkdir(exist_ok=True)
 places={};sources={};periods=[];events=[];idmap={}
@@ -35,6 +37,7 @@ for filename,prefix in [('expansion-early.json','anc'),('expansion-late.json','l
  for e in pack['events']:
   assert (prefix,e['id']) not in idmap,'Duplicate event: '+e['id']
   idmap[(prefix,e['id'])]=prefix+'_'+e['id']
+reviews=review_helpers['load_reviews'](content,places,sources)
 # Merge records that point at the same page; a repeated URL is not independent evidence.
 def canonical_source_url(url):
  parts=urlsplit(url)
@@ -65,9 +68,18 @@ TOPICS={
  '交流':('跨区域联系依赖通道、互信与交流制度。','讨论今天的地区合作时，可以追问运输与沟通是否可靠，不同参与者的目标和权利能否得到协调。'),
  '考古':('材料与解释之间需要可核对的证据链。','面对今天的资讯，可以分别检查材料出处、年代和推断步骤，并保留新证据改变现有认识的可能。')}
 for prefix,pack in packs:
- for original in pack['events']:
+ for base_original in pack['events']:
+  qualified=idmap[(prefix,base_original['id'])]
+  review=reviews.get(qualified)
+  original=review_helpers['reviewed_original'](base_original,prefix,review)
   e=dict(original);e['id']=idmap[(prefix,e['id'])];e['period']=prefix+'_'+e['period'];e['place']=prefix+'_'+e['place'];e['places']=list(dict.fromkeys([e['place']]+[prefix+'_'+k for k in e['places']]))
-  e['sources']=list(dict.fromkeys(source_aliases[prefix+'_'+k] for k in e['refs']));e['refs']=e['sources'];e['history']=e['action'];e['phase']=next(p['name'] for p in periods if p['id']==e['period']);e['date']=str(e['year']);e['spatialRole']=e.get('spatialRole','事件相关地点（概略）')
+  e['sources']=list(dict.fromkeys(source_aliases[prefix+'_'+k] for k in e['refs']));
+  if review:
+   reviewed_sources=list(dict.fromkeys(source_aliases[x['sourceId']] for x in review['evidence']))
+   e['backgroundSources']=e['sources']
+   e['sources']=reviewed_sources if review['status']=='reviewed' else list(dict.fromkeys(reviewed_sources+e['sources']))
+   e['audit']={**review,'reviewedAt':'2026-10-25','evidence':[{**x,'sourceId':source_aliases[x['sourceId']]} for x in review['evidence']]}
+  e['refs']=e['sources'];e['history']=e['action'];e['phase']=next(p['name'] for p in periods if p['id']==e['period']);e['date']=str(e['year']);e['spatialRole']=e.get('spatialRole','事件相关地点（概略）')
   routes=[{**r,'keys':[prefix+'_'+k for k in r['keys']]} for r in e.get('routes',[])]
   e['routes']=routes
   e['forces']=[{**f,'place':prefix+'_'+f['place']} for f in e.get('forces',[])]
@@ -121,5 +133,8 @@ for p in places.values():assert -180<=p['coord'][0]<=180 and -90<=p['coord'][1]<
 payload='/* Source-backed chronology; see content/ and THIRD_PARTY_NOTICES.md. */\n'
 for key,value in [('PERIODS',periods),('SOURCES',sources),('PLACES',places),('PHOTOS',photos),('EVENTS',events)]:payload+='window.ATLAS_'+key+'='+json.dumps(value,ensure_ascii=False,separators=(',',':'))+';\n'
 (ROOT/'dist/history.js').write_text(payload)
-report={'events':len(events),'periods':len(periods),'places':len(places),'sources':len(sources),'museumImages':len(art),'portraitImages':len(portraits),'eventsWithPortraits':sum(bool(e['portraits']) for e in events),'forceRecords':sum(len(e['forces']) for e in events),'routeRecords':sum(len(e['routes']) for e in events),'yearRange':[events[0]['year'],events[-1]['year']],'byPeriod':dict(Counter(e['phase'] for e in events)),'byTopic':dict(Counter(e['kind'] for e in events))}
+report={'events':len(events),'periods':len(periods),'places':len(places),'sources':len(sources),'reviewedEvents':sum('audit' in e for e in events),'reviewLimitedEvents':sum(e.get('audit',{}).get('status')=='limited' for e in events),'eventsChangedByReview':sum(bool(r.get('changes')) for r in reviews.values()),'museumImages':len(art),'portraitImages':len(portraits),'eventsWithPortraits':sum(bool(e['portraits']) for e in events),'forceRecords':sum(len(e['forces']) for e in events),'routeRecords':sum(len(e['routes']) for e in events),'yearRange':[events[0]['year'],events[-1]['year']],'byPeriod':dict(Counter(e['phase'] for e in events)),'byTopic':dict(Counter(e['kind'] for e in events))}
 (ROOT/'content/coverage.json').write_text(json.dumps(report,ensure_ascii=False,indent=2));print(json.dumps(report,ensure_ascii=False,indent=2))
+
+review_report={'reviewedAt':'2026-10-25','scope':'逐条核对核心年代、行动、结果、地图军队节点与相关路线；地理与政治机制为解释，未复原逐日军路；不构成无争议或逐字史学认证。','total':len(events),'covered':sum('audit' in e for e in events),'limited':sum(e.get('audit',{}).get('status')=='limited' for e in events),'events':[{'id':e['id'],'year':e['year'],'title':e['title'],**e['audit']} for e in events if 'audit' in e]}
+(ROOT/'dist/event-reviews.json').write_text(json.dumps(review_report,ensure_ascii=False,indent=2))

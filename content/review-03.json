@@ -1,0 +1,1944 @@
+{
+  "reviewedAt": "2026-10-25",
+  "complete": true,
+  "events": [
+    {
+      "id": "late_x_liao_jinfall",
+      "status": "reviewed",
+      "findings": [
+        "后晋的投降与辽太宗入汴需区分农历纪年；947年为事件归年。",
+        "现有引文不支持从燕京直连开封作为同支军队起点，取消该箭头。",
+        "续核辽太宗本纪：后汉已在辽太宗北撤前于947年二月建立，不能把后汉成立说成撤离后的结果。"
+      ],
+      "evidence": [
+        {
+          "name": "《新五代史》卷09",
+          "url": "https://zh.wikisource.org/wiki/新五代史/卷09",
+          "locator": "开运三年十二月壬申：张彦泽犯京师、契丹灭晋",
+          "supports": "后晋覆亡与开封交接",
+          "type": "primary"
+        },
+        {
+          "name": "《遼史》卷4",
+          "url": "https://zh.wikisource.org/wiki/遼史/卷4",
+          "locator": "会同九年十二月晋军降与大同元年正月入汴、二月刘知远立汉、四月发汴及三失自述段",
+          "supports": "946末—947投降、入汴、后汉建立与北撤、征发及反抗记录",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "routes": [],
+        "forces": [
+          {
+            "name": "辽军",
+            "place": "late_x_kaifeng",
+            "note": "辽入汴相关节点；只标有据战区，不表示某日完整兵力和营地。"
+          }
+        ],
+        "dateLabel": "946年末—947年（农历跨年）",
+        "summary": "辽太宗947年入汴，同年刘知远在河东称帝建汉；辽太宗四月离汴北返，随后死于途中。",
+        "action": "辽军在946年末迫使后晋主力投降，后晋政权终结；辽太宗于947年正月入汴，试图接管中原。辽史记其北返时自述纵兵掠芻粟、括民私财与不遽遣节度还镇等失策，并记载征发、地方反抗与军情问题。",
+        "result": "947年二月刘知远在河东称帝建汉，早于辽太宗四月离汴北返。夺取都城未自动带来稳定秩序；辽在中原留下的势力与新立后汉及地方军镇继续互动。",
+        "geography": "燕云与华北平原之间有多条通道，推进与占领还取决于军食、渡河、驻军和地方协作。辽太宗本纪具体记载掠取粮草、财物及不合时宜的饷运造成负担；这些记录不能化约为单纯的南北气候决定论。"
+      },
+      "routeAssessment": "保留辽军在开封的战区参照；删除缺据的燕京出发线与泛称后晋军驻开封节点。",
+      "uncertainty": "《辽史》的太宗自述与赞语有编纂立场；三失与炎热水土之说是文献记述，不是可直接量化的单一败因。"
+    },
+    {
+      "id": "late_x_gaoping",
+      "status": "reviewed",
+      "findings": [
+        "954年高平胜利与随后攻太原、撤退的阶段可以核对。",
+        "原图把北汉与辽援军混作同一节点，现区分为高平北汉军。"
+      ],
+      "evidence": [
+        {
+          "name": "《新五代史》卷12",
+          "url": "https://zh.wikisource.org/wiki/新五代史/卷12",
+          "locator": "显德元年三月至六月：高平取胜、如太原、契丹救汉、班师",
+          "supports": "高平战斗及继后晋阳攻势",
+          "type": "primary"
+        },
+        {
+          "name": "《宋史》卷001",
+          "url": "https://zh.wikisource.org/wiki/宋史/卷001",
+          "locator": "太祖即位前叙事：世宗高平之战、樊爱能先遁及赵匡胤反击",
+          "supports": "初期不利与反击",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "forces": [
+          {
+            "name": "后周军",
+            "place": "late_x_gaoping",
+            "note": "高平交战；只标有据战区，不表示某日完整兵力和营地。"
+          },
+          {
+            "name": "北汉军",
+            "place": "late_x_gaoping",
+            "note": "高平交战；辽援军的另阶段行踪未复原；只标有据战区，不表示某日完整兵力和营地。"
+          }
+        ]
+      },
+      "routeAssessment": "开封—高平与高平—晋阳仅为不同阶段目标联系；北汉在高平可证，不把辽援军与北汉全部合画在太原。",
+      "uncertainty": "原文为后世编纂史籍，有记录者立场；地理因果与现代比较为解释，不是原文逐句结论。"
+    },
+    {
+      "id": "late_x_huainan",
+      "status": "reviewed",
+      "findings": [
+        "956—958跨度正确，寿州与扬州多次易手，不能显示为一支军依次征服。"
+      ],
+      "evidence": [
+        {
+          "name": "《新五代史》卷12",
+          "url": "https://zh.wikisource.org/wiki/新五代史/卷12",
+          "locator": "显德三年正月至五年三月：南征、寿州、扬州、淮南十四州以江为界",
+          "supports": "956—958战争与割地",
+          "type": "primary"
+        },
+        {
+          "name": "《宋史》卷001",
+          "url": "https://zh.wikisource.org/wiki/宋史/卷001",
+          "locator": "显德三至四年从征淮南叙事",
+          "supports": "扬州、寿州等水陆战区",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "原线已标政策／阶段目标联系，保留；军队标记仅作整个战争的寿州与扬州战区参照。",
+      "uncertainty": "原文为后世编纂史籍，有记录者立场；地理因果与现代比较为解释，不是原文逐句结论。"
+    },
+    {
+      "id": "late_song_found",
+      "status": "reviewed",
+      "findings": [
+        "960建国和陈桥返京可以核对；后续军政调整应理解为分阶段而非同日完成。"
+      ],
+      "evidence": [
+        {
+          "name": "《宋史》卷001",
+          "url": "https://zh.wikisource.org/wiki/宋史/卷001",
+          "locator": "显德七年陈桥驿至建隆元年正月乙巳即位段",
+          "supports": "陈桥兵变与开封即位",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "陈桥驿—开封返京联系有文献依据；不扩展为全部军队的每日路线。",
+      "uncertainty": "原文为后世编纂史籍，有记录者立场；地理因果与现代比较为解释，不是原文逐句结论。"
+    },
+    {
+      "id": "late_x_jinghu",
+      "status": "reviewed",
+      "findings": [
+        "慕容延钊入荆南和潭州等节点可证；荆南与湖南并非同一支守军。"
+      ],
+      "evidence": [
+        {
+          "name": "《宋史》卷001",
+          "url": "https://zh.wikisource.org/wiki/宋史/卷001",
+          "locator": "乾德元年正月至三月：遣慕容延钊、入荆南、克潭州、湖南平",
+          "supports": "963荆湖军事接收",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "forces": [
+          {
+            "name": "宋军",
+            "place": "late_x_jiangling",
+            "note": "入荆南阶段；只标有据战区，不表示某日完整兵力和营地。"
+          },
+          {
+            "name": "湖南地方武装",
+            "place": "late_x_changsha",
+            "note": "潭州相关战区，不包括荆南全部守军；只标有据战区，不表示某日完整兵力和营地。"
+          }
+        ]
+      },
+      "routeAssessment": "江陵—潭州为宋军南进的相关节点；把长沙处“荆南及湖南守军”改为湖南地方武装，避免荆南军被虚定位长沙。",
+      "uncertainty": "原文为后世编纂史籍，有记录者立场；地理因果与现代比较为解释，不是原文逐句结论。"
+    },
+    {
+      "id": "late_x_later_shu",
+      "status": "reviewed",
+      "findings": [
+        "北面山道与东面峡江两路大体可证；现有具体引文不能证明王全斌经汉中行军。",
+        "删除北路汉中节点，保留利州—成都概略目标联系。"
+      ],
+      "evidence": [
+        {
+          "name": "《宋史》卷002",
+          "url": "https://zh.wikisource.org/wiki/宋史/卷002",
+          "locator": "乾德三年正月：剑门、利州、孟昶降及刘光义取万施开忠州；二月与乾德五年军纪处分",
+          "supports": "965灭蜀与战后军纪",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "routes": [
+          {
+            "keys": [
+              "late_x_guangyuan",
+              "late_x_chengdu"
+            ],
+            "type": "military",
+            "label": "王全斌等北路入蜀的利州—成都相关目标；关键节点概览，非精确古道或逐日轨迹"
+          },
+          {
+            "keys": [
+              "late_x_guizhou",
+              "late_x_suining",
+              "late_x_chengdu"
+            ],
+            "type": "military",
+            "label": "刘光义等峡江入蜀的阶段相关节点；关键节点概览，非精确古道或逐日轨迹"
+          }
+        ]
+      },
+      "routeAssessment": "保留利州（广元）至成都与刘光义峡江、遂州方向；缺乏汉中逐段证据的部分不画。",
+      "uncertainty": "东路遂州受降可证，不表示刘光义全军在孟昶投降前已由遂州连续抵成都。"
+    },
+    {
+      "id": "late_x_south_han",
+      "status": "reviewed",
+      "findings": [
+        "南汉于971年终结可证，南岭通道解释不应压成精确路线。"
+      ],
+      "evidence": [
+        {
+          "name": "《宋史》卷003",
+          "url": "https://zh.wikisource.org/wiki/宋史/卷003",
+          "locator": "开宝四年正月、二月刘鋹降与广南平定段",
+          "supports": "971南汉灭亡",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "湖南—广州只作攻南汉的方向概览；保持节点级标注，不增加未核对的行军途经城。",
+      "uncertainty": "原文为后世编纂史籍，有记录者立场；地理因果与现代比较为解释，不是原文逐句结论。"
+    },
+    {
+      "id": "late_x_south_tang",
+      "status": "reviewed",
+      "findings": [
+        "975受降正确；渡江准备始于974年，不应看成975同一日路线。"
+      ],
+      "evidence": [
+        {
+          "name": "《宋史》卷003",
+          "url": "https://zh.wikisource.org/wiki/宋史/卷003",
+          "locator": "开宝七年九月出兵、闰月驻采石为浮梁；八年十一月克升州俘李煜",
+          "supports": "974—975渡江与金陵受降",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "采石—金陵军事节点可证；吴越进攻作为另方向因素，不共用同一箭头。",
+      "uncertainty": "原文为后世编纂史籍，有记录者立场；地理因果与现代比较为解释，不是原文逐句结论。"
+    },
+    {
+      "id": "late_song_unify",
+      "status": "reviewed",
+      "findings": [
+        "北汉灭亡与随后幽州失利均有记录，原文已经区分，保留。"
+      ],
+      "evidence": [
+        {
+          "name": "《宋史》卷004",
+          "url": "https://zh.wikisource.org/wiki/宋史/卷004",
+          "locator": "太平兴国四年正月至七月：太原行营、北汉降、继攻幽州而败",
+          "supports": "979晋阳攻防及高梁河失利",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "开封—晋阳是动员／目标方向；保留太原围城双方节点，不能当整条行军路径。",
+      "uncertainty": "原文为后世编纂史籍，有记录者立场；地理因果与现代比较为解释，不是原文逐句结论。"
+    },
+    {
+      "id": "late_x_gaoliang",
+      "status": "reviewed",
+      "findings": [
+        "主要年份与失败结果可证，具体到涿州节点有本纪记录。"
+      ],
+      "evidence": [
+        {
+          "name": "《宋史》卷004",
+          "url": "https://zh.wikisource.org/wiki/宋史/卷004",
+          "locator": "太平兴国四年六月次涿州、幽州；七月癸未战高梁河败绩",
+          "supports": "979攻燕京与撤退",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "晋阳—涿州—燕京为同年不同阶段相关节点，不能暗示直线穿越山地；当前标签已保留限制。",
+      "uncertainty": "原文为后世编纂史籍，有记录者立场；地理因果与现代比较为解释，不是原文逐句结论。"
+    },
+    {
+      "id": "late_x_yongxi",
+      "status": "reviewed",
+      "findings": [
+        "雍熙三年与辽统和四年相对应，东路和西路需要分别阅读。"
+      ],
+      "evidence": [
+        {
+          "name": "《宋史》卷005",
+          "url": "https://zh.wikisource.org/wiki/宋史/卷005",
+          "locator": "雍熙三年正月至五月：诸路出兵、克涿州及岐沟关败退",
+          "supports": "986北伐东路",
+          "type": "primary"
+        },
+        {
+          "name": "《遼史》卷11",
+          "url": "https://zh.wikisource.org/wiki/遼史/卷11",
+          "locator": "统和四年三月至六月：绝粮饷、岐沟关及山西诸路",
+          "supports": "辽方战事记录",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "forces": [
+          {
+            "name": "东路宋军",
+            "place": "late_x_zhuozhou",
+            "note": "曹彬、米信相关战区；只标有据战区，不表示某日完整兵力和营地。"
+          },
+          {
+            "name": "辽军",
+            "place": "late_x_qigou",
+            "note": "岐沟关追击战区；只标有据战区，不表示某日完整兵力和营地。"
+          }
+        ]
+      },
+      "routeAssessment": "原东路涿州—岐沟线可保留；宋军诸路不能全放涿州，改为东路宋军；辽军也改放岐沟关战区，避免仅以云州替代全线。",
+      "uncertainty": "原文为后世编纂史籍，有记录者立场；地理因果与现代比较为解释，不是原文逐句结论。"
+    },
+    {
+      "id": "late_x_lishun",
+      "status": "reviewed",
+      "findings": [
+        "993起事、994成都及后续夔州战事可证；夔州攻击并非王小波本人完成。"
+      ],
+      "evidence": [
+        {
+          "name": "《宋史》卷005",
+          "url": "https://zh.wikisource.org/wiki/宋史/卷005",
+          "locator": "淳化四年王小波起事与死；五年正月陷成都、五月复成都及张余攻夔州",
+          "supports": "993—994起事阶段",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "forces": [
+          {
+            "name": "张余等起事军",
+            "place": "late_x_guizhou",
+            "note": "994年起事后续攻夔州；只标有据战区，不表示某日完整兵力和营地。"
+          },
+          {
+            "name": "宋军",
+            "place": "late_x_guizhou",
+            "note": "994年夔州西津口防御；只标有据战区，不表示某日完整兵力和营地。"
+          }
+        ]
+      },
+      "routeAssessment": "夔州处起事军改为后续张余部；成都—夔州原为不同战区联系而非整军迁移，保留此限制。",
+      "uncertainty": "原文为后世编纂史籍，有记录者立场；地理因果与现代比较为解释，不是原文逐句结论。"
+    },
+    {
+      "id": "late_chanyuan",
+      "status": "reviewed",
+      "findings": [
+        "1004—1005跨年标签与景德纪年相符。"
+      ],
+      "evidence": [
+        {
+          "name": "《宋史》卷007",
+          "url": "https://zh.wikisource.org/wiki/宋史/卷007",
+          "locator": "景德元年十一月赴澶州、十二月使者议和及二年正月罢行营",
+          "supports": "1004—1005战争、盟誓与罢兵",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "无军队路线；澶州、开封、燕京作为对峙及政治背景节点，不新添辽军完整南侵路线。",
+      "uncertainty": "原文为后世编纂史籍，有记录者立场；地理因果与现代比较为解释，不是原文逐句结论。"
+    },
+    {
+      "id": "late_jiaozi",
+      "status": "reviewed",
+      "findings": [
+        "置务与民间起源、初界发行已经分开；不需改为所有纸币诞生于1023年。"
+      ],
+      "evidence": [
+        {
+          "name": "《宋史》卷009",
+          "url": "https://zh.wikisource.org/wiki/宋史/卷009",
+          "locator": "天圣元年十一月戊午：置益州交子务",
+          "supports": "置务纪年",
+          "type": "primary"
+        },
+        {
+          "name": "《宋史》卷181",
+          "url": "https://zh.wikisource.org/wiki/宋史/卷181",
+          "locator": "会子条开篇交子、十六户偿付争讼与分界换发及后文增造段",
+          "supports": "交子制度与风险",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "无军队和路线；成都为交子务相关位置，不把制度细节画为军队行动。",
+      "uncertainty": "原文为后世编纂史籍，有记录者立场；地理因果与现代比较为解释，不是原文逐句结论。"
+    },
+    {
+      "id": "late_xixia_found",
+      "status": "reviewed",
+      "findings": [
+        "1038建国与大夏国号可获机构释读支持；官制和文字不应都归为1038年同日创制。"
+      ],
+      "evidence": [
+        {
+          "name": "故宫博物院：西夏",
+          "url": "https://www.dpm.org.cn/lemmas/244478.html",
+          "locator": "词条正文首段：1038年李元昊建立大夏及统治区域",
+          "supports": "1038建国与西北空间背景",
+          "type": "institution"
+        }
+      ],
+      "changes": {
+        "action": "李元昊以既有党项政治力量为基础于1038年称帝，国号大夏。其官制、文字与统治网络经历逐步建设，不能全部理解为称帝当天创制。与宋的战争和议和交替出现，边境贸易也成为国家资源的一部分。"
+      },
+      "routeAssessment": "无军队路线；兴庆、凉州只作区域参照，不由两个点推定全境。",
+      "uncertainty": "本次机构词条只能支持建国与范围概述；官制、文字创制的各年细目未作逐项断言。"
+    },
+    {
+      "id": "late_x_sanchuan",
+      "status": "reviewed",
+      "findings": [
+        "1040刘平、石元孙失利可证，不能与同年九月另一次三川砦战事混为一场。"
+      ],
+      "evidence": [
+        {
+          "name": "《宋史》卷010",
+          "url": "https://zh.wikisource.org/wiki/宋史/卷010",
+          "locator": "康定元年正月：元昊寇延州、刘平石元孙被执；二至四月边防调整",
+          "supports": "1040延州救援失利与宋廷反应",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "三川口双方战区标记保留为概略定位；延州—三川口线是救援关系，已有policy类型，不称真实进军轨迹。",
+      "uncertainty": "三川口古地名与后来三川砦不可混同，战场具体定位仍属概略。"
+    },
+    {
+      "id": "late_movable_type",
+      "status": "reviewed",
+      "findings": [
+        "庆历1041—1048是文献时间范围，不是确切发明年；原有定位限制正确。"
+      ],
+      "evidence": [
+        {
+          "name": "《夢溪筆談》卷18",
+          "url": "https://zh.wikisource.org/wiki/夢溪筆談/卷18",
+          "locator": "技艺：庆历中布衣毕昇为活版整段",
+          "supports": "泥活字、烧结、排版与可重复使用",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "无军队路线；杭州、开封不被认定为毕昇工作坊的精确所在地。",
+      "uncertainty": "毕昇工作坊地点、规模、实际普及率原文不能确定；不能据印刷步骤推定全国传播线路。"
+    },
+    {
+      "id": "late_x_haoshui",
+      "status": "reviewed",
+      "findings": [
+        "年份、任福及西夏交战结局可证；不采用本纪伤亡数作精确统计。"
+      ],
+      "evidence": [
+        {
+          "name": "《宋史》卷011",
+          "url": "https://zh.wikisource.org/wiki/宋史/卷011",
+          "locator": "庆历元年二月：任福败于好水川及其后边防条目",
+          "supports": "1041好水川失利",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "好水川双方战区可保留；延安与战区只为边防联系，不能当任福出发地或行军路线。",
+      "uncertainty": "原文为后世编纂史籍，有记录者立场；地理因果与现代比较为解释，不是原文逐句结论。"
+    },
+    {
+      "id": "late_x_qingli_bi",
+      "status": "reviewed",
+      "findings": [
+        "增币不是把关南直接割予辽，外交称谓与行政归属需分开。"
+      ],
+      "evidence": [
+        {
+          "name": "《宋史》卷313",
+          "url": "https://zh.wikisource.org/wiki/宋史/卷313",
+          "locator": "富弼传：庆历奉使契丹、关南要求、增币争辩及纳字争论",
+          "supports": "1042交涉与增币背景",
+          "type": "primary"
+        },
+        {
+          "name": "《宋史》卷011",
+          "url": "https://zh.wikisource.org/wiki/宋史/卷011",
+          "locator": "庆历二年富弼两次报使契丹",
+          "supports": "使节纪年",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "无军队路线，开封与燕京仅为两国政治空间参照，不表示全部使节都在燕京会谈。",
+      "uncertainty": "原文为后世编纂史籍，有记录者立场；地理因果与现代比较为解释，不是原文逐句结论。"
+    },
+    {
+      "id": "late_x_qingli_reform",
+      "status": "reviewed",
+      "findings": [
+        "吏治、贡举、农桑、武备等多项措施可证；官僚利益因果属解释，不当原文共识。"
+      ],
+      "evidence": [
+        {
+          "name": "《宋史》卷314",
+          "url": "https://zh.wikisource.org/wiki/宋史/卷314",
+          "locator": "范仲淹传：参知政事、天章阁条对十事及改革受阻段",
+          "supports": "庆历新政内容与撤回",
+          "type": "primary"
+        },
+        {
+          "name": "《宋史》卷011",
+          "url": "https://zh.wikisource.org/wiki/宋史/卷011",
+          "locator": "庆历三年八月范仲淹参政、富弼入枢及五年罢职",
+          "supports": "1043—1045任职与终止纪年",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "无军事路线；开封与延州是改革决策和边防背景的两个层次。",
+      "uncertainty": "原文为后世编纂史籍，有记录者立场；地理因果与现代比较为解释，不是原文逐句结论。"
+    },
+    {
+      "id": "late_x_songxia_peace",
+      "status": "reviewed",
+      "findings": [
+        "议和与特定名号关系可证，不将称臣等同宋直接行政统治西夏。"
+      ],
+      "evidence": [
+        {
+          "name": "《宋史》卷011",
+          "url": "https://zh.wikisource.org/wiki/宋史/卷011",
+          "locator": "庆历四年冬十月庚寅：赐曩霄誓诏、岁赐；三年谈判条",
+          "supports": "1044宋夏议和",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "无军队路线，不凭开封、延州、兴庆三个点复原疆界。",
+      "uncertainty": "原文为后世编纂史籍，有记录者立场；地理因果与现代比较为解释，不是原文逐句结论。"
+    },
+    {
+      "id": "late_wang_reform",
+      "status": "reviewed",
+      "findings": [
+        "原文明确新法相继出台，不是1069一天全部实施；史传对新法有鲜明褒贬，需注明。"
+      ],
+      "evidence": [
+        {
+          "name": "《宋史》卷327",
+          "url": "https://zh.wikisource.org/wiki/宋史/卷327",
+          "locator": "王安石传：熙宁二年二月参知政事及新法相继兴行段",
+          "supports": "1069起新法与政治争议",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "无军队路线；开封为决策地，杭州仅作不同地区执行背景。",
+      "uncertainty": "《宋史》传记措辞有立场；政策实际效果与各地摊派程度不能仅凭此卷量化。"
+    },
+    {
+      "id": "late_x_five_routes",
+      "status": "reviewed",
+      "findings": [
+        "五路军的分兵作战可证，原将全部多路宋军放延州不当。"
+      ],
+      "evidence": [
+        {
+          "name": "《宋史》卷016",
+          "url": "https://zh.wikisource.org/wiki/宋史/卷016",
+          "locator": "元丰四年八月至十一月：诸军、灵州合攻及无食溃散",
+          "supports": "1081多路攻夏及粮运困难",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "routes": [
+          {
+            "keys": [
+              "late_x_yanan",
+              "late_x_lingzhou"
+            ],
+            "type": "policy",
+            "label": "宋夏战事相关战区联系，不表示五路军先后经过同一线路；关键节点概览，非精确古道或逐日轨迹"
+          }
+        ],
+        "forces": [
+          {
+            "name": "会攻灵州的宋军",
+            "place": "late_x_lingzhou",
+            "note": "元丰四年十一月合攻灵州；只标有据战区，不表示某日完整兵力和营地。"
+          },
+          {
+            "name": "西夏防御力量",
+            "place": "late_x_lingzhou",
+            "note": "灵州交战地区；只标有据战区，不表示某日完整兵力和营地。"
+          }
+        ]
+      },
+      "routeAssessment": "改只标灵州会攻相关宋军与西夏防御力量；开封—延州—灵州—兴庆policy连线容易像完整串行进军，缩为延州—灵州相关战区联系。",
+      "uncertainty": "原文为后世编纂史籍，有记录者立场；地理因果与现代比较为解释，不是原文逐句结论。"
+    },
+    {
+      "id": "late_x_yongle_city",
+      "status": "reviewed",
+      "findings": [
+        "城陷年份与徐禧等死亡可证；原把守军标到青涧而非永乐城，予以修正。"
+      ],
+      "evidence": [
+        {
+          "name": "《宋史》卷016",
+          "url": "https://zh.wikisource.org/wiki/宋史/卷016",
+          "locator": "元丰五年八月甲戌城永乐；九月围城、遣援及戊戌城陷",
+          "supports": "1082永乐城防御与救援",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "routes": [],
+        "forces": [
+          {
+            "name": "宋永乐城守军",
+            "place": "late_x_yongle",
+            "note": "永乐城被围与陷落；只标有据战区，不表示某日完整兵力和营地。"
+          },
+          {
+            "name": "西夏围城军",
+            "place": "late_x_yongle",
+            "note": "永乐城围攻；只标有据战区，不表示某日完整兵力和营地。"
+          }
+        ]
+      },
+      "routeAssessment": "守军和围城军均放永乐城概略战区；青涧后勤线缺直接依据删除。",
+      "uncertainty": "原文为后世编纂史籍，有记录者立场；地理因果与现代比较为解释，不是原文逐句结论。"
+    },
+    {
+      "id": "late_quanzhou_trade",
+      "status": "reviewed",
+      "findings": [
+        "1087设司由地方遗址释读支持，UNESCO主要支持宋元港市综合背景。"
+      ],
+      "evidence": [
+        {
+          "name": "泉州市人民政府：市舶司遗址",
+          "url": "https://quanzhou.gov.cn/lyb/lytj/rmjdtj/202202/t20220224_2699981.htm",
+          "locator": "背景段：北宋元祐二年（1087）设司；市舶司职能段",
+          "supports": "1087设司、税收与海贸行政职责",
+          "type": "institution"
+        },
+        {
+          "name": "UNESCO：泉州宋元海洋商贸中心",
+          "url": "https://whc.unesco.org/en/list/1561/",
+          "locator": "Description及Outstanding Universal Value",
+          "supports": "10—14世纪港市与腹地、宗教及生产遗存",
+          "type": "institution"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "无军队路线；单点标港城，不虚构全部商船航线。",
+      "uncertainty": "原文为后世编纂史籍，有记录者立场；地理因果与现代比较为解释，不是原文逐句结论。"
+    },
+    {
+      "id": "late_jin_found",
+      "status": "reviewed",
+      "findings": [
+        "建金与攻辽的先后关系可证；故宫原释读中有其他朝代错年，核心纪年改引原始本纪。",
+        "续核天会三年二月辽主被俘、八月封海滨王和十月分道伐宋，1125终点已核。"
+      ],
+      "evidence": [
+        {
+          "name": "《金史》卷2",
+          "url": "https://zh.wikisource.org/wiki/金史/卷2",
+          "locator": "收国元年正月壬申朔即皇帝位、国号大金；天辅年间攻辽与宋使",
+          "supports": "1115建金与其后攻辽",
+          "type": "primary"
+        },
+        {
+          "name": "《金史》卷3",
+          "url": "https://zh.wikisource.org/wiki/金史/卷3",
+          "locator": "天会三年二月壬戌婁室获辽主、八月入见封海滨王及十月诸将分路伐宋段",
+          "supports": "1125辽主被俘与随后金宋战争",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "routes": [
+          {
+            "keys": [
+              "late_huining",
+              "late_beijing"
+            ],
+            "type": "policy",
+            "label": "1115—1125金兴起与对辽扩张的区域联系，不表示一支军队连续进军；关键节点概览，非精确古道或逐日轨迹"
+          }
+        ]
+      },
+      "routeAssessment": "会宁—燕京不能作1115即存在的连续军队路线，改为十年扩张的区域联系并明确未复原实际军路。",
+      "uncertainty": "1115建国与1125辽主被俘已核；两地点关系不表示十年扩张边界或同一路军。"
+    },
+    {
+      "id": "late_x_fangla",
+      "status": "reviewed",
+      "findings": [
+        "时间、睦州青溪及杭州扩展可证；保留对官方贬称的辨析。"
+      ],
+      "evidence": [
+        {
+          "name": "《宋史》卷022",
+          "url": "https://zh.wikisource.org/wiki/宋史/卷022",
+          "locator": "宣和二年十至十二月方腊起事、陷杭州；三年四月擒于青溪",
+          "supports": "1120—1121起事及城市战区",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "睦州—杭州为起事扩展方向；杭州攻守双方标记只代表不同阶段，不能当同日驻营。",
+      "uncertainty": "原文为后世编纂史籍，有记录者立场；地理因果与现代比较为解释，不是原文逐句结论。"
+    },
+    {
+      "id": "late_x_sea_alliance",
+      "status": "reviewed",
+      "findings": [
+        "海上交涉与后续燕云分配是不同阶段；原登州—燕京箭头会使读者误认使团目的地。"
+      ],
+      "evidence": [
+        {
+          "name": "《金史》卷2",
+          "url": "https://zh.wikisource.org/wiki/金史/卷2",
+          "locator": "天辅元年十二月宋登州防御使马政来书、二年报聘段",
+          "supports": "海上交涉先行阶段",
+          "type": "primary"
+        },
+        {
+          "name": "《宋史》卷022",
+          "url": "https://zh.wikisource.org/wiki/宋史/卷022",
+          "locator": "宣和二年二月遣赵良嗣使金、九月遣马政",
+          "supports": "1120使节交涉",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "routes": []
+      },
+      "routeAssessment": "删除登州直连燕京的policy线；保留登州与燕京为出海交涉、争议领土两个不同角色的参照点。",
+      "uncertainty": "原文为后世编纂史籍，有记录者立场；地理因果与现代比较为解释，不是原文逐句结论。"
+    },
+    {
+      "id": "late_jingkang",
+      "status": "reviewed",
+      "findings": [
+        "1126陷城与1127北掳已分开，不需合成单年事件。"
+      ],
+      "evidence": [
+        {
+          "name": "《宋史》卷023",
+          "url": "https://zh.wikisource.org/wiki/宋史/卷023",
+          "locator": "靖康元年太原救援与京城围攻、城陷条",
+          "supports": "1126战争",
+          "type": "primary"
+        },
+        {
+          "name": "《宋史》卷024",
+          "url": "https://zh.wikisource.org/wiki/宋史/卷024",
+          "locator": "高宗本纪开篇二帝北行及即位前段",
+          "supports": "1127皇帝被掳背景",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "routes": [
+          {
+            "keys": [
+              "late_beijing",
+              "late_kaifeng"
+            ],
+            "type": "military",
+            "label": "金军东路南下相关目标方向；西路太原战事另读，不合并为一军；关键节点概览，非精确古道或逐日轨迹"
+          }
+        ]
+      },
+      "routeAssessment": "原燕京—开封只突出金军东路方向；应在标签注明仅东路，不表示包办西路太原军。",
+      "uncertainty": "原文为后世编纂史籍，有记录者立场；地理因果与现代比较为解释，不是原文逐句结论。"
+    },
+    {
+      "id": "late_southern_song",
+      "status": "reviewed",
+      "findings": [
+        "高宗在应天府即位，不在临安即位；现有正文虽正确，地图遗漏应天即位节点。",
+        "续核绍兴八年岁末“始定都于杭”，1127即位与1138临安定都明确分期；户部和籴场提供财政粮供具体支撑。"
+      ],
+      "evidence": [
+        {
+          "name": "《宋史》卷024",
+          "url": "https://zh.wikisource.org/wiki/宋史/卷024",
+          "locator": "建炎元年四月至五月：趋应天、即位；南渡筹备条",
+          "supports": "1127政治继承与流动朝廷",
+          "type": "primary"
+        },
+        {
+          "name": "《宋史》卷029",
+          "url": "https://zh.wikisource.org/wiki/宋史/卷029",
+          "locator": "绍兴八年二月戊寅帝至临安、四月初置户部和籴场、岁末始定都于杭条",
+          "supports": "1138临安政治重心稳定及粮食采购机构",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "places": [
+          "late_hangzhou",
+          "late_kaifeng",
+          "late_jiankang",
+          "late_review_yingtian"
+        ],
+        "dateLabel": "1127年重建—1138年定都临安",
+        "action": "赵构1127年在应天府（今河南商丘一带）即位。朝廷在战乱中辗转；《宋史》记1138年二月到临安、四月设户部和籴场，岁末记始定都于杭。地图列政治重心相关节点，不作完整南迁行程。",
+        "result": "南宋政治中心逐步稳定于临安，同时继续组织江淮防御和物资供应。1138年设置临安户部和籴场，显示朝廷需要制度化采购粮食；人口商业与移民生活的变化应另据城市和人口资料讨论。"
+      },
+      "routeAssessment": "增加应天府（今商丘）作为1127核心地点；保留开封—建康—临安仅作政治重心示意，不作为皇帝全程路线。",
+      "uncertainty": "1127应天即位和1138临安定都已核；本条不据本纪推算临安人口增长数字或所有移民住房压力。"
+    },
+    {
+      "id": "late_x_jianyan_sea",
+      "status": "reviewed",
+      "findings": [
+        "温州作为朝廷避兵地点可证，但原金军直接标在温州缺依据。"
+      ],
+      "evidence": [
+        {
+          "name": "《宋史》卷025",
+          "url": "https://zh.wikisource.org/wiki/宋史/卷025",
+          "locator": "建炎三年十一至十二月：赴明州、定海、昌国，移幸温台",
+          "supports": "1129避兵与航海准备",
+          "type": "primary"
+        },
+        {
+          "name": "《宋史》卷026",
+          "url": "https://zh.wikisource.org/wiki/宋史/卷026",
+          "locator": "建炎四年避兵后续纪事",
+          "supports": "1130海上流动朝廷背景",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "forces": [],
+        "routes": [
+          {
+            "keys": [
+              "late_x_hangzhou",
+              "late_x_wenjiang"
+            ],
+            "type": "policy",
+            "label": "高宗朝廷避兵的两浙—温台相关地点，不是完整航海行程；关键节点概览，非精确古道或逐日轨迹"
+          }
+        ]
+      },
+      "routeAssessment": "删除温州金军标记；杭州—温州改为高宗避兵相关地联系，不作金军追击线。",
+      "uncertainty": "现有材料不足以把金军一路精确定位温州；护卫军队逐日位置未复原。"
+    },
+    {
+      "id": "late_x_huangtiandang",
+      "status": "reviewed",
+      "findings": [
+        "战局包含截击、相持与金军脱离，不应宣传为完全歼灭。"
+      ],
+      "evidence": [
+        {
+          "name": "《宋史》卷364",
+          "url": "https://zh.wikisource.org/wiki/宋史/卷364",
+          "locator": "韩世忠传：建炎四年焦山、黄天荡相持与金军乘风势脱离段",
+          "supports": "1130水战与金军北返",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "forces": [
+          {
+            "name": "韩世忠部宋军",
+            "place": "late_x_huangtian",
+            "note": "黄天荡相持；只标有据战区，不表示某日完整兵力和营地。"
+          },
+          {
+            "name": "金军",
+            "place": "late_x_huangtian",
+            "note": "黄天荡相持与脱离；只标有据战区，不表示某日完整兵力和营地。"
+          }
+        ]
+      },
+      "routeAssessment": "韩世忠部与金军均可标黄天荡概略战区；镇江、建康联系保留policy，不将现代河线当旧水道。",
+      "uncertainty": "古水道及相持天数有史料问题；不据本传精密绘阵或断言全部传奇细节。"
+    },
+    {
+      "id": "late_x_xiangyang_1134",
+      "status": "reviewed",
+      "findings": [
+        "襄阳六郡可证；原江陵出发线没有本传依据。"
+      ],
+      "evidence": [
+        {
+          "name": "《宋史》卷365",
+          "url": "https://zh.wikisource.org/wiki/宋史/卷365",
+          "locator": "岳飞传绍兴四年：渡江、复郢州，遣将复随州，趋襄阳、鄧州等",
+          "supports": "1134襄阳六郡战役",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "places": [
+          "late_x_xiangyang",
+          "late_x_jiangling",
+          "late_review_yingzhou_hb"
+        ],
+        "routes": [
+          {
+            "keys": [
+              "late_review_yingzhou_hb",
+              "late_x_xiangyang"
+            ],
+            "type": "military",
+            "label": "岳飞绍兴四年收复郢州后趋襄阳；分遣随州等支路未合画；关键节点概览，非精确古道或逐日轨迹"
+          }
+        ]
+      },
+      "routeAssessment": "改郢州—襄阳为文献直接列出的前进节点，不把江陵解释为本次出兵起点。",
+      "uncertainty": "原文为后世编纂史籍，有记录者立场；地理因果与现代比较为解释，不是原文逐句结论。"
+    },
+    {
+      "id": "late_yue_campaign",
+      "status": "reviewed",
+      "findings": [
+        "郾城战事与班师可证；不将十二金牌等故事作为无争议事实。"
+      ],
+      "evidence": [
+        {
+          "name": "《宋史》卷029",
+          "url": "https://zh.wikisource.org/wiki/宋史/卷029",
+          "locator": "绍兴十年七月己酉郾城、乙卯颍昌及壬戌班师条",
+          "supports": "1140战事与撤回",
+          "type": "primary"
+        },
+        {
+          "name": "《宋史》卷365",
+          "url": "https://zh.wikisource.org/wiki/宋史/卷365",
+          "locator": "岳飞传：十年诸将分布、郾城及奉诏班师段",
+          "supports": "岳家军作战主要节点",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "routes": [
+          {
+            "keys": [
+              "late_xiangyang",
+              "late_yancheng_hn"
+            ],
+            "type": "policy",
+            "label": "岳家军荆襄根据地与1140年郾城战区联系，不表示岳飞个人完整进军线路；关键节点概览，非精确古道或逐日轨迹"
+          }
+        ]
+      },
+      "routeAssessment": "襄阳—郾城是不同战区联系，不能读作岳飞个人连续行程；改policy类型，保留郾城双方战区。",
+      "uncertainty": "朱仙镇、战果数字及具体军制描写存在史料争议；未据这些细节加画部队。"
+    },
+    {
+      "id": "late_x_shaoxing_peace",
+      "status": "reviewed",
+      "findings": [
+        "淮水中流边界、唐邓割属与岁币条款可以直接核对；不得将整个边界简化成一条当代淮河线。"
+      ],
+      "evidence": [
+        {
+          "name": "《宋史》卷029",
+          "url": "https://zh.wikisource.org/wiki/宋史/卷029",
+          "locator": "绍兴十一年十一月金国誓书、十二月何铸等持誓书赴金分画地界条",
+          "supports": "1141议和条款及1142执行前阶段",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "本事件无军事箭头；临安、开封、襄阳为谈判双方与边境背景，不当作使节全程线路。",
+      "uncertainty": "原文为后世编纂史籍，有记录者立场；地理因果与现代比较为解释，不是原文逐句结论。"
+    },
+    {
+      "id": "late_jin_capital",
+      "status": "reviewed",
+      "findings": [
+        "1153迁中都与上京起点可证；迁都不是该年重新征服华北。"
+      ],
+      "evidence": [
+        {
+          "name": "北京市政府／北京西城《追根溯源话中都》",
+          "url": "https://www.beijing.gov.cn/renwen/sy/bq/qsbj/zxzp/202309/t20230922_3264652.html",
+          "locator": "2023-09-22正文1153年迁都、在辽南京基础上扩建段",
+          "supports": "1153金由上京迁中都及城市建设",
+          "type": "institution"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "上京—中都为迁都政治联系，保留policy类型，不改军事线。",
+      "uncertainty": "原文为后世编纂史籍，有记录者立场；地理因果与现代比较为解释，不是原文逐句结论。"
+    },
+    {
+      "id": "late_x_caishi",
+      "status": "reviewed",
+      "findings": [
+        "采石宋军与和州方向金军可以核对；原把完颜亮部标南京不合这场渡江战。"
+      ],
+      "evidence": [
+        {
+          "name": "《宋史》卷032",
+          "url": "https://zh.wikisource.org/wiki/宋史/卷032",
+          "locator": "绍兴三十一年十月至十一月：王权弃和州、虞允文采石拒渡、完颜亮转淮东",
+          "supports": "1161采石战区及金军北岸位置",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "forces": [
+          {
+            "name": "宋江防军",
+            "place": "late_x_caishi",
+            "note": "虞允文组织采石拒渡；只标有据战区，不表示某日完整兵力和营地。"
+          },
+          {
+            "name": "金军",
+            "place": "late_x_hezhou",
+            "note": "完颜亮部据和州方向尝试渡江；只标有据战区，不表示某日完整兵力和营地。"
+          }
+        ]
+      },
+      "routeAssessment": "保留和州—采石的尝试渡江方向；金军移至和州北岸相关战区。",
+      "uncertainty": "原文为后世编纂史籍，有记录者立场；地理因果与现代比较为解释，不是原文逐句结论。"
+    },
+    {
+      "id": "late_x_longxing",
+      "status": "reviewed",
+      "findings": [
+        "隆兴二年末和议定叔侄之国、岁贡改岁币并减十万，边界仍依绍兴和议，核心叙述可证。"
+      ],
+      "evidence": [
+        {
+          "name": "《宋史》卷033",
+          "url": "https://zh.wikisource.org/wiki/宋史/卷033",
+          "locator": "隆兴二年十一至十二月和议、乾道元年正月使金条",
+          "supports": "1164末至1165初叔侄关系与岁币调整",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "dateLabel": "1164年末—1165年初（隆兴和议）"
+      },
+      "routeAssessment": "没有军队移动；宋金城市只是和议双方及边境背景。",
+      "uncertainty": "原文为后世编纂史籍，有记录者立场；地理因果与现代比较为解释，不是原文逐句结论。"
+    },
+    {
+      "id": "late_x_kaixi",
+      "status": "reviewed",
+      "findings": [
+        "北伐为多个战区行动；没有证据把宋军全标襄阳、金军全标开封。"
+      ],
+      "evidence": [
+        {
+          "name": "《宋史》卷038",
+          "url": "https://zh.wikisource.org/wiki/宋史/卷038",
+          "locator": "开禧二年四至六月：唐、蔡、宿、泗等战区进兵与失利条",
+          "supports": "1206多路北伐",
+          "type": "primary"
+        },
+        {
+          "name": "《宋史》卷039",
+          "url": "https://zh.wikisource.org/wiki/宋史/卷039",
+          "locator": "嘉定元年正月函韩侂胄首、九月己未和议成条",
+          "supports": "1208议和与追责",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "forces": [],
+        "routes": []
+      },
+      "routeAssessment": "删除两个过度概括的军标；删除临安—襄阳—开封三点串线，避免错误暗示统一进军主线。",
+      "uncertainty": "本纪可核主要行动与议和，但各部逐日路线及本事件所有原有政治推论没有逐句史料对应。"
+    },
+    {
+      "id": "late_x_jin_south",
+      "status": "reviewed",
+      "findings": [
+        "1214中都至南京（汴京）迁都可直接核对；不要把金南京误认为今南京。"
+      ],
+      "evidence": [
+        {
+          "name": "《金史》卷14",
+          "url": "https://zh.wikisource.org/wiki/金史/卷14",
+          "locator": "贞祐二年五月决意南迁、壬午发中都及七月抵南京条",
+          "supports": "1214金宣宗迁汴",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "保留两都为迁移参照；未绘完整经行州县或朝廷军队线。",
+      "uncertainty": "原文为后世编纂史籍，有记录者立场；地理因果与现代比较为解释，不是原文逐句结论。"
+    },
+    {
+      "id": "late_x_xia_end",
+      "status": "reviewed",
+      "findings": [
+        "1226河西、灵州与1227围夏王城、投降可证；成吉思汗并非始终亲在兴庆城下。"
+      ],
+      "evidence": [
+        {
+          "name": "《元史》卷001",
+          "url": "https://zh.wikisource.org/wiki/元史/卷001",
+          "locator": "太祖二十一年丙戌河西西凉、十一月灵州；二十二年夏王城、六月夏主降、七月帝崩段",
+          "supports": "1226—1227灭夏阶段",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "武威—兴庆只保留军队作战阶段节点，不标为成吉思汗个人轨迹；兴庆双方为王城围攻战区。",
+      "uncertainty": "原文为后世编纂史籍，有记录者立场；地理因果与现代比较为解释，不是原文逐句结论。"
+    },
+    {
+      "id": "late_x_caizhou",
+      "status": "reviewed",
+      "findings": [
+        "1234蔡州终局可证；宋军与金守军属于不同阵营，原同标襄阳为显著错配。"
+      ],
+      "evidence": [
+        {
+          "name": "《宋史》卷041",
+          "url": "https://zh.wikisource.org/wiki/宋史/卷041",
+          "locator": "绍定六年十月江海领襄军合围蔡州；端平元年正月灭金、四月叙功条",
+          "supports": "1233—1234宋军参加蔡州围攻",
+          "type": "primary"
+        },
+        {
+          "name": "《元史》卷002",
+          "url": "https://zh.wikisource.org/wiki/元史/卷002",
+          "locator": "太宗六年甲午正月金主传位承麟、城拔段",
+          "supports": "1234蔡州陷落与金终结",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "routes": [
+          {
+            "keys": [
+              "late_x_xiangyang",
+              "late_x_caizhou"
+            ],
+            "type": "military",
+            "label": "江海领襄军于1233年参与蔡州围攻，1234年破城；关键节点概览，非精确古道或逐日轨迹"
+          }
+        ],
+        "forces": [
+          {
+            "name": "蒙古围城军",
+            "place": "late_x_caizhou",
+            "note": "蔡州围攻；只标有据战区，不表示某日完整兵力和营地。"
+          },
+          {
+            "name": "宋军",
+            "place": "late_x_caizhou",
+            "note": "江海等参加蔡州围攻；只标有据战区，不表示某日完整兵力和营地。"
+          },
+          {
+            "name": "金守军",
+            "place": "late_x_caizhou",
+            "note": "金廷终局防守；只标有据战区，不表示某日完整兵力和营地。"
+          }
+        ]
+      },
+      "routeAssessment": "宋军由荆襄参与蔡州围攻有据；保留此节点线；删除未由本次阅读直接证成的金廷开封—蔡州撤退军事线。",
+      "uncertainty": "原文为后世编纂史籍，有记录者立场；地理因果与现代比较为解释，不是原文逐句结论。"
+    },
+    {
+      "id": "late_x_duanping",
+      "status": "reviewed",
+      "findings": [
+        "空城无兵食、盛暑水潦与粮运不继有明确记述；地理财政联系有具体文本基础。"
+      ],
+      "evidence": [
+        {
+          "name": "《宋史》卷041",
+          "url": "https://zh.wikisource.org/wiki/宋史/卷041",
+          "locator": "端平元年八月河南新复郡县久废播种、九月师退无律条",
+          "supports": "1234进兵后粮食短缺与退却",
+          "type": "primary"
+        },
+        {
+          "name": "《宋史》卷417",
+          "url": "https://zh.wikisource.org/wiki/宋史/卷417",
+          "locator": "赵葵传端平元年段及乔行简收复三京上疏",
+          "supports": "汴堤破决、粮运不继及北兵反击",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "routes": [
+          {
+            "keys": [
+              "late_x_kaifeng",
+              "late_x_luoyang"
+            ],
+            "type": "military",
+            "label": "宋军收复汴洛目标节点；各部与阶段未合成同日一线；关键节点概览，非精确古道或逐日轨迹"
+          }
+        ],
+        "forces": [
+          {
+            "name": "宋北进军",
+            "place": "late_x_kaifeng",
+            "note": "汴洛收复战区；只标有据战区，不表示某日完整兵力和营地。"
+          }
+        ]
+      },
+      "routeAssessment": "保留开封—洛阳作为目标节点；寿州出发点及蒙古军精确驻洛阳未由已读段落证成，删除这两项。",
+      "uncertainty": "本传北兵开闸记述不等同已复原具体水工位置；不画开闸点和精确淹没范围。"
+    },
+    {
+      "id": "late_dali_campaign",
+      "status": "reviewed",
+      "findings": [
+        "临洮、分三道、过大渡河金沙江及大理城可在原文核对；原无路线的保守处理合理。"
+      ],
+      "evidence": [
+        {
+          "name": "《元史》卷004",
+          "url": "https://zh.wikisource.org/wiki/元史/卷004",
+          "locator": "宪宗三年癸丑八月至十二月征大理、甲寅班师段",
+          "supports": "1253出征、渡河与1254后续",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "不凭现代直线复原跨横断山区军路；只留大理目标点。",
+      "uncertainty": "逐道古地名与渡口坐标尚未校准，因此不新画三军路线。"
+    },
+    {
+      "id": "late_shangdu_build",
+      "status": "reviewed",
+      "findings": [
+        "1256起营建可证，但元代双都联系属于后续制度，不能当成1256已存在的完整网络。"
+      ],
+      "evidence": [
+        {
+          "name": "《元史》卷004",
+          "url": "https://zh.wikisource.org/wiki/元史/卷004",
+          "locator": "丙辰三月命子聪卜地桓州东、滦水北城开平府段",
+          "supports": "1256营建开平",
+          "type": "primary"
+        },
+        {
+          "name": "UNESCO：Site of Xanadu",
+          "url": "https://whc.unesco.org/en/list/1389/",
+          "locator": "Description首段及Outstanding Universal Value中1256设计、1263—1273都城和后续夏都段",
+          "supports": "1256建设与后来上都地位的区别",
+          "type": "institution"
+        }
+      ],
+      "changes": {
+        "routes": []
+      },
+      "routeAssessment": "删除1256条目的上都—北京双都线；后续双都联系放元代都城事件解释。",
+      "uncertainty": "原文为后世编纂史籍，有记录者立场；地理因果与现代比较为解释，不是原文逐句结论。"
+    },
+    {
+      "id": "late_x_diaoyu",
+      "status": "reviewed",
+      "findings": [
+        "原把蒙哥所部直接定位重庆会混同前线；蒙哥崩于钓鱼山与另遣军攻重庆应区分。"
+      ],
+      "evidence": [
+        {
+          "name": "《元史》卷003",
+          "url": "https://zh.wikisource.org/wiki/元史/卷003",
+          "locator": "宪宗九年己未二月至七月钓鱼城攻守、辛亥留兵攻重庆、癸亥崩于钓鱼山段",
+          "supports": "1259围钓鱼城与蒙哥死亡地点",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "forces": [
+          {
+            "name": "宋钓鱼城守军",
+            "place": "late_x_hechuan",
+            "note": "钓鱼城防御；只标有据战区，不表示某日完整兵力和营地。"
+          },
+          {
+            "name": "蒙古围城军",
+            "place": "late_x_hechuan",
+            "note": "蒙哥围钓鱼城相关战区；只标有据战区，不表示某日完整兵力和营地。"
+          }
+        ]
+      },
+      "routeAssessment": "两军移至合川钓鱼城战区；成都—合川—重庆继续仅作四川多战区policy联系。",
+      "uncertainty": "蒙哥具体死因争议保留，不用后世传说推算射击点或精确兵阵。"
+    },
+    {
+      "id": "late_x_toluid_war",
+      "status": "reviewed",
+      "findings": [
+        "1260—1264的现有修正已与本纪相合；燕京是征军资源节点，不能误读为两军主战场。"
+      ],
+      "evidence": [
+        {
+          "name": "《元史》卷004",
+          "url": "https://zh.wikisource.org/wiki/元史/卷004",
+          "locator": "中统元年三月至五月开平即位、阿里不哥称号与征军驻燕京近地条",
+          "supports": "1260争位开始及燕京附近征军",
+          "type": "primary"
+        },
+        {
+          "name": "《元史》卷005",
+          "url": "https://zh.wikisource.org/wiki/元史/卷005",
+          "locator": "至元元年七月庚子阿里不哥归条",
+          "supports": "1264争位主要阶段终结",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "forces": [
+          {
+            "name": "忽必烈方面调集军队",
+            "place": "late_x_beijing",
+            "note": "1260年征诸路兵驻燕京近地，并非争位主战场；只标有据战区，不表示某日完整兵力和营地。"
+          }
+        ]
+      },
+      "routeAssessment": "保留上都—燕京policy联系；燕京军标注明调集军队，不把阿里不哥放进中国范围内虚构营地。",
+      "uncertainty": "原文为后世编纂史籍，有记录者立场；地理因果与现代比较为解释，不是原文逐句结论。"
+    },
+    {
+      "id": "late_x_litan",
+      "status": "reviewed",
+      "findings": [
+        "李璮在济南反叛与围城，原双方部队都放北京错误。"
+      ],
+      "evidence": [
+        {
+          "name": "《元史》卷005",
+          "url": "https://zh.wikisource.org/wiki/元史/卷005",
+          "locator": "中统三年二月李璮据济南、围济南与七月甲戌被执条；十二月分管军民条",
+          "supports": "1262济南战事及世侯权力调整",
+          "type": "primary"
+        },
+        {
+          "name": "《元史》卷156",
+          "url": "https://zh.wikisource.org/wiki/元史/卷156",
+          "locator": "张弘范传中统三年从合必赤讨济南、城西布营段",
+          "supports": "围济南与战后分权背景",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "place": "late_x_jinan",
+        "forces": [
+          {
+            "name": "李璮部",
+            "place": "late_x_jinan",
+            "note": "据济南反叛；只标有据战区，不表示某日完整兵力和营地。"
+          },
+          {
+            "name": "忽必烈派遣军",
+            "place": "late_x_jinan",
+            "note": "围攻济南；只标有据战区，不表示某日完整兵力和营地。"
+          }
+        ]
+      },
+      "routeAssessment": "军队与主焦点移济南；济南—燕京保留为地方与中央权力联系。",
+      "uncertainty": "原文为后世编纂史籍，有记录者立场；地理因果与现代比较为解释，不是原文逐句结论。"
+    },
+    {
+      "id": "late_x_dadu",
+      "status": "reviewed",
+      "findings": [
+        "1267建设与1272改名不是同一时间；原正文已区分，保留。"
+      ],
+      "evidence": [
+        {
+          "name": "《元史》卷006",
+          "url": "https://zh.wikisource.org/wiki/元史/卷006",
+          "locator": "至元四年正月城大都、四月新筑宫城条",
+          "supports": "1267营建工程",
+          "type": "primary"
+        },
+        {
+          "name": "《元史》卷007",
+          "url": "https://zh.wikisource.org/wiki/元史/卷007",
+          "locator": "至元九年二月改中都为大都条",
+          "supports": "1272改称大都",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "北京、上都为都城体系参照，不画粮船、军队的假想线路。",
+      "uncertainty": "原文为后世编纂史籍，有记录者立场；地理因果与现代比较为解释，不是原文逐句结论。"
+    },
+    {
+      "id": "late_xiangyang_siege",
+      "status": "reviewed",
+      "findings": [
+        "1268—1273襄樊围攻起止可证；原襄阳直指杭州军事线跨入后续1274—1276战争。"
+      ],
+      "evidence": [
+        {
+          "name": "《宋史》卷046",
+          "url": "https://zh.wikisource.org/wiki/宋史/卷046",
+          "locator": "咸淳四年正月白河口万山鹿门筑堡、九月始围襄樊条",
+          "supports": "1268围攻起点",
+          "type": "primary"
+        },
+        {
+          "name": "《元史》卷006",
+          "url": "https://zh.wikisource.org/wiki/元史/卷006",
+          "locator": "至元五年七月议筑白河口鹿门山、九月阿术围樊城条",
+          "supports": "1268封锁与围攻",
+          "type": "primary"
+        },
+        {
+          "name": "《元史》卷008",
+          "url": "https://zh.wikisource.org/wiki/元史/卷008",
+          "locator": "至元十年正月破樊城、二月丁未吕文焕降条",
+          "supports": "1273襄阳投降",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "routes": []
+      },
+      "routeAssessment": "删除跨期襄阳—杭州军事箭头；保留有据的襄樊双方长期战区标记。",
+      "uncertainty": "巨石砲与回回砲相关材料仍应区分制造者、到军时间和两城具体攻破过程；未画器械精确射程。"
+    },
+    {
+      "id": "late_yuan_found",
+      "status": "reviewed",
+      "findings": [
+        "1271定国号并不等于该年统一全国；行省为持续发展，原分阶段叙述可保留。"
+      ],
+      "evidence": [
+        {
+          "name": "《元史》卷007",
+          "url": "https://zh.wikisource.org/wiki/元史/卷007",
+          "locator": "至元八年十一月定国号大元诏与九年二月改中都大都条",
+          "supports": "1271国号及1272城名",
+          "type": "primary"
+        },
+        {
+          "name": "《元史》卷009",
+          "url": "https://zh.wikisource.org/wiki/元史/卷009",
+          "locator": "至元十三年六月于鄂州临安置行省条及校勘",
+          "supports": "1276随战争发展的行省设置",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "四地点分别为都城、蒙古政治中心、西南与江南治理参照，没有军队移动需要新画。",
+      "uncertainty": "本纪行尚书／中书省的字样有校勘，不能据单字断定整套行省制度在同日定型。"
+    },
+    {
+      "id": "late_x_dingjiazhou",
+      "status": "reviewed",
+      "findings": [
+        "原引用本纪卷九从1276开始，补伯颜传具体出处；贾似道后军在丁家洲战场，不是在南京。"
+      ],
+      "evidence": [
+        {
+          "name": "《元史》卷127",
+          "url": "https://zh.wikisource.org/wiki/元史/卷127",
+          "locator": "伯颜传至元十一年九月襄阳出师、十二月鄂汉；十二年正月至三月丁家洲与建康段",
+          "supports": "1274—1275水陆进军阶段与丁家洲战事",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "routes": [
+          {
+            "keys": [
+              "late_x_xiangyang",
+              "late_x_jiangxia",
+              "late_x_dingjiazhou",
+              "late_x_nanjing"
+            ],
+            "type": "military",
+            "label": "伯颜军1274年出襄阳、经鄂汉，1275年丁家洲战后趋建康的分期节点；关键节点概览，非精确古道或逐日轨迹"
+          }
+        ],
+        "forces": [
+          {
+            "name": "元军",
+            "place": "late_x_dingjiazhou",
+            "note": "丁家洲交战；只标有据战区，不表示某日完整兵力和营地。"
+          },
+          {
+            "name": "贾似道部宋军",
+            "place": "late_x_dingjiazhou",
+            "note": "丁家洲后军及溃败；只标有据战区，不表示某日完整兵力和营地。"
+          }
+        ]
+      },
+      "routeAssessment": "保留襄阳—江夏—丁家洲—建康阶段节点，标签明确横跨1274—1275；贾似道军移丁家洲。",
+      "uncertainty": "本传为胜方记录，夸大战果和道德修辞不能直接转换为精确伤亡、兵力图。"
+    },
+    {
+      "id": "late_x_linan_fall",
+      "status": "reviewed",
+      "findings": [
+        "临安投降和福建抵抗属于不同地点阶段；主焦点原为福州会偏离标题。"
+      ],
+      "evidence": [
+        {
+          "name": "《元史》卷009",
+          "url": "https://zh.wikisource.org/wiki/元史/卷009",
+          "locator": "至元十三年正月至三月临安受降、二王遁走、六月福建聚兵条",
+          "supports": "1276首都投降与福建持续抵抗",
+          "type": "primary"
+        },
+        {
+          "name": "《元史》卷127",
+          "url": "https://zh.wikisource.org/wiki/元史/卷127",
+          "locator": "伯颜传至元十二年十一月分三道会临安、十三年临安受降段",
+          "supports": "江东至临安的多路推进",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "place": "late_x_hangzhou"
+      },
+      "routeAssessment": "主焦点改杭州；保留江东—临安作为多路进军方向、临安—福州作为宗室抵抗联系，不能误读为全军随撤。",
+      "uncertainty": "三路元军经行不同，现有二点箭头只表示一个方向，不覆盖全部路线。"
+    },
+    {
+      "id": "late_yamen_end",
+      "status": "reviewed",
+      "findings": [
+        "主要纪年、水源封锁和海战可证；补具体将传，避免仅指向不直接叙此战的本纪。"
+      ],
+      "evidence": [
+        {
+          "name": "《元史》卷156",
+          "url": "https://zh.wikisource.org/wiki/元史/卷156",
+          "locator": "张弘范传至元十六年正月潮阳出舶、次崖山断汲路、二月癸未海战段",
+          "supports": "1279崖山水战与宋廷终结",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "保留双方在崖山海域，不据海风、潮势描写硬画舰队阵型。",
+      "uncertainty": "败亡人数和文献中的夸饰应谨慎，陆秀夫结局亦保留记录来源性质，不作人口统计。"
+    },
+    {
+      "id": "late_shoushi_calendar",
+      "status": "reviewed",
+      "findings": [
+        "1280编成与1281施行的现有区分可证；观测与计算并非单人一日完成。"
+      ],
+      "evidence": [
+        {
+          "name": "《元史》卷052",
+          "url": "https://zh.wikisource.org/wiki/元史/卷052",
+          "locator": "历志一开篇：至元十三年诏改历、十七年冬至成历、十八年颁行段",
+          "supports": "1276启动、1280编成、1281颁行",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "登封与大都为观测和中央编历参照，不新画全国测站范围。",
+      "uncertainty": "原文为后世编纂史籍，有记录者立场；地理因果与现代比较为解释，不是原文逐句结论。"
+    },
+    {
+      "id": "late_x_yuan_seagrain",
+      "status": "reviewed",
+      "findings": [
+        "1282为试办，首运次年始到直沽；航线其后多次改变。",
+        "原把刘家港设在张家港错误，应为太仓浏河一带。"
+      ],
+      "evidence": [
+        {
+          "name": "《元史》卷093",
+          "url": "https://zh.wikisource.org/wiki/元史/卷093",
+          "locator": "食货志海运：至元十九年造船试运、明年至直沽；初海运道刘家港、二十九年与三十年改道段",
+          "supports": "1282试运、1283到达及刘家港节点",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "places": [
+          "late_review_liujia",
+          "late_x_tianjin",
+          "late_x_beijing"
+        ],
+        "place": "late_review_liujia",
+        "action": "1282年朝廷命罗璧、朱清、张瑄等造海船试办漕粮海运，首运次年到达直沽；此后扩大规模，并在1292—1293年前后调整海路。",
+        "routes": [
+          {
+            "keys": [
+              "late_review_liujia",
+              "late_x_tianjin",
+              "late_x_beijing"
+            ],
+            "type": "supply",
+            "label": "江南刘家港、直沽接运与大都粮食供给联系；1282试办后航路多次变化；关键节点概览，非精确古道或逐日轨迹"
+          }
+        ]
+      },
+      "routeAssessment": "改刘家港—直沽—大都为海陆转运相关节点，不画沿海贴岸曲线为唯一元代航路。",
+      "uncertainty": "初期所称上海、刘家港与后期改道不能合成同年航迹；古岸线、港池与风信会改变具体航行。"
+    },
+    {
+      "id": "late_x_nayan",
+      "status": "limited",
+      "findings": [
+        "本纪所称北京并非现代北京，不能自动映射今北京；乃颜战事覆盖多个古地名。",
+        "开原点不等于已核准撒儿都鲁等主战地，原两军同标开原过度具体。"
+      ],
+      "evidence": [
+        {
+          "name": "《元史》卷014",
+          "url": "https://zh.wikisource.org/wiki/元史/卷014",
+          "locator": "至元二十四年四月乃颜反、五月帝发上都、六月撒儿都鲁与七月咸平瀋州、八月还上都条",
+          "supports": "1287东征阶段及东北多处战事",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "routes": [],
+        "forces": [],
+        "spatialRole": "东北战争区域参照；撒儿都鲁、干大利斡鲁脱等主战古地名尚未完成坐标校准"
+      },
+      "routeAssessment": "删除北京—开原关联线和开原双方军标；开原只保留东北区域参照，不视作已证实战斗点。",
+      "uncertainty": "古地名尚未对校到可用于地图的地点，军队具体位置与全路线保留待考。"
+    },
+    {
+      "id": "late_yuan_canal",
+      "status": "reviewed",
+      "findings": [
+        "1289与1293两段工程可核，不应说成一条运河在同一日建成。"
+      ],
+      "evidence": [
+        {
+          "name": "《元史》卷064",
+          "url": "https://zh.wikisource.org/wiki/元史/卷064",
+          "locator": "河渠志：会通河至元二十六年寿张至临清工程；通惠河二十九年春至三十年秋工程段",
+          "supports": "1289会通河及1292—1293通惠河",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "杭州—临清—北京仅为南北供粮节点联系，保留supply而非实际古河道。",
+      "uncertainty": "河名、堰闸与转运阶段复杂，未核准每一段通航能力，不据现代大运河线重绘元代全程。"
+    },
+    {
+      "id": "late_x_yuan_exams",
+      "status": "reviewed",
+      "findings": [
+        "1313定制、1315取士可证，原文已区分；族群分类与考试场次差异有明确制度记载。"
+      ],
+      "evidence": [
+        {
+          "name": "《元史》卷025",
+          "url": "https://zh.wikisource.org/wiki/元史/卷025",
+          "locator": "延祐二年二月会试、三月乙卯廷试及五十六人赐第条",
+          "supports": "1315首次延祐取士",
+          "type": "primary"
+        },
+        {
+          "name": "《元史》卷081",
+          "url": "https://zh.wikisource.org/wiki/元史/卷081",
+          "locator": "选举志科目：皇庆二年定制、蒙古色目二场汉南三场及分榜段",
+          "supports": "1313定制与分类考试规则",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "北京为廷试与中央政策点，杭州为士人区域背景，不意味着所有考生从此出发。",
+      "uncertainty": "原文为后世编纂史籍，有记录者立场；地理因果与现代比较为解释，不是原文逐句结论。"
+    },
+    {
+      "id": "late_x_two_capitals",
+      "status": "reviewed",
+      "findings": [
+        "战争涉及上都、京畿、辽东及关口，并非两座城各自孤立一战。",
+        "原两集团都标大都会掩盖对立，按政治集团中心分别标上都、大都。"
+      ],
+      "evidence": [
+        {
+          "name": "《元史》卷032",
+          "url": "https://zh.wikisource.org/wiki/元史/卷032",
+          "locator": "天历元年九至十月即位、上都军破居庸与古北口、榆河白浮交战及上都败降段",
+          "supports": "1328两都集团战争与外围交通关口",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "forces": [
+          {
+            "name": "大都拥立集团军队",
+            "place": "late_x_beijing",
+            "note": "大都政权与京畿防御中心；只标有据战区，不表示某日完整兵力和营地。"
+          },
+          {
+            "name": "上都拥立集团军队",
+            "place": "late_x_shangdu",
+            "note": "上都政权据点；出击部队不全留城内；只标有据战区，不表示某日完整兵力和营地。"
+          }
+        ]
+      },
+      "routeAssessment": "两都policy关系保留；军标仅表示拥立集团的据点，不作全军某日位置。",
+      "uncertainty": "上都拥立集团亦在京畿作战，中心标记不得解释成全部部队驻上都。"
+    },
+    {
+      "id": "late_x_jialu_river",
+      "status": "reviewed",
+      "findings": [
+        "治河征发有精确本纪记录，因果需区分工程负担与多重社会危机。",
+        "原开封—济宁supply线不是原文明示粮运路线，也不能当黄河故道。"
+      ],
+      "evidence": [
+        {
+          "name": "《元史》卷042",
+          "url": "https://zh.wikisource.org/wiki/元史/卷042",
+          "locator": "至正十一年四月壬午诏开黄河故道、贾鲁与民夫戍军征发条",
+          "supports": "1351治河及大规模征役",
+          "type": "primary"
+        },
+        {
+          "name": "《元史》卷066",
+          "url": "https://zh.wikisource.org/wiki/元史/卷066",
+          "locator": "河渠志河防：至正十一年贾鲁治河全过程及篇末史臣议论",
+          "supports": "工程阶段、黄河故道与役民负担",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "routes": []
+      },
+      "routeAssessment": "删除缺依据的供给线；地点只为汴梁征发及运河关联背景，不据此画河流改道。",
+      "uncertainty": "石人传闻并非可照字面证实的起义原因；具体黄陵冈等工程点尚未坐标校准。"
+    },
+    {
+      "id": "late_x_redturban",
+      "status": "reviewed",
+      "findings": [
+        "1351颍州起事与1358汴梁事件相差七年；原军标在开封混入后来阶段。"
+      ],
+      "evidence": [
+        {
+          "name": "《元史》卷042",
+          "url": "https://zh.wikisource.org/wiki/元史/卷042",
+          "locator": "至正十一年五月辛亥刘福通陷颍州、六月扩至朱皋罗山等条",
+          "supports": "1351颍州起事及初期扩展",
+          "type": "primary"
+        },
+        {
+          "name": "《明史》卷1",
+          "url": "https://zh.wikisource.org/wiki/明史/卷1",
+          "locator": "至正十八年刘福通破汴梁段",
+          "supports": "1358而非1351进入汴梁",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "place": "late_x_yingzhou",
+        "places": [
+          "late_x_yingzhou"
+        ],
+        "routes": [],
+        "forces": [
+          {
+            "name": "刘福通部红巾军",
+            "place": "late_x_yingzhou",
+            "note": "1351年颍州起事初期；只标有据战区，不表示某日完整兵力和营地。"
+          }
+        ]
+      },
+      "routeAssessment": "主点及刘福通部改颍州；删除颍州—开封跨期线和元军在开封的未证军标。",
+      "uncertainty": "起义口号、石人传说与宗教动员需分层解释，不据官方“妖寇”等贬称断定全部参与者动机。"
+    },
+    {
+      "id": "late_x_jiqing",
+      "status": "reviewed",
+      "findings": [
+        "渡江在1355、取集庆在1356应区分；采石至集庆为分期行动有据。"
+      ],
+      "evidence": [
+        {
+          "name": "《明史》卷1",
+          "url": "https://zh.wikisource.org/wiki/明史/卷1",
+          "locator": "至正十五年六月牛渚渡江、采石太平；十六年二月采石、三月集庆改应天段",
+          "supports": "1355渡江与1356夺集庆",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "routes": [
+          {
+            "keys": [
+              "late_x_caishi",
+              "late_x_nanjing"
+            ],
+            "type": "military",
+            "label": "朱元璋部1355年渡江占采石、1356年再战采石后取集庆的分期节点；关键节点概览，非精确古道或逐日轨迹"
+          }
+        ]
+      },
+      "routeAssessment": "保留采石—集庆节点，标签明示1355—1356分期；双方集庆军标仅指该城攻守。",
+      "uncertainty": "原文为后世编纂史籍，有记录者立场；地理因果与现代比较为解释，不是原文逐句结论。"
+    },
+    {
+      "id": "late_x_poyang",
+      "status": "reviewed",
+      "findings": [
+        "救洪都是战略目的；朱元璋次湖口后陈友谅解围迎战，不应画成朱军先到洪都再倒转鄱阳湖。"
+      ],
+      "evidence": [
+        {
+          "name": "《明史》卷1",
+          "url": "https://zh.wikisource.org/wiki/明史/卷1",
+          "locator": "至正二十三年七月癸酉率救洪都、癸未次湖口及陈友谅解围迎鄱阳；八月湖口战段",
+          "supports": "1363救援目的与实际湖战次序",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "routes": [
+          {
+            "keys": [
+              "late_x_nanjing",
+              "late_x_poyang"
+            ],
+            "type": "military",
+            "label": "朱元璋率军救洪都、次湖口后与陈友谅战于鄱阳湖；不经画洪都为已到达站；关键节点概览，非精确古道或逐日轨迹"
+          }
+        ],
+        "forces": [
+          {
+            "name": "朱元璋部",
+            "place": "late_x_poyang",
+            "note": "鄱阳湖交战；只标有据战区，不表示某日完整兵力和营地。"
+          },
+          {
+            "name": "陈友谅部",
+            "place": "late_x_poyang",
+            "note": "解洪都围后迎战鄱阳湖；只标有据战区，不表示某日完整兵力和营地。"
+          }
+        ]
+      },
+      "routeAssessment": "删除洪都作为朱军到达节点；双方放鄱阳湖，保留应天—鄱阳湖相关进军方向。",
+      "uncertainty": "湖口、康郎山、泾江口的古水域和战舰位置不由现代岸线直接推定。"
+    },
+    {
+      "id": "late_x_pingjiang",
+      "status": "reviewed",
+      "findings": [
+        "围城始于1366，1367城破；原单年若理解为整个围城时长会失真。"
+      ],
+      "evidence": [
+        {
+          "name": "《明史》卷1",
+          "url": "https://zh.wikisource.org/wiki/明史/卷1",
+          "locator": "至正二十六年冬围平江、二十七年九月辛巳克平江段",
+          "supports": "1366—1367围城与张士诚败亡",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "dateLabel": "1366—1367年",
+        "routes": [
+          {
+            "keys": [
+              "late_x_nanjing",
+              "late_x_pingjiang"
+            ],
+            "type": "policy",
+            "label": "应天决策中心与徐达等围攻平江的政治军事目标联系，非出发军路；关键节点概览，非精确古道或逐日轨迹"
+          }
+        ]
+      },
+      "routeAssessment": "保留平江双方军标；应天—平江改为决策中心与围城目标policy联系，不假设徐达从应天直线出发。",
+      "uncertainty": "原文为后世编纂史籍，有记录者立场；地理因果与现代比较为解释，不是原文逐句结论。"
+    },
+    {
+      "id": "late_ming_found",
+      "status": "reviewed",
+      "findings": [
+        "1368建国与攻入元都是同年不同阶段；元帝北走不等于所有元朝势力消失。",
+        "原南京—北京二点军事线省略有明确记载的临清集结，且容易穿越无据地带。"
+      ],
+      "evidence": [
+        {
+          "name": "《明史》卷2",
+          "url": "https://zh.wikisource.org/wiki/明史/卷2",
+          "locator": "洪武元年正月乙亥即帝位定国号；闰七月徐达会临清、克通州、元帝趋上都；八月庚午入元都段",
+          "supports": "1368建国与北伐、元廷北撤",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "places": [
+          "late_nanjing",
+          "late_beijing",
+          "late_linqing"
+        ],
+        "routes": [
+          {
+            "keys": [
+              "late_linqing",
+              "late_beijing"
+            ],
+            "type": "military",
+            "label": "徐达1368年闰七月会军临清，经通州进取大都；中间未全画；关键节点概览，非精确古道或逐日轨迹"
+          }
+        ]
+      },
+      "routeAssessment": "改画已核的临清—大都末阶段军队节点；南京保留建国主点，不拼作同一支军出发坐标。",
+      "uncertainty": "原文为后世编纂史籍，有记录者立场；地理因果与现代比较为解释，不是原文逐句结论。"
+    }
+  ],
+  "places": {
+    "late_review_yingtian": {
+      "name": "应天府／南京（今河南商丘一带，非今南京）",
+      "coord": [
+        115.65,
+        34.4
+      ]
+    },
+    "late_review_yingzhou_hb": {
+      "name": "郢州（今湖北钟祥一带，概略）",
+      "coord": [
+        112.59,
+        31.17
+      ]
+    },
+    "late_review_liujia": {
+      "name": "刘家港（今江苏太仓浏河一带，非张家港；概略）",
+      "coord": [
+        121.1,
+        31.5
+      ]
+    }
+  }
+}

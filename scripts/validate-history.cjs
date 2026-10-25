@@ -57,7 +57,25 @@ assert(reviewed('late_jiaozi').sources.some(k=>S[k].url.includes('/宋史/卷181
 assert(reviewed('late_x_toluid_war').sources.some(k=>S[k].url.endsWith('/元史/卷005')&&S[k].locator.includes('七月庚子')));
 assert(!reviewed('late_x_toluid_war').forces.some(f=>f.name.includes('阿里不哥')));
 assert(reviewed('late_x_yongxi').sources.some(k=>S[k].url.endsWith('/遼史/卷11')));
-const canonical=s=>new URL(s.canonicalUrl||s.url).href.split('#')[0];
+const canonical=s=>{const u=new URL(s.canonicalUrl||s.url);u.hash='';u.pathname=decodeURIComponent(u.pathname).normalize('NFC').replace(/\/+$/,'');return u.href;};
 assert.equal(new Set(Object.values(S).map(canonical)).size,Object.keys(S).length,'Duplicate source records');
 for(const e of E)assert.equal(new Set(e.sources.map(k=>canonical(S[k]))).size,e.sources.length,e.id+' duplicate evidence');
 console.log('PASS audit regressions: Red Cliffs nodes; contested tax chronology; exact Jiaozi/Yuan/Liao citations; source URL deduplication.');
+// Every shipping event must have a traceable review, not merely a book-directory link.
+assert.equal(coverage.reviewedEvents,E.length,'Incomplete event review ledger');
+const ledger=JSON.parse(fs.readFileSync(path.join(root,'dist/event-reviews.json'),'utf8'));
+assert.equal(ledger.covered,E.length);assert.equal(ledger.events.length,E.length);
+assert.equal(new Set(ledger.events.map(e=>e.id)).size,E.length);
+for(const e of E){
+ assert(e.audit&&['reviewed','limited'].includes(e.audit.status),e.id+' missing audit');
+ assert(e.audit.findings.length&&e.audit.routeAssessment&&e.audit.uncertainty,e.id+' incomplete audit');
+ assert(e.audit.evidence.length||e.audit.status==='limited',e.id+' missing precise evidence');
+ for(const a of e.audit.evidence){assert(a.locator&&a.supports&&a.name&&/^https:\/\//.test(a.url));assert(S[a.sourceId],e.id+' missing evidence source');assert.equal(canonical(S[a.sourceId]),canonical({url:a.url}));}
+ assert(e.forces.every(f=>e.places.includes(f.place)),e.id+' army outside reviewed event places');
+ assert(!e.routes.some(r=>r.type==='military'&&/不同现场|不表示同一军队|空间联系/.test(r.label)),e.id+' spatial relation mislabeled military');
+}
+assert(reviewed('late_x_yingchang').forces.every(f=>f.place!=='late_x_datong'),'1370 does not borrow 1369 Datong');
+assert(reviewed('late_x_ningyuan1626').forces.find(f=>f.name.includes('明守军')).place==='late_x_ningyuan');
+assert(reviewed('late_x_wuqiao').forces.filter(f=>f.name.includes('明')).every(f=>f.place!=='late_x_shenyang'));
+assert.equal(reviewed('late_x_salt1831').year,1832,'Daoguang 12 is 1832');
+console.log(`PASS all ${ledger.covered} event reviews; ${ledger.limited} explicitly limited; reviewed source locators, scene consistency and corrected chronology.`);

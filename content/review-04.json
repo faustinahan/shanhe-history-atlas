@@ -1,0 +1,2055 @@
+{
+  "reviewedAt": "2026-10-25",
+  "events": [
+    {
+      "id": "late_x_north1368",
+      "status": "reviewed",
+      "evidence": [
+        {
+          "name": "《明史》卷2",
+          "url": "https://zh.wikisource.org/wiki/明史/卷2",
+          "locator": "洪武元年四月、闰七月、八月条",
+          "supports": "取河南、临清会师、克通州与徐达进入元都",
+          "type": "primary"
+        }
+      ],
+      "findings": [
+        "原卷1未覆盖1368年入大都过程，补卷2；北伐与明朝成立不是同一日期。"
+      ],
+      "routeAssessment": "保留开封至大都阶段联系，补临清与通州可证节点；不标未核实的同日元守军位置。",
+      "changes": {
+        "places": [
+          "late_x_beijing",
+          "late_x_nanjing",
+          "late_x_kaifeng",
+          "late_audit_linqing",
+          "late_audit_tongzhou"
+        ],
+        "routes": [
+          {
+            "keys": [
+              "late_x_kaifeng",
+              "late_audit_linqing",
+              "late_audit_tongzhou",
+              "late_x_beijing"
+            ],
+            "label": "徐达北伐从河南阶段至临清、通州、元都的相关节点；非精确古道或同日位置",
+            "type": "military"
+          }
+        ],
+        "forces": [
+          {
+            "name": "徐达所率明军",
+            "place": "late_x_beijing",
+            "note": "洪武元年八月进入元都的事件节点；非全程即时位置。"
+          }
+        ]
+      },
+      "uncertainty": "史籍为后世编纂，未将兵数或伤亡概数当作精确统计。"
+    },
+    {
+      "id": "late_x_yingchang",
+      "status": "reviewed",
+      "evidence": [
+        {
+          "name": "《明史》卷126",
+          "url": "https://zh.wikisource.org/wiki/明史/卷126",
+          "locator": "李文忠传，洪武三年分道北征、出野狐岭至应昌段",
+          "supports": "李文忠1370年出野狐岭、经开平进趋应昌",
+          "type": "primary"
+        }
+      ],
+      "findings": [
+        "原大同军队标记借用了1369年的活动；1370年应昌战役应据本年出野狐岭路线。"
+      ],
+      "routeAssessment": "改为野狐岭—开平—应昌关键节点，李文忠部标在应昌战区，不再把大同当此役位置。",
+      "changes": {
+        "places": [
+          "late_x_yingchang",
+          "late_x_beijing",
+          "late_x_datong",
+          "late_audit_yehuling",
+          "late_x_shangdu"
+        ],
+        "routes": [
+          {
+            "keys": [
+              "late_audit_yehuling",
+              "late_x_shangdu",
+              "late_x_yingchang"
+            ],
+            "label": "李文忠洪武三年出野狐岭、经开平至应昌的关键节点；非逐日路线",
+            "type": "military"
+          }
+        ],
+        "forces": [
+          {
+            "name": "李文忠所部明军",
+            "place": "late_x_yingchang",
+            "note": "据本传攻应昌段标战区。"
+          },
+          {
+            "name": "北元相关力量",
+            "place": "late_x_yingchang",
+            "note": "政治中心及遭攻击地区；不表示元嗣君始终留守。"
+          }
+        ]
+      },
+      "uncertainty": "史籍为后世编纂，未将兵数或伤亡概数当作精确统计。"
+    },
+    {
+      "id": "late_x_baochao",
+      "status": "reviewed",
+      "evidence": [
+        {
+          "name": "《明史》卷81",
+          "url": "https://zh.wikisource.org/wiki/明史/卷81",
+          "locator": "食货五·钱钞，洪武七年设司、次年始造钞及后文币值段",
+          "supports": "提举司创设1374、发行1375，后续折收与贬值",
+          "type": "primary"
+        }
+      ],
+      "findings": [
+        "将设提举司与次年造钞分开；南京—北京供给线不为1375年发行事实所必需且无本条证据。"
+      ],
+      "routeAssessment": "删除借两京表示宝钞运输的供给箭头，不把货币制度画成一次运输。",
+      "changes": {
+        "action": "洪武七年（1374）设宝钞提举司，次年（1375）诏造大明宝钞并令通行。其运行依赖税收接受、发行数量与收兑安排，法令规定的名义比价不能保证实际购买力；后续对昏钞换发和折收的规则分期调整。",
+        "routes": []
+      },
+      "uncertainty": "史籍为后世编纂，未将兵数或伤亡概数当作精确统计。"
+    },
+    {
+      "id": "late_ming_chancellor",
+      "status": "reviewed",
+      "evidence": [
+        {
+          "name": "《明史》卷2",
+          "url": "https://zh.wikisource.org/wiki/明史/卷2",
+          "locator": "洪武十三年正月条",
+          "supports": "胡惟庸被诛、罢中书省、废丞相及改定六部",
+          "type": "primary"
+        }
+      ],
+      "findings": [
+        "1380年废丞相纪年可证，六部直接对皇帝负责与后续内阁发展应分期。"
+      ],
+      "routeAssessment": "本条无军队路线；地点只作相关地区参照。",
+      "changes": {},
+      "uncertainty": "胡惟庸案的罪名是官修叙述，不能把指控本身当作已经独立证实。"
+    },
+    {
+      "id": "late_ming_yunnan",
+      "status": "reviewed",
+      "evidence": [
+        {
+          "name": "《明史》卷2",
+          "url": "https://zh.wikisource.org/wiki/明史/卷2",
+          "locator": "洪武十四年九月、十二月条",
+          "supports": "命傅友德等征云南，白石江取曲靖",
+          "type": "primary"
+        },
+        {
+          "name": "《明史》卷3",
+          "url": "https://zh.wikisource.org/wiki/明史/卷3",
+          "locator": "洪武十五年正月、闰二月与十六年三月条",
+          "supports": "云南、大理接收及沐英留镇",
+          "type": "primary"
+        }
+      ],
+      "findings": [
+        "1381是出兵年，昆明、大理接收延至1382；补具体年次，不能压成一年完成。"
+      ],
+      "routeAssessment": "所列安顺—曲靖—昆明仅是概略进军节点，不表示三将共走一路；安顺出发细段未由本纪证实，缩为曲靖至昆明已证节点。",
+      "changes": {
+        "dateLabel": "1381—1382年（出兵与接收）",
+        "routes": [
+          {
+            "keys": [
+              "late_qujing",
+              "late_kunming"
+            ],
+            "label": "曲靖战后进取云南省城的关键节点；不含全部分军及大理方向",
+            "type": "military"
+          }
+        ]
+      },
+      "uncertainty": "史籍为后世编纂，未将兵数或伤亡概数当作精确统计。"
+    },
+    {
+      "id": "late_x_huangce",
+      "status": "reviewed",
+      "evidence": [
+        {
+          "name": "《明史》卷77",
+          "url": "https://zh.wikisource.org/wiki/明史/卷77",
+          "locator": "食货一·户口，洪武十四年编黄册段",
+          "supports": "1381年黄册、里甲及层层存册与后期虚文",
+          "type": "primary"
+        }
+      ],
+      "findings": [
+        "编造年代、里甲和册籍与现实不一致的提醒有本志依据。"
+      ],
+      "routeAssessment": "本条无军队路线；地点只作相关地区参照。",
+      "changes": {},
+      "uncertainty": "史籍为后世编纂，未将兵数或伤亡概数当作精确统计。"
+    },
+    {
+      "id": "late_x_nahacu",
+      "status": "reviewed",
+      "evidence": [
+        {
+          "name": "《明史》卷3",
+          "url": "https://zh.wikisource.org/wiki/明史/卷3",
+          "locator": "洪武二十年正月、三月、六月、九月条",
+          "supports": "冯胜征纳哈出、出松亭关、逾金山、纳哈出归降",
+          "type": "primary"
+        }
+      ],
+      "findings": [
+        "原标开原无法由所引本纪确认系双方当时驻军点；删去缺证驻地和直连军路。"
+      ],
+      "routeAssessment": "本纪支持出松亭关与逾金山，金山具体定位尚有研究差异；不以开原替代受降点。",
+      "changes": {
+        "routes": [],
+        "forces": [],
+        "spatialRole": "辽东方向的区域参照，不是金山受降确址"
+      },
+      "uncertainty": "金山确址与完整军路未复原；缺少驻军标记不代表没有军队。"
+    },
+    {
+      "id": "late_x_jingnan",
+      "status": "reviewed",
+      "evidence": [
+        {
+          "name": "《明史》卷5",
+          "url": "https://zh.wikisource.org/wiki/明史/卷5",
+          "locator": "建文元年起兵、真定交战至建文四年渡江入南京诸条",
+          "supports": "1399—1402战争分期及都城易手",
+          "type": "primary"
+        }
+      ],
+      "findings": [
+        "三年战争不能当作一次南下；保留已证真定、南京，移除未逐段证实的萧县途经断言。"
+      ],
+      "routeAssessment": "北平—真定—南京为不同阶段战事节点，并非一次连续行军。",
+      "changes": {
+        "routes": [
+          {
+            "keys": [
+              "late_x_beijing",
+              "late_x_zhending",
+              "late_x_nanjing"
+            ],
+            "label": "1399真定战事与1402入南京的分期节点，非一次连续行军",
+            "type": "military"
+          }
+        ]
+      },
+      "uncertainty": "史籍为后世编纂，未将兵数或伤亡概数当作精确统计。"
+    },
+    {
+      "id": "late_x_yonglebook",
+      "status": "reviewed",
+      "evidence": [
+        {
+          "name": "美国国会图书馆：永乐大典数字化说明",
+          "url": "https://www.loc.gov/item/prn-23-046/library-of-congress-completes-digitization-of-yongle-encyclopedia-largest-reference-work-of-pre-modern-era/2023-05-09/",
+          "locator": "编纂1403—1408、嘉靖副本与原本散失段",
+          "supports": "编纂起迄与抄本保存，知识留存不等于全民开放",
+          "type": "institution"
+        }
+      ],
+      "findings": [
+        "1403是开编年，补1408成书阶段；现存本主要为后期副本。"
+      ],
+      "routeAssessment": "本条无军队路线；地点只作相关地区参照。",
+      "changes": {
+        "dateLabel": "1403—1408年（编纂）"
+      },
+      "uncertainty": "编纂目的与财政负担属于历史解释，不由存卷数量直接推出。"
+    },
+    {
+      "id": "late_zheng_voyages",
+      "status": "reviewed",
+      "evidence": [
+        {
+          "name": "《明史》卷304",
+          "url": "https://zh.wikisource.org/wiki/明史/卷304",
+          "locator": "郑和传，永乐三年六月、宣德五年再使及七奉使段",
+          "supports": "1405开始远航、刘家河至福建五虎门及七次奉使",
+          "type": "primary"
+        }
+      ],
+      "findings": [
+        "首航与后续七次航行应分期；保留国内出航节点，不把海外范围缺省当作没有海外军事行动。"
+      ],
+      "routeAssessment": "刘家河（太仓）—福建候风出海节点有本传依据；删去未由本传核对的南京起航连线。",
+      "changes": {
+        "routes": [
+          {
+            "keys": [
+              "late_taicang",
+              "late_changle"
+            ],
+            "label": "刘家河与福建候风出海相关节点；非七次航行共同的逐段航道",
+            "type": "supply"
+          }
+        ]
+      },
+      "uncertainty": "末航返程1433与中间航行需结合碑刻和航海文献，不能仅从本传的下令年推算每次日程。"
+    },
+    {
+      "id": "late_x_yongle_north",
+      "status": "reviewed",
+      "evidence": [
+        {
+          "name": "《明史》卷6",
+          "url": "https://zh.wikisource.org/wiki/明史/卷6",
+          "locator": "永乐八年二月至六月条",
+          "supports": "1410北京出师、追本雅失里及阿鲁台战事",
+          "type": "primary"
+        }
+      ],
+      "findings": [
+        "大同和上都的双方军队标记没有在此年条获得支持，避免借用其他北征阶段位置。"
+      ],
+      "routeAssessment": "保留北京作为出师节点；不把北京—大同—上都当作1410进军路线。",
+      "changes": {
+        "routes": [],
+        "forces": [
+          {
+            "name": "明成祖所率明军",
+            "place": "late_x_beijing",
+            "note": "永乐八年二月出师节点，不表示整个北征期间驻留。"
+          }
+        ]
+      },
+      "uncertainty": "史籍为后世编纂，未将兵数或伤亡概数当作精确统计。"
+    },
+    {
+      "id": "late_ming_beijing",
+      "status": "reviewed",
+      "evidence": [
+        {
+          "name": "《明史》卷7",
+          "url": "https://zh.wikisource.org/wiki/明史/卷7",
+          "locator": "永乐十八年九月至十二月：次年改北京为京师、迁都诏与宫殿成",
+          "supports": "迁都1421实施，前一年已颁诏准备",
+          "type": "primary"
+        },
+        {
+          "name": "首都博物馆：古都北京历史文化篇",
+          "url": "https://capitalmuseum.org.cn/exhibition/c6c19ad37dc64b829b9d7f5a4c36a66b",
+          "locator": "明清北京段：永乐十九年正式迁都",
+          "supports": "1421正式迁都",
+          "type": "institution"
+        }
+      ],
+      "findings": [
+        "迁都诏、宫殿竣工与正式迁都分期，南京相关机构没有同时取消。"
+      ],
+      "routeAssessment": "两京—临清仅表示运河供给网络，非迁行路线；临清节点不表示全部粮船必经同一支河。",
+      "changes": {},
+      "uncertainty": "漕运依赖是历史机制解释，现代河道不复原永乐时期航道。"
+    },
+    {
+      "id": "late_x_hanwang",
+      "status": "reviewed",
+      "evidence": [
+        {
+          "name": "《明史》卷9",
+          "url": "https://zh.wikisource.org/wiki/明史/卷9",
+          "locator": "宣德元年八月至九月条",
+          "supports": "汉王起兵、宣宗发京师至乐安、投降与班师",
+          "type": "primary"
+        }
+      ],
+      "findings": [
+        "1426起兵与亲征时间可证。"
+      ],
+      "routeAssessment": "北京—乐安关键端点由本纪明确记载；不表示途中精确古道。",
+      "changes": {},
+      "uncertainty": "史籍为后世编纂，未将兵数或伤亡概数当作精确统计。"
+    },
+    {
+      "id": "late_x_dengmao",
+      "status": "reviewed",
+      "evidence": [
+        {
+          "name": "《明史紀事本末》卷31",
+          "url": "https://zh.wikisource.org/wiki/明史紀事本末/卷31",
+          "locator": "正统十三年福建起事、攻建宁与十四年讨伐段",
+          "supports": "沙县起事、攻建宁及平定过程",
+          "type": "primary"
+        },
+        {
+          "name": "《明史》卷10",
+          "url": "https://zh.wikisource.org/wiki/明史/卷10",
+          "locator": "正统十三年八月、十四年二月五月",
+          "supports": "起事、邓茂七死于延平及后续战事",
+          "type": "primary"
+        }
+      ],
+      "findings": [
+        "1448起事、1449邓茂七被杀与余部平定须分期；官方称谓不可照搬作群体评价。"
+      ],
+      "routeAssessment": "沙县—建宁是活动节点，不表示邓本人或所有部队走同一路；双方军队仅标相关战区。",
+      "changes": {
+        "dateLabel": "1448—1449年（起事与镇压）"
+      },
+      "uncertainty": "史籍为后世编纂，未将兵数或伤亡概数当作精确统计。"
+    },
+    {
+      "id": "late_ming_tumu",
+      "status": "reviewed",
+      "evidence": [
+        {
+          "name": "《明史》卷10",
+          "url": "https://zh.wikisource.org/wiki/明史/卷10",
+          "locator": "正统十四年七月至八月条",
+          "supports": "英宗至大同、还师宣府、土木被围与被俘",
+          "type": "primary"
+        },
+        {
+          "name": "《明史》卷11",
+          "url": "https://zh.wikisource.org/wiki/明史/卷11",
+          "locator": "正统十四年八月至十月条",
+          "supports": "郕王监国即位、于谦统兵与北京城下交战",
+          "type": "primary"
+        }
+      ],
+      "findings": [
+        "土木被俘与后来北京防御不能连成英宗本人撤回北京的行军。"
+      ],
+      "routeAssessment": "拆开土木撤退节点与北京防御，不用土木→北京箭头暗示同一部队撤回。",
+      "changes": {
+        "routes": [
+          {
+            "keys": [
+              "late_datong",
+              "late_tumu"
+            ],
+            "label": "英宗亲征军自大同经宣府回撤至土木的关键端点；北京保卫战另作地点说明",
+            "type": "military"
+          }
+        ]
+      },
+      "uncertainty": "兵力和死亡数字不采用官修本纪的夸大概数；土木与北京为不同阶段部队。"
+    },
+    {
+      "id": "late_x_dateng",
+      "status": "reviewed",
+      "evidence": [
+        {
+          "name": "《明史》卷178",
+          "url": "https://zh.wikisource.org/wiki/明史/卷178",
+          "locator": "韩雍传，成化元年桂林、浔州、峡口及水陆并进段",
+          "supports": "1465年多路进兵及后续治理",
+          "type": "primary"
+        }
+      ],
+      "findings": [
+        "韩雍与赵辅多路行动，不能只用单路直线解释胜负；官方瑶僮称谓须辨别立场。"
+      ],
+      "routeAssessment": "桂林—大藤峡是已证行动前后区域，现标policy不当作单一路线；部队仅标峡区，不复原山寨位置。",
+      "changes": {},
+      "uncertainty": "史籍为后世编纂，未将兵数或伤亡概数当作精确统计。"
+    },
+    {
+      "id": "late_x_hongyanchi",
+      "status": "reviewed",
+      "evidence": [
+        {
+          "name": "《明史》卷171",
+          "url": "https://zh.wikisource.org/wiki/明史/卷171",
+          "locator": "王越传，成化九年九月出榆林、逾红儿山、涉白盐滩、袭红盐池段",
+          "supports": "榆林至红盐池突袭及后续边防",
+          "type": "primary"
+        }
+      ],
+      "findings": [
+        "所袭对象包含留营家属与辎重，不能只称击败野战部队；补人员损失及官修战果记载限制。"
+      ],
+      "routeAssessment": "保留榆林—红盐池文献端点；地点为定边附近概略参照，未定位全部营帐。",
+      "changes": {
+        "action": "成化九年（1473）王越、许宁等乘蒙古主力西出，率骑兵从榆林方向袭击红盐池留营，波及家属、牲畜与辎重。史籍描述擒杀、焚营与蒙古部众北移；不能把它只说成双方野战军交锋，也不能据官修战果概数统计全部平民损失。"
+      },
+      "uncertainty": "史籍为后世编纂，未将兵数或伤亡概数当作精确统计。"
+    },
+    {
+      "id": "late_x_ningwang",
+      "status": "reviewed",
+      "evidence": [
+        {
+          "name": "《明史》卷195",
+          "url": "https://zh.wikisource.org/wiki/明史/卷195",
+          "locator": "王守仁传，正德十四年六月至七月：南昌、九江、安庆及回救段",
+          "supports": "宁王出兵安庆、王守仁攻南昌与湖区交战",
+          "type": "primary"
+        }
+      ],
+      "findings": [
+        "王守仁部未到安庆解围，原军队安庆标记错置；宁王从安庆回师与湖区交战分期。"
+      ],
+      "routeAssessment": "宁王南昌—湖区—安庆方向可证；王守仁部改标南昌（攻取据点），不误标安庆。",
+      "changes": {
+        "forces": [
+          {
+            "name": "宁王部队",
+            "place": "late_x_poyang",
+            "note": "回救南昌及湖区战事相关区域，非整个起事期间固定营地。"
+          },
+          {
+            "name": "王守仁等地方军",
+            "place": "late_x_nanchang",
+            "note": "据攻取南昌段，不表示曾至安庆解围。"
+          }
+        ]
+      },
+      "uncertainty": "史籍为后世编纂，未将兵数或伤亡概数当作精确统计。"
+    },
+    {
+      "id": "late_x_tuenmun",
+      "status": "reviewed",
+      "evidence": [
+        {
+          "name": "香港环保署环评报告：Cultural Heritage",
+          "url": "https://www.epd.gov.hk/eia/files/applications/en/pp_110/eia_1734/progress/action_2537/html/Section%2012%20(Cultural%20Heritage)/Section%2012%20(Cultural%20Heritage).htm",
+          "locator": "12.6 Marine Archaeology中葡萄牙1514抵屯门湾、1521海战被逐段",
+          "supports": "1521年屯门海战及汪鋐所率明军驱逐葡军",
+          "type": "institution"
+        },
+        {
+          "name": "《明史》卷325",
+          "url": "https://zh.wikisource.org/wiki/明史/卷325",
+          "locator": "佛郎机段，正德末至嘉靖二年西草湾战事",
+          "supports": "贸易与遣使背景；西草湾之战不能直接代替1521屯门之战",
+          "type": "primary"
+        }
+      ],
+      "findings": [
+        "补能支持1521的机构历史背景；不把嘉靖二年西草湾记载混作同一次战争。"
+      ],
+      "routeAssessment": "仅标海战相关海域；删去未核明的广州出港航线。",
+      "changes": {
+        "routes": []
+      },
+      "uncertainty": "屯门湾及作战海域为概略范围，不能以现代屯门城区一点作精确海战坐标。"
+    },
+    {
+      "id": "late_x_gengxu",
+      "status": "reviewed",
+      "evidence": [
+        {
+          "name": "《明史》卷18",
+          "url": "https://zh.wikisource.org/wiki/明史/卷18",
+          "locator": "嘉靖二十九年八月丁丑至甲申",
+          "supports": "俺答攻古北口、掠通州、薄都城及退兵",
+          "type": "primary"
+        }
+      ],
+      "findings": [
+        "大同早段作战与八月古北口入塞不可混成同一路；现有大同—北京空间连线取消。"
+      ],
+      "routeAssessment": "以本纪明确通州—北京近郊节点示意八月进逼，不借大同作这一段起点。",
+      "changes": {
+        "places": [
+          "late_x_beijing",
+          "late_x_datong",
+          "late_audit_tongzhou"
+        ],
+        "routes": [
+          {
+            "keys": [
+              "late_audit_tongzhou",
+              "late_x_beijing"
+            ],
+            "label": "嘉靖二十九年八月俺答军掠通州后进逼京城的相关节点；非逐日路线",
+            "type": "military"
+          }
+        ]
+      },
+      "uncertainty": "史籍为后世编纂，未将兵数或伤亡概数当作精确统计。"
+    },
+    {
+      "id": "late_bencao",
+      "status": "reviewed",
+      "evidence": [
+        {
+          "name": "中国国家博物馆：《本草纲目》",
+          "url": "https://www.chnmuseum.cn/zp/zpml/gjwxbt/202203/t20220301_254064.shtml",
+          "locator": "作者及1552起编、1578完成段",
+          "supports": "编纂起迄与分类贡献",
+          "type": "institution"
+        }
+      ],
+      "findings": [
+        "编纂1552—1578与后续刊印分开，历史药效记述不作现代医学依据。"
+      ],
+      "routeAssessment": "本条无军队路线；地点只作相关地区参照。",
+      "changes": {},
+      "uncertainty": "考察旅行没有逐段证据，本条不画旅行路线；成书、首刊与藏品刻本年代有别。"
+    },
+    {
+      "id": "late_ming_qi",
+      "status": "reviewed",
+      "evidence": [
+        {
+          "name": "故宫博物院：戚继光",
+          "url": "https://www.dpm.org.cn/court/figure/104028.html",
+          "locator": "1559募练、1561台州、1562入闽、1563平海卫诸段",
+          "supports": "募练与浙闽战事次序",
+          "type": "institution"
+        }
+      ],
+      "findings": [
+        "台州1561与福建1562、1563分期，未把不同战场画成连续追击。"
+      ],
+      "routeAssessment": "台州为1561相关战区，双方海上武装成分复杂，不当成日本国家正规军。",
+      "changes": {},
+      "uncertainty": "史籍为后世编纂，未将兵数或伤亡概数当作精确统计。"
+    },
+    {
+      "id": "late_x_pinghai",
+      "status": "reviewed",
+      "evidence": [
+        {
+          "name": "《明史》卷222",
+          "url": "https://zh.wikisource.org/wiki/明史/卷222",
+          "locator": "谭纶传，嘉靖四十二年平海卫及多军协同段",
+          "supports": "谭纶组织中左右军、戚继光等攻平海卫",
+          "type": "primary"
+        },
+        {
+          "name": "故宫博物院：戚继光",
+          "url": "https://www.dpm.org.cn/court/figure/104028.html",
+          "locator": "1559募练、1561台州、1562入闽、1563平海卫诸段",
+          "supports": "募练与浙闽战事次序",
+          "type": "institution"
+        }
+      ],
+      "findings": [
+        "补谭纶组织及各军协同来源，未将地方武装等同单一国家正规军。"
+      ],
+      "routeAssessment": "兴化府与平海卫为相关区域，未证明同一部队由府城出发，改为空间联系，不标军事箭头。",
+      "changes": {
+        "routes": [
+          {
+            "keys": [
+              "late_x_xinghua",
+              "late_x_putian"
+            ],
+            "label": "兴化府与平海卫战区空间联系，非部队出发或行军路线",
+            "type": "policy"
+          }
+        ],
+        "forces": [
+          {
+            "name": "戚继光等明军",
+            "place": "late_x_putian",
+            "note": "据平海卫会战段。"
+          },
+          {
+            "name": "沿海袭扰武装",
+            "place": "late_x_putian",
+            "note": "据平海卫战区，非单一国家正规军。"
+          }
+        ]
+      },
+      "uncertainty": "史籍为后世编纂，未将兵数或伤亡概数当作精确统计。"
+    },
+    {
+      "id": "late_yuegang_open",
+      "status": "reviewed",
+      "evidence": [
+        {
+          "name": "《東西洋考》卷七",
+          "url": "https://zh.wikisource.org/wiki/東西洋考/卷七",
+          "locator": "饷税考，嘉靖末设海澄与隆庆改元请开海禁段",
+          "supports": "准贩东西二洋、仍禁往日本及后续饷税办法",
+          "type": "primary"
+        }
+      ],
+      "findings": [
+        "改用明代专题文献支撑有限开禁，月港开放不等于全国同年取消全部限制。"
+      ],
+      "routeAssessment": "本条无军队路线；地点只作相关地区参照。",
+      "changes": {},
+      "uncertainty": "海澄设县奏请与建县落实纪年有不同口径；本条只以隆庆改元对应1567作开禁节点，不从设县记年推断全部制度同时落实。"
+    },
+    {
+      "id": "late_x_longqing_trade",
+      "status": "reviewed",
+      "evidence": [
+        {
+          "name": "《明史》卷222",
+          "url": "https://zh.wikisource.org/wiki/明史/卷222",
+          "locator": "王崇古传，把汉那吉来归、议封贡八事、封顺义王与召商互市段",
+          "supports": "封贡协商与不同边镇贸易安排",
+          "type": "primary"
+        }
+      ],
+      "findings": [
+        "封爵、朝贡与互市应区别；官修本传的总体称颂不能证明所有部落从此无冲突。"
+      ],
+      "routeAssessment": "本条无军队路线；地点只作相关地区参照。",
+      "changes": {},
+      "uncertainty": "史籍为后世编纂，未将兵数或伤亡概数当作精确统计。"
+    },
+    {
+      "id": "late_whip_tax",
+      "status": "reviewed",
+      "evidence": [
+        {
+          "name": "万明：传统国家近代转型的开端：张居正改革新论",
+          "url": "https://www.lhp.sdu.edu.cn/__local/E/42/C9/63CC9F534CFD81B3E6AABD59DE2_6CD9C791_481E82.pdf#page=21",
+          "locator": "《文史哲》2015年第1期刊页20，清丈与1581全国推行说讨论",
+          "supports": "万历推广的解释与1581法令依据争议，不等于学术共识",
+          "type": "research"
+        }
+      ],
+      "findings": [
+        "保留已修正的参照年与争议措辞；土地、丁役比例因地区而异，不能称全国同年一式。"
+      ],
+      "routeAssessment": "本条无军队路线；地点只作相关地区参照。",
+      "changes": {},
+      "uncertainty": "该论文是对通行叙述的研究质疑，不是终局结论；本条不据此认定改革不存在。"
+    },
+    {
+      "id": "late_x_ningxia1592",
+      "status": "reviewed",
+      "evidence": [
+        {
+          "name": "《明史紀事本末》卷63",
+          "url": "https://zh.wikisource.org/wiki/明史紀事本末/卷63",
+          "locator": "平哱拜：万历二十年起事、调兵与围城平定段",
+          "supports": "宁夏兵变、军饷与出兵背景和围城处置",
+          "type": "primary"
+        }
+      ],
+      "findings": [
+        "书中妖梦与种族修辞不作为解释；保留军政矛盾与围城核心事实。"
+      ],
+      "routeAssessment": "宁夏双方相关战区可保留，榆林—宁夏仅原相关区域联系，缺本事件具体行动依据，删除。",
+      "changes": {
+        "routes": []
+      },
+      "uncertainty": "史籍为后世编纂，未将兵数或伤亡概数当作精确统计。"
+    },
+    {
+      "id": "late_x_bozhou1600",
+      "status": "reviewed",
+      "evidence": [
+        {
+          "name": "《明史》卷312",
+          "url": "https://zh.wikisource.org/wiki/明史/卷312",
+          "locator": "四川土司二·播州，万历二十七年至二十八年八路进兵与海龙屯段",
+          "supports": "杨应龙冲突、李化龙调兵、城寨攻守及改置遵义平越",
+          "type": "primary"
+        },
+        {
+          "name": "UNESCO：土司遗址",
+          "url": "https://whc.unesco.org/en/list/1474/",
+          "locator": "海龙屯遗址及播州土司背景",
+          "supports": "遗址性质与土司治理背景，不能单独证明每条军路",
+          "type": "institution"
+        }
+      ],
+      "findings": [
+        "入攻方向不能替代全部八路；分开土司内部争议与官府镇压立场。"
+      ],
+      "routeAssessment": "保留播州—海龙屯战区节点，重庆仅作战区背景，未核定连续路线，删去把重庆作为已证出师点的一段。",
+      "changes": {
+        "routes": [
+          {
+            "keys": [
+              "late_x_bozhou",
+              "late_x_hailongtun"
+            ],
+            "label": "播州至海龙屯的战区节点，不代表所有八路同走一线",
+            "type": "military"
+          }
+        ]
+      },
+      "uncertainty": "史籍为后世编纂，未将兵数或伤亡概数当作精确统计。"
+    },
+    {
+      "id": "late_later_jin",
+      "status": "reviewed",
+      "evidence": [
+        {
+          "name": "《清史稿》卷1",
+          "url": "https://zh.wikisource.org/wiki/清史稿/卷1",
+          "locator": "太祖本纪，天命元年正月即位建国号金段",
+          "supports": "1616建金和天命年号",
+          "type": "primary"
+        }
+      ],
+      "findings": [
+        "1616后金与1636清国号要分开，史籍称太祖与皇帝为后世追称。"
+      ],
+      "routeAssessment": "赫图阿拉—沈阳为后续政治中心变化，保留policy，不作1616军队迁行路线。",
+      "changes": {},
+      "uncertainty": "国号清及迁都变动在后续年份，不能将1616机构形态等同后来清朝定制。"
+    },
+    {
+      "id": "late_x_sarhu",
+      "status": "reviewed",
+      "evidence": [
+        {
+          "name": "《明史》卷259",
+          "url": "https://zh.wikisource.org/wiki/明史/卷259",
+          "locator": "杨镐传，万历四十七年四道进军、杜松出抚顺及三路败段",
+          "supports": "明军分道与杜松出抚顺",
+          "type": "primary"
+        },
+        {
+          "name": "《清史稿》卷1",
+          "url": "https://zh.wikisource.org/wiki/清史稿/卷1",
+          "locator": "天命四年正月至三月萨尔浒、界凡段",
+          "supports": "后金在萨尔浒与界凡集中作战",
+          "type": "primary"
+        }
+      ],
+      "findings": [
+        "双方史书方向称呼和细节有差别，不能把本纪概数视为核实兵力；原后金从赫图阿拉直趋萨尔浒缺本段证据。"
+      ],
+      "routeAssessment": "保留杜松出抚顺至萨尔浒；后金标在实际战区，不从政治中心假设其出发点。",
+      "changes": {
+        "routes": [
+          {
+            "keys": [
+              "late_x_fushun",
+              "late_x_sarhu"
+            ],
+            "label": "杜松部出抚顺进入萨尔浒战区的关键方向，非全部明军军路",
+            "type": "military"
+          }
+        ],
+        "forces": [
+          {
+            "name": "杜松所部明军",
+            "place": "late_x_sarhu",
+            "note": "杜松部在萨尔浒战区，不代表四路均在此。"
+          },
+          {
+            "name": "努尔哈赤等后金军",
+            "place": "late_x_sarhu",
+            "note": "萨尔浒交战相关节点，非固定营地。"
+          }
+        ]
+      },
+      "uncertainty": "史籍为后世编纂，未将兵数或伤亡概数当作精确统计。"
+    },
+    {
+      "id": "late_x_ningyuan1626",
+      "status": "reviewed",
+      "evidence": [
+        {
+          "name": "《明史》卷259",
+          "url": "https://zh.wikisource.org/wiki/明史/卷259",
+          "locator": "袁崇焕传，天启六年正月抵宁远、巨炮守城及清军退段",
+          "supports": "1626宁远守城与火器作用",
+          "type": "primary"
+        }
+      ],
+      "findings": [
+        "明守军误标锦州，改宁远；不把努尔哈赤去世归因于未经核实的炮伤。"
+      ],
+      "routeAssessment": "守城双方标宁远，保留后金西进战略端点但不称途中占领。",
+      "changes": {
+        "forces": [
+          {
+            "name": "袁崇焕等宁远明守军",
+            "place": "late_x_ningyuan",
+            "note": "据宁远守城段，原锦州标记已撤。"
+          },
+          {
+            "name": "后金攻城军",
+            "place": "late_x_ningyuan",
+            "note": "宁远交战相关节点，非永久营地。"
+          }
+        ]
+      },
+      "uncertainty": "史籍为后世编纂，未将兵数或伤亡概数当作精确统计。"
+    },
+    {
+      "id": "late_x_jisi",
+      "status": "reviewed",
+      "evidence": [
+        {
+          "name": "《明史》卷259",
+          "url": "https://zh.wikisource.org/wiki/明史/卷259",
+          "locator": "袁崇焕传，毛文龙被杀后三月大清兵入龙井关大安口、破遵化、崇焕入卫段",
+          "supports": "1629绕辽西至京畿与援军行动",
+          "type": "primary"
+        },
+        {
+          "name": "《明史》卷23",
+          "url": "https://zh.wikisource.org/wiki/明史/卷23",
+          "locator": "崇祯三年八月杀袁崇焕条",
+          "supports": "处死发生于1630，非1629入塞同日",
+          "type": "primary"
+        }
+      ],
+      "findings": [
+        "事发与袁次年被处死分别标时，罪名不直接当作已经证实的军责。"
+      ],
+      "routeAssessment": "遵化—北京为已证进逼方向；保留两方战区节点，不复原塞外全程。",
+      "changes": {},
+      "uncertainty": "史籍为后世编纂，未将兵数或伤亡概数当作精确统计。"
+    },
+    {
+      "id": "late_x_wuqiao",
+      "status": "reviewed",
+      "evidence": [
+        {
+          "name": "《清史稿》卷234",
+          "url": "https://zh.wikisource.org/wiki/清史稿/卷234",
+          "locator": "孔有德传，天聪五年次吴桥、次年陷登州及入海归降段",
+          "supports": "1631兵变至1632登州与后续归降",
+          "type": "primary"
+        },
+        {
+          "name": "《明史》卷248",
+          "url": "https://zh.wikisource.org/wiki/明史/卷248",
+          "locator": "徐从治、孙元化段，登莱围城及孔有德入海遁",
+          "supports": "明军登莱防守与招抚争议",
+          "type": "primary"
+        }
+      ],
+      "findings": [
+        "明登莱军误标沈阳，应在登莱；原旅顺途经点未由这两段确认。"
+      ],
+      "routeAssessment": "保留吴桥—登州已证行动，删除登州—旅顺—沈阳假定连续海陆线。",
+      "changes": {
+        "dateLabel": "1631—1633年（兵变、登莱战事与归降）",
+        "routes": [
+          {
+            "keys": [
+              "late_x_wujiao",
+              "late_x_dengzhou"
+            ],
+            "label": "孔有德等从吴桥兵变地区向登州转移的阶段节点，非逐日古道",
+            "type": "military"
+          }
+        ],
+        "forces": [
+          {
+            "name": "孔有德等兵变部队",
+            "place": "late_x_dengzhou",
+            "note": "据攻陷及固守登州阶段。"
+          },
+          {
+            "name": "明登莱守军",
+            "place": "late_x_dengzhou",
+            "note": "据登州守城；不再标于后金沈阳。"
+          }
+        ]
+      },
+      "uncertainty": "史籍为后世编纂，未将兵数或伤亡概数当作精确统计。"
+    },
+    {
+      "id": "late_x_songjin",
+      "status": "reviewed",
+      "evidence": [
+        {
+          "name": "《明史》卷24",
+          "url": "https://zh.wikisource.org/wiki/明史/卷24",
+          "locator": "崇祯十四年三月、四月、七月至八月与十五年松锦失守段",
+          "supports": "八镇宁远会师、援锦州驻松山与败溃",
+          "type": "primary"
+        }
+      ],
+      "findings": [
+        "援军阶段、松山与锦州后来失守分期。"
+      ],
+      "routeAssessment": "原山海关一段未由此年本纪逐段证实，缩为宁远会师—松山已证端点；清军锦州围城保留。",
+      "changes": {
+        "dateLabel": "1641—1642年（会师、围困与失守）",
+        "routes": [
+          {
+            "keys": [
+              "late_x_ningyuan",
+              "late_x_songshan"
+            ],
+            "label": "明军由宁远会师后援锦州、驻松山的相关节点；非所有军队逐日位置",
+            "type": "military"
+          }
+        ]
+      },
+      "uncertainty": "史籍为后世编纂，未将兵数或伤亡概数当作精确统计。"
+    },
+    {
+      "id": "late_qing_1644",
+      "status": "reviewed",
+      "evidence": [
+        {
+          "name": "《清史稿》卷4",
+          "url": "https://zh.wikisource.org/wiki/清史稿/卷4",
+          "locator": "顺治元年三月至五月入关、九月入北京诸条",
+          "supports": "李自成入燕京、山海关战事、清军入京与皇帝随后迁入",
+          "type": "primary"
+        }
+      ],
+      "findings": [
+        "明、顺、清三方与先入京的清军、后迁入的皇帝须分开。"
+      ],
+      "routeAssessment": "山海关—北京为清军入京主要方向，不表示所有军队同时抵达；大顺标记只表示相关阶段。",
+      "changes": {},
+      "uncertainty": "史籍为后世编纂，未将兵数或伤亡概数当作精确统计。"
+    },
+    {
+      "id": "late_x_jiangnan1645",
+      "status": "reviewed",
+      "evidence": [
+        {
+          "name": "《清史稿》卷4",
+          "url": "https://zh.wikisource.org/wiki/清史稿/卷4",
+          "locator": "顺治二年四月至五月：克扬州、渡江与南京降",
+          "supports": "清军进扬州至南京的关键次序",
+          "type": "primary"
+        },
+        {
+          "name": "王秀楚：《扬州十日记》",
+          "url": "https://zh.wikisource.org/wiki/揚州十日記",
+          "locator": "乙酉四月扬州城破及随后遭难记叙；不采用卷末遇难总数",
+          "supports": "城破后平民遭受杀戮的个人记述，与官修克城记载对读",
+          "type": "primary"
+        }
+      ],
+      "findings": [
+        "战役与城破后杀戮分别核对，个人记述与官修史不能当无立场全景；不引用未经核定人数。"
+      ],
+      "routeAssessment": "扬州—南京是不同日期的南下阶段，非单日路线。",
+      "changes": {},
+      "uncertainty": "史籍为后世编纂，未将兵数或伤亡概数当作精确统计。"
+    },
+    {
+      "id": "late_x_longwu",
+      "status": "reviewed",
+      "evidence": [
+        {
+          "name": "《清史稿》卷4",
+          "url": "https://zh.wikisource.org/wiki/清史稿/卷4",
+          "locator": "顺治三年十一月汇报博洛分军入福建、仙霞关、浦城建宁与汀州段",
+          "supports": "1646清军入闽及隆武政权覆亡",
+          "type": "primary"
+        }
+      ],
+      "findings": [
+        "本纪汇报月份不直接等同每个前线战斗月，正文维持1646年范围。"
+      ],
+      "routeAssessment": "保留仙霞关—福州阶段节点，未核实金华作为同一部队起点，删金华箭段。",
+      "changes": {
+        "routes": [
+          {
+            "keys": [
+              "late_x_xianxia",
+              "late_x_fuzhou"
+            ],
+            "label": "清军入福建的关隘与接管区域参照；不同阶段、非逐日古道",
+            "type": "military"
+          }
+        ]
+      },
+      "uncertainty": "隆武帝末路与死因应结合南明文献，本条不把官修“斩”字直接作已证死法。"
+    },
+    {
+      "id": "late_x_zheng_nanjing",
+      "status": "reviewed",
+      "evidence": [
+        {
+          "name": "《清史稿》卷224",
+          "url": "https://zh.wikisource.org/wiki/清史稿/卷224",
+          "locator": "郑成功传，顺治十五年风灾、十六年五月复出入江至江宁退兵段",
+          "supports": "1658舟山退泊与1659崇明、镇江、南京分期",
+          "type": "primary"
+        }
+      ],
+      "findings": [
+        "原把1658舟山退泊并入1659入江路线；改用1659明确记载的崇明节点。"
+      ],
+      "routeAssessment": "厦门—崇明—镇江—南京仅是1659主要行动阶段，不含张煌言分兵芜湖的完整军路。",
+      "changes": {
+        "places": [
+          "late_x_nanjing",
+          "late_x_xiamen",
+          "late_x_zhoushan",
+          "late_x_zhenjiang",
+          "late_audit4_chongming"
+        ],
+        "routes": [
+          {
+            "keys": [
+              "late_x_xiamen",
+              "late_audit4_chongming",
+              "late_x_zhenjiang",
+              "late_x_nanjing"
+            ],
+            "label": "郑成功1659年由海入江，经崇明、镇江进攻南京的阶段节点；非1658舟山遇风路线",
+            "type": "military"
+          }
+        ]
+      },
+      "uncertainty": "史籍为后世编纂，未将兵数或伤亡概数当作精确统计。"
+    },
+    {
+      "id": "late_x_coast_evacuate",
+      "status": "reviewed",
+      "evidence": [
+        {
+          "name": "《清史稿》卷224",
+          "url": "https://zh.wikisource.org/wiki/清史稿/卷224",
+          "locator": "郑成功传，顺治十八年用黄梧议徙滨海居民入内地段",
+          "supports": "1661强制沿海迁民及军事背景",
+          "type": "primary"
+        }
+      ],
+      "findings": [
+        "迁界与此前海禁、后续展界分开；官方以截援为政策理由不能抹去平民迁徙损失。"
+      ],
+      "routeAssessment": "本条无军队路线；地点只作相关地区参照。",
+      "changes": {},
+      "uncertainty": "各省界线、执行与展界年份不一，本条不以一条现代海岸线表示统一迁徙距离。"
+    },
+    {
+      "id": "late_x_taiwan1662",
+      "status": "reviewed",
+      "evidence": [
+        {
+          "name": "《清史稿》卷224",
+          "url": "https://zh.wikisource.org/wiki/清史稿/卷224",
+          "locator": "郑成功传，鹿耳门、赤嵌、王城攻围段",
+          "supports": "渡海入台与围城过程；本传流年和围期需与他料对读",
+          "type": "primary"
+        },
+        {
+          "name": "国立台湾历史博物馆：伯斯绘《牧师汉布鲁克女儿的劝阻》藏品说明",
+          "url": "https://collections.nmth.gov.tw/CollectionContent.aspx?RNO=2002.006.0050&a=132",
+          "locator": "描述部分，1661年进攻至1662年2月荷兰人撤出热兰遮城",
+          "supports": "入台与投降的跨年范围；画作不是当时现场记录",
+          "type": "institution"
+        }
+      ],
+      "findings": [
+        "1661入台与1662荷方投降分开；避开本传七个月围期与现代说明的月份口径差异，不写精确围困天数。"
+      ],
+      "routeAssessment": "补鹿耳门作为文献海口节点，撤现代台南市中心被当成必经陆路的串点。",
+      "changes": {
+        "dateLabel": "1661—1662年（入台与荷方投降）",
+        "places": [
+          "late_x_anping",
+          "late_x_xiamen",
+          "late_x_tainan",
+          "late_audit4_luermen"
+        ],
+        "routes": [
+          {
+            "keys": [
+              "late_x_xiamen",
+              "late_audit4_luermen",
+              "late_x_anping"
+            ],
+            "label": "郑成功入台至围攻王城的阶段节点；古海岸与水道不复原",
+            "type": "military"
+          }
+        ]
+      },
+      "uncertainty": "荷兰文献、郑方记述与清代编纂存在差异，需交叉阅读；全岛原住民族社会不因殖民据点易手而消失。"
+    },
+    {
+      "id": "late_x_three_feudatories",
+      "status": "reviewed",
+      "evidence": [
+        {
+          "name": "《清史稿》卷6",
+          "url": "https://zh.wikisource.org/wiki/清史稿/卷6",
+          "locator": "康熙十二年撤藩请旨、十二月吴三桂反与次年湖南诸条",
+          "supports": "撤藩、昆明起事及清军守荆州",
+          "type": "primary"
+        },
+        {
+          "name": "《清史稿》卷281",
+          "url": "https://zh.wikisource.org/wiki/清史稿/卷281",
+          "locator": "费扬古传，康熙十三至十八年随岳乐征江西湖南段",
+          "supports": "清军与吴方多阶段战事，非单一路",
+          "type": "primary"
+        }
+      ],
+      "findings": [
+        "荆州是清军防守点，不应同时当吴三桂本人起事或长期营地。"
+      ],
+      "routeAssessment": "吴方标昆明起事、清方标荆州防守；撤未据本条完整核定的昆明—衡州直连军路。",
+      "changes": {
+        "routes": [],
+        "forces": [
+          {
+            "name": "吴三桂集团",
+            "place": "late_x_kunming",
+            "note": "昆明起事节点，不表示所有藩军驻此。"
+          },
+          {
+            "name": "清平藩军",
+            "place": "late_x_jingzhou",
+            "note": "据康熙十二年底守荆州命令，非所有清军位置。"
+          }
+        ]
+      },
+      "uncertainty": "史籍为后世编纂，未将兵数或伤亡概数当作精确统计。"
+    },
+    {
+      "id": "late_qing_taiwan",
+      "status": "reviewed",
+      "evidence": [
+        {
+          "name": "《清史稿》卷260",
+          "url": "https://zh.wikisource.org/wiki/清史稿/卷260",
+          "locator": "施琅传，康熙二十二年六月桐山出海、澎湖战斗与八月入鹿耳门段",
+          "supports": "1683澎湖进攻、郑克塽降与接收",
+          "type": "primary"
+        },
+        {
+          "name": "《清史稿》卷7",
+          "url": "https://zh.wikisource.org/wiki/清史稿/卷7",
+          "locator": "康熙二十三年四月己酉条",
+          "supports": "1684设台湾府县官、隶福建",
+          "type": "primary"
+        }
+      ],
+      "findings": [
+        "福州不是所引施琅传这次出师港；铜山（本传作桐山）与澎湖可证，台湾接收另为阶段。"
+      ],
+      "routeAssessment": "改铜山—澎湖为战役关键方向，澎湖—台湾改为接收联系，不暗示在台湾又打同一场海战。",
+      "changes": {
+        "places": [
+          "late_penghu",
+          "late_fuzhou",
+          "late_tainan",
+          "late_audit4_tongshan"
+        ],
+        "routes": [
+          {
+            "keys": [
+              "late_audit4_tongshan",
+              "late_penghu"
+            ],
+            "label": "施琅军1683年由铜山方向进澎湖的关键端点；非精确航道",
+            "type": "military"
+          },
+          {
+            "keys": [
+              "late_penghu",
+              "late_tainan"
+            ],
+            "label": "澎湖获胜后受降、接收台湾的阶段联系，非另一场海战路线",
+            "type": "policy"
+          }
+        ]
+      },
+      "uncertainty": "史籍为后世编纂，未将兵数或伤亡概数当作精确统计。"
+    },
+    {
+      "id": "late_x_albazin",
+      "status": "reviewed",
+      "evidence": [
+        {
+          "name": "《清史稿》卷7",
+          "url": "https://zh.wikisource.org/wiki/清史稿/卷7",
+          "locator": "康熙二十四年五月至六月、二十五年八月至九月条",
+          "supports": "第一次克城、再围与解围，江中援军交战",
+          "type": "primary"
+        }
+      ],
+      "findings": [
+        "1685和1686两次攻围分期，不能当一次连贯围城或1689已签约。"
+      ],
+      "routeAssessment": "雅克萨双方战区有据；瑷珲具体船队出航段未由所阅本纪核定，撤军事起点箭头而保留黑龙江水运解释。",
+      "changes": {
+        "dateLabel": "1685—1686年（两次攻围）",
+        "routes": []
+      },
+      "uncertainty": "史籍为后世编纂，未将兵数或伤亡概数当作精确统计。"
+    },
+    {
+      "id": "late_qing_nerchinsk",
+      "status": "reviewed",
+      "evidence": [
+        {
+          "name": "故宫博物院：中俄尼布楚条约",
+          "url": "https://www.dpm.org.cn/lemmas/241561.html",
+          "locator": "1689代表团、河岭议界、乌第河待议及持照贸易段",
+          "supports": "签约年份、地形界约与未定区域",
+          "type": "institution"
+        }
+      ],
+      "findings": [
+        "未将条约线等同今日国界；保留乌第河与外兴安岭之间另议范围。"
+      ],
+      "routeAssessment": "本条无军队路线；地点只作相关地区参照。",
+      "changes": {},
+      "uncertainty": "条约不同语言文本、山岭和河源辨识仍需专门研究；本条不制作精密国界。"
+    },
+    {
+      "id": "late_x_ulanbutung",
+      "status": "reviewed",
+      "evidence": [
+        {
+          "name": "《清史稿》卷7",
+          "url": "https://zh.wikisource.org/wiki/清史稿/卷7",
+          "locator": "康熙二十九年七月福全出古北口、八月乌阑布通及九月佟国纲阵亡段",
+          "supports": "1690分路及福全指挥乌兰布通战斗",
+          "type": "primary"
+        }
+      ],
+      "findings": [
+        "皇帝亲征后因病回銮，不应暗示由康熙亲自在乌兰布通指挥全部战斗。"
+      ],
+      "routeAssessment": "以福全出古北口—乌兰布通明确阶段替代笼统北京起点；不并入常宁喜峰口一路。",
+      "changes": {
+        "places": [
+          "late_x_wulan",
+          "late_x_beijing",
+          "late_audit4_gubeikou"
+        ],
+        "routes": [
+          {
+            "keys": [
+              "late_audit4_gubeikou",
+              "late_x_wulan"
+            ],
+            "label": "福全所部出古北口至乌兰布通战区的关键节点；不含常宁另一路",
+            "type": "military"
+          }
+        ]
+      },
+      "uncertainty": "史籍为后世编纂，未将兵数或伤亡概数当作精确统计。"
+    },
+    {
+      "id": "late_x_jaomodo",
+      "status": "reviewed",
+      "evidence": [
+        {
+          "name": "《清史稿》卷281",
+          "url": "https://zh.wikisource.org/wiki/清史稿/卷281",
+          "locator": "费扬古传，康熙三十五年三路出师、翁金口至昭莫多段",
+          "supports": "1696西路与中路分工、草料与运输困难",
+          "type": "primary"
+        },
+        {
+          "name": "《清史稿》卷7",
+          "url": "https://zh.wikisource.org/wiki/清史稿/卷7",
+          "locator": "康熙三十五年五月癸酉条",
+          "supports": "昭莫多战果报告",
+          "type": "primary"
+        }
+      ],
+      "findings": [
+        "战斗主将费扬古与康熙中路不能合成一路，草场焚毁与粮运迟滞有本传依据。"
+      ],
+      "routeAssessment": "归化是前期军务据点而非完整出师路径；现线改为前期组织与战区的空间联系，避免省略翁金口后误认为直进。",
+      "changes": {
+        "routes": [
+          {
+            "keys": [
+              "late_x_guihua",
+              "late_x_zhaomodo"
+            ],
+            "label": "西路军务据点与昭莫多战区的阶段联系，不表示直线进军",
+            "type": "policy"
+          }
+        ]
+      },
+      "uncertainty": "昭莫多具体战场与现代坐标为概略参照；古肯特岭、土拉河名称不能按一条现代道路配准。"
+    },
+    {
+      "id": "late_qing_tibet1720",
+      "status": "reviewed",
+      "evidence": [
+        {
+          "name": "《清史稿》卷8",
+          "url": "https://zh.wikisource.org/wiki/清史稿/卷8",
+          "locator": "康熙五十九年正月二月、八月至九月入藏诸条",
+          "supports": "延信与噶尔弼分路、拉里进军及护送达赖入藏",
+          "type": "primary"
+        },
+        {
+          "name": "《四川通志》（四库全书本）卷21·西域",
+          "url": "https://zh.wikisource.org/wiki/四川通志_(四庫全書本)/卷21",
+          "locator": "噶尔弼所述康熙五十九年四月成都起程，经打箭炉、里塘、巴塘至拉里、墨竹工卡段",
+          "supports": "川路关键节点及地方合作，不是现代公路轨迹",
+          "type": "primary"
+        }
+      ],
+      "findings": [
+        "1720成功进兵与1718前次失败分开，后来的驻藏大臣、噶厦权限不倒置。"
+      ],
+      "routeAssessment": "两路仅表示战略端点；青海一路西宁是组织与护送地区，不是所有兵同时出发点；川路打箭炉相关节点有通志依据。",
+      "changes": {},
+      "uncertainty": "古地名、粮站与水路没有全程配准；现代直线不用于计算高原行军距离。"
+    },
+    {
+      "id": "late_qing_tax",
+      "status": "reviewed",
+      "evidence": [
+        {
+          "name": "《清史稿》卷121",
+          "url": "https://zh.wikisource.org/wiki/清史稿/卷121",
+          "locator": "食货二·赋役，雍正初各省丁口之赋摊入地亩段",
+          "supports": "雍正推广地丁征解，与前期固定丁银有别",
+          "type": "primary"
+        },
+        {
+          "name": "国家统计局：清初摊丁入亩与人口土地统计的关系",
+          "url": "https://www.stats.gov.cn/zs/tjlshi/gd/202301/t20230101_1903371.html",
+          "locator": "正文与李维钧奏请图注，户口隐匿和土地少报动机段",
+          "supports": "改革与统计激励的关系，不能单独证明某一年全国同步实施",
+          "type": "institution"
+        }
+      ],
+      "findings": [
+        "固定丁银、丁随地出和摊丁入亩为相互关联但不同措施；1723仅作雍正初期时间线参照。"
+      ],
+      "routeAssessment": "本条无军队和行军路线，政治节点不能当各省同日执行图。",
+      "changes": {
+        "dateLabel": "清初至雍正前期（1723年作参照）"
+      },
+      "uncertainty": "各省起算、摊派比例与统计口径不同；户口增长不能全视为自然增长，也不能全视为改革造成。"
+    },
+    {
+      "id": "late_x_qinghai1723",
+      "status": "reviewed",
+      "evidence": [
+        {
+          "name": "《清史稿》卷9",
+          "url": "https://zh.wikisource.org/wiki/清史稿/卷9",
+          "locator": "雍正元年六月至十月谕和、备兵与二年青海军务诸条",
+          "supports": "1723起事、清廷使臣与军务处置",
+          "type": "primary"
+        },
+        {
+          "name": "《清史稿》卷522",
+          "url": "https://zh.wikisource.org/wiki/清史稿/卷522",
+          "locator": "青海厄鲁特部，罗卜藏丹津起事与年羹尧、岳钟琪平定段",
+          "supports": "战事与后续多层管理的地区背景",
+          "type": "primary"
+        }
+      ],
+      "findings": [
+        "起事1723与平定1724分期；日月山不能代替双方整个军营或精确会战点。"
+      ],
+      "routeAssessment": "原双方驻军同标日月山缺少具体阶段证据，撤军队标记与西宁—日月山联系线，保留青海区域定位。",
+      "changes": {
+        "dateLabel": "1723—1724年",
+        "routes": [],
+        "forces": [],
+        "spatialRole": "青海战事相关地区参照，非双方营地或单一战场确址"
+      },
+      "uncertainty": "各蒙古旗、藏族社群和寺院立场不同，官方称谓不直接用作全体群体评价；未复原完整军路。"
+    },
+    {
+      "id": "late_x_gaitu1726",
+      "status": "reviewed",
+      "evidence": [
+        {
+          "name": "《清史稿》卷288",
+          "url": "https://zh.wikisource.org/wiki/清史稿/卷288",
+          "locator": "鄂尔泰传，雍正四年春疏议改流、分三道与东川乌蒙镇雄诸段",
+          "supports": "1726鄂尔泰推进改流及不同地区的军政处置",
+          "type": "primary"
+        }
+      ],
+      "findings": [
+        "保留1726作为推进节点，不表述整个西南同年改制；奏疏中歧视性族群修辞不采用。"
+      ],
+      "routeAssessment": "本条无军队路线；地点只作相关地区参照。",
+      "changes": {},
+      "uncertainty": "官员奏疏体现其治理立场，不能单凭奏报证明居民受益；土地、征发和地方反应仍需地方材料。"
+    },
+    {
+      "id": "late_qing_tibet1727",
+      "status": "reviewed",
+      "evidence": [
+        {
+          "name": "国务院新闻办公室：《西藏发展道路的历史选择》",
+          "url": "https://www.neac.gov.cn/seac/c100557/201504/1086351.shtml",
+          "locator": "清代历史背景段：从1727年开始设驻藏大臣；仅用于本条制度年代",
+          "supports": "政府历史叙述中的1727始设纪年，不据此推出所有后续实际权限",
+          "type": "institution"
+        }
+      ],
+      "findings": [
+        "始设、到任与后续制度定型不能合为同日；维持藏地政教机构并存和分期变动的说明。"
+      ],
+      "routeAssessment": "北京—拉萨只是任命与制度联系，不代表一次可复原的出使、行军道路。",
+      "changes": {
+        "dateLabel": "1727年起（派驻与后续定制）"
+      },
+      "uncertainty": "此来源是现代政府历史叙述；具体权力实践及派任、驻留的不同纪年口径仍须档案与藏文材料对读，不能由制度名目推定内地式省县直接治理。"
+    },
+    {
+      "id": "late_junji_office",
+      "status": "reviewed",
+      "evidence": [
+        {
+          "name": "故宫博物院：军机处",
+          "url": "https://www.dpm.org.cn/court/system/236360.html",
+          "locator": "首段列雍正四、七、八、十年说，1729军机房与1732改称；后文职掌",
+          "supports": "常用1729纪年、成立争议与后续辅弼职权",
+          "type": "institution"
+        }
+      ],
+      "findings": [
+        "保留多种成立年说；1729临时机构与1732称名、后来扩权分期。"
+      ],
+      "routeAssessment": "删除未由所引页面具体证明的北京—巴里坤连线；保留西北军务背景，不把行政联系当军队行动。",
+      "changes": {
+        "routes": []
+      },
+      "uncertainty": "机构效率属于机制解释，不能由其存在直接推出所有决策更有效；军机大臣仍受皇帝裁决。"
+    },
+    {
+      "id": "late_x_jinchuan_first",
+      "status": "reviewed",
+      "evidence": [
+        {
+          "name": "故宫博物院：金川之战",
+          "url": "https://www.dpm.org.cn/lemmas/239811.html",
+          "locator": "乾隆十二年1747出兵与十四年1749莎罗奔乞降段",
+          "supports": "第一次战争起迄与受降，不证明完整军道或全部军费",
+          "type": "institution"
+        }
+      ],
+      "findings": [
+        "第一次1747—1749与第二次1770年代分开；未用1749受降推定永久稳定。"
+      ],
+      "routeAssessment": "原成都—小金—金川粮道未由现引材料逐段证明，撤供给线；双方只作大金川地区力量参照，不是精确碉寨。",
+      "changes": {
+        "dateLabel": "1747—1749年（第一次金川战争）",
+        "routes": []
+      },
+      "uncertainty": "具体军费总额、山寨与粮运线尚未逐一复原；机构词条的河流表述不用于定位，本图地形仍为现代自然地理参考。"
+    },
+    {
+      "id": "late_qing_xinjiang",
+      "status": "reviewed",
+      "findings": [
+        "1755击败达瓦齐、1759南疆主要战事告一段落与1762设将军是不同阶段，原时间范围可保留。",
+        "魏源实述西路出巴里坤、两军会博罗塔拉、渡伊犁河趋格登；补博罗塔拉节点。",
+        "原稿战争、屠杀、疫病、迁徙的人口损失不能删。魏源记痘疫、追杀、出逃与妇孺被分赏，清史稿也记杀戮命令；不把其粗略比例当现代人口普查。"
+      ],
+      "evidence": [
+        {
+          "name": "魏源《圣武记》卷四《乾隆荡平准部记》",
+          "url": "https://www.shidianguji.com/zh/book/CADAL02080965/chapter/1lch6gdilsdh2",
+          "locator": "“二十年二月，两路出师”至会博罗塔拉、格登；“厄鲁特向不出痘”及“计数十万户中”段（正文L23—26、44、48—54）",
+          "supports": "1755两路、巴里坤—博罗塔拉—伊犁方向；痘疫、屠杀、逃亡和人口严重损失。作者为清代后出叙事，数字为估计。",
+          "type": "primary"
+        },
+        {
+          "name": "《清史稿》卷312",
+          "url": "https://zh.wikisource.org/wiki/清史稿/卷312",
+          "locator": "班第传，乾隆二十年正月至六月",
+          "supports": "两路分将、博罗塔拉会师、格登及达瓦齐被俘；伊犁当地供给不足导致撤军。",
+          "type": "primary"
+        },
+        {
+          "name": "《清史稿》卷12",
+          "url": "https://zh.wikisource.org/wiki/清史稿/卷12",
+          "locator": "高宗本纪，乾隆二十四年六月至十月；二十七年十月乙巳、十一月庚申辛酉",
+          "supports": "1759喀什噶尔、叶尔羌迎降及追击；1762设总统伊犁等处将军、参赞和领队大臣。",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "routes": [
+          {
+            "keys": [
+              "late_barkol",
+              "late_audit_bortala",
+              "late_ili"
+            ],
+            "type": "military",
+            "label": "1755西路出巴里坤，会博罗塔拉后趋伊犁（关键节点，非逐日道路）"
+          },
+          {
+            "keys": [
+              "late_ili",
+              "late_kashgar"
+            ],
+            "type": "policy",
+            "label": "军政关联区域，非1755同一部队连续南下路线"
+          }
+        ],
+        "places": [
+          "late_ili",
+          "late_barkol",
+          "late_audit_bortala",
+          "late_kashgar"
+        ]
+      },
+      "routeAssessment": "西路节点在《圣武记》明确；伊犁点指河谷战区，达瓦齐实际退格登，不代表两军同驻一个营地。伊犁—喀什仅保留制度关联，不能当1755军路。",
+      "uncertainty": "魏源对族群的贬斥和为征服辩护是作者立场，不沿用；死亡比例与总人口未能独立统计复核；图中州县制度应理解为后续分期建立，不能全部标成1762已同时存在。"
+    },
+    {
+      "id": "late_x_canton1757",
+      "status": "reviewed",
+      "findings": [
+        "1757限制西洋商船集中广东可证；并非全国所有海贸一律停止。",
+        "原广州—虎门线只是地理联系，没有一批特定船货的运输证据；删除供给箭头。"
+      ],
+      "evidence": [
+        {
+          "name": "甘肃省档案馆转载《中国档案报》：清代广州十三行“一口通商”成就“天子南库”",
+          "url": "https://www.cngsda.net/dhsz/45595.jhtml",
+          "locator": "郭琪，2023-04-26；“防微杜渐”节，乾隆二十二年十月二十日奏折、十一月初十日谕旨；“兴建商馆”及“保商制度”段",
+          "supports": "1757限制宁波、集中广东；海防与粤民生计理由、行商担保和珠江北岸商馆空间。",
+          "type": "institution"
+        }
+      ],
+      "changes": {
+        "routes": []
+      },
+      "routeAssessment": "广州、虎门是贸易与航道背景地点。没有核得本事件可单独复原的船队航程，清空供给线；无军队标记可保留。",
+      "uncertainty": "史料的防海患与地方生计是政策自述，不足以证明所有限制实际达到预期；不沿用来源中将所有外商目的概括为侵占的判断。"
+    },
+    {
+      "id": "late_x_torgut",
+      "status": "reviewed",
+      "findings": [
+        "1771接济与渥巴锡赴热河、封爵编旗有本纪及部传支持。",
+        "伊犁—承德不是全体东归人群的迁徙路线，现有政策联系类型正确。"
+      ],
+      "evidence": [
+        {
+          "name": "《清史稿》卷13",
+          "url": "https://zh.wikisource.org/wiki/清史稿/卷13",
+          "locator": "乾隆三十六年六月戊寅己卯癸巳、九月乙巳辛亥",
+          "supports": "伊犁接办、暂驻博罗博拉、首领赴避暑山庄和封爵。",
+          "type": "primary"
+        },
+        {
+          "name": "《清史稿》卷523",
+          "url": "https://zh.wikisource.org/wiki/清史稿/卷523",
+          "locator": "旧土尔扈特传，额济勒河、三十六年来归及各路旗分段（正文L175—189）",
+          "supports": "额济勒河背景、迁徙途中缺水疫病、接济物资、不同游牧地编旗安置。",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "保留伊犁—承德政策线，明确首领朝觐与群体安置两种空间。地图不提供伏尔加—伊犁全程轨迹，也不误示全体迁到承德。",
+      "uncertainty": "《清史稿》部传对启程时间、死亡数字及来归动机有明显官方叙事与粗估，原文未采用精确死亡数，继续不增；1771节点指抵达与安置阶段。"
+    },
+    {
+      "id": "late_x_siku",
+      "status": "reviewed",
+      "findings": [
+        "1773开馆有高宗本纪，宜与此前征书活动区分。",
+        "故宫藏《抽毁书目》条目直接支持编书同时禁毁；不能仅以整理保存概括。"
+      ],
+      "evidence": [
+        {
+          "name": "《清史稿》卷13",
+          "url": "https://zh.wikisource.org/wiki/清史稿/卷13",
+          "locator": "乾隆三十八年闰三月己巳",
+          "supports": "命刘统勋等任四库全书总裁。",
+          "type": "primary"
+        },
+        {
+          "name": "故宫博物院：《四库全书》",
+          "url": "https://www.dpm.org.cn/lemmas/241812.html",
+          "locator": "正文第一、二段（L153—154）",
+          "supports": "1773开馆、分类编抄、七部与各阁藏本。",
+          "type": "institution"
+        },
+        {
+          "name": "故宫博物院：《抽毁书目》",
+          "url": "https://www.dpm.org.cn/lemmas/244438.html",
+          "locator": "正文L153，乾隆四十七年三月二十五日奏准书目说明",
+          "supports": "征书过程查禁销毁及书目具体存在，支持知识控制面。",
+          "type": "institution"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "北京、承德、杭州分别为编纂及文津、文澜藏书地点；没有军队或军路。未画书籍逐批转运箭头，符合证据。",
+      "uncertainty": "馆藏存亡是后世沿革，不能回投1773首年；禁毁总量不同统计口径未在本事件量化；社会影响作为解释保留。"
+    },
+    {
+      "id": "late_x_suxunhua",
+      "status": "reviewed",
+      "findings": [
+        "1781循化—河州—兰州的主要方向可由本纪补全，不能从循化跳过河州假作直接行军。",
+        "阿桂传记兰州龙虎、华林山险隘及断水围攻，可把抽象地理解释落实。"
+      ],
+      "evidence": [
+        {
+          "name": "《清史稿》卷14",
+          "url": "https://zh.wikisource.org/wiki/清史稿/卷14",
+          "locator": "乾隆四十六年三月壬寅癸卯、六月癸巳",
+          "supports": "苏四十三等在循化起事、陷河州、犯兰州及镇压结束。",
+          "type": "primary"
+        },
+        {
+          "name": "《清史稿》卷318",
+          "url": "https://zh.wikisource.org/wiki/清史稿/卷318",
+          "locator": "阿桂传，乾隆四十六年甘肃苏四十三事件段（L146）",
+          "supports": "教派冲突、马明心被囚与被杀；渡洮河、龙虎和华林山据险、清军断水围攻。",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "places": [
+          "late_x_xunhua",
+          "late_audit_hezhou",
+          "late_x_lanzhou"
+        ],
+        "routes": [
+          {
+            "keys": [
+              "late_x_xunhua",
+              "late_audit_hezhou",
+              "late_x_lanzhou"
+            ],
+            "type": "military",
+            "label": "1781起事力量经河州趋兰州（记载中的主要节点）"
+          }
+        ],
+        "geography": "循化至兰州的行动先经过河州，史载起事力量渡洮河至兰州，后据龙虎、华林诸山。山地险隘利于据守，但清军围断水道后，补给成为致命约束。图线连主要节点，不等于复原每段山路。"
+      },
+      "routeAssessment": "本纪支持循化—河州—兰州顺序；阿桂传支持渡洮河和兰州附近山地围攻。两军兰州标记只表示该战役区域，不能当全年固定驻地。",
+      "uncertainty": "“新教”“老教”等系当时分类，参加者与当地信众不能等同；人数和具体山地营垒尚未逐点定位，保留概略兰州点，不以城心作为真实营址。"
+    },
+    {
+      "id": "late_x_linshuangwen",
+      "status": "reviewed",
+      "findings": [
+        "双方均标台南与鹿港—诸罗解围阶段不一致，改为诸罗战役阶段标记。",
+        "鹿港登陆、南下诸罗有机构资料与福康安传支持；不得把南路庄大田活动全部归为林爽文本部。",
+        "乾隆五十一年十一月起事不应直接当公历1786年十一月；学术文献换算为1787年1月，修正公历时间轴并列旧历。"
+      ],
+      "evidence": [
+        {
+          "name": "《清史稿》卷330",
+          "url": "https://zh.wikisource.org/wiki/清史稿/卷330",
+          "locator": "福康安传，乾隆五十二年诸罗围城、道新埤、战仑仔顶、解围及平定善后段（L127—130）",
+          "supports": "诸罗解围、后续追捕及募屯丁、吏治邮政措施。",
+          "type": "primary"
+        },
+        {
+          "name": "内政部：鹿港新祖宫—台湾宗教文化地图",
+          "url": "https://taiwangods.moi.gov.tw/html/Cultural/3_0011.aspx?i=260",
+          "locator": "发展源流第一段（L129）",
+          "supports": "福康安由崇武澳渡台、鹿港登岸；未将该页旧历月份当作公历日期。",
+          "type": "institution"
+        },
+        {
+          "name": "许毓良：林爽文事件1787年，立法院民主议政园区",
+          "url": "https://daap.ly.gov.tw/tw/daap/125-3998.html",
+          "locator": "正文第1—3段（L25—28），并列参考书目",
+          "supports": "公历1787年1月起事、1788年平定；诸罗战役、南路庄大田、义民与火器作用。",
+          "type": "institution"
+        },
+        {
+          "name": "国史馆台湾文献馆：《台湾文献》69卷2期，林爽文事件中的彰化战役",
+          "url": "https://ws.th.gov.tw/002/TH/tjpdf20241015/var/www/html/new_site/05publish/03publishquery/02journal/tj/401069202.pdf",
+          "locator": "论文“一、前言”首段，PDF第3页：乾隆51年11月27日（1787年1月16日）",
+          "supports": "明确旧历起事日期对应公历1787年；鹿港登陆后先解嘉义，再北攻大里杙。",
+          "type": "research"
+        }
+      ],
+      "changes": {
+        "year": 1787,
+        "dateLabel": "1787—1788年（乾隆五十一年十一月至五十三年初）",
+        "forces": [
+          {
+            "name": "林爽文部围城力量",
+            "place": "late_x_zhuluo",
+            "note": "诸罗围城阶段战区，非精确营址或本人常驻点"
+          },
+          {
+            "name": "福康安、海兰察援军",
+            "place": "late_x_zhuluo",
+            "note": "鹿港登陆后南下解诸罗围阶段，非同时标示全部战事"
+          }
+        ],
+        "routes": [
+          {
+            "keys": [
+              "late_x_lugang",
+              "late_x_zhuluo"
+            ],
+            "type": "military",
+            "label": "鹿港登陆后南下解诸罗之围（主要方向，非逐日山路）"
+          }
+        ],
+        "action": "乾隆五十一年十一月（公历1787年1月），林爽文等在台湾中部起事，南部庄大田等响应。清廷陆续增援；福康安自鹿港登陆，先南下解诸罗之围，再展开追捕。至1788年主要战事平定。图中军队位置专指诸罗解围阶段，不把全岛各路合成一支军队。"
+      },
+      "routeAssessment": "鹿港登陆与诸罗解围有明确出处，可留节点方向；两个台南标记已撤，改诸罗并加阶段说明。未把清军后来南征庄大田画成林爽文全程退路。",
+      "uncertainty": "公历与清代年号月份常被机构简介混写，故采用论文明确换算并保留旧历。PDF初次解析中文字形有乱码，日期数字可读且与许毓良机构正文1787年1月交叉印证；不以乱码部分新增细节。诸罗周围营址未精确复原。"
+    },
+    {
+      "id": "late_qing_tibet1793",
+      "status": "reviewed",
+      "findings": [
+        "原1793制度节点基本可保留，需说明1792战后开始议善后、送金瓶，1793继续颁行落实，避免所有措施一日同时创设。",
+        "驻藏大臣、达赖、班禅分工及转世制度不等于所有事务均直接由北京执行。"
+      ],
+      "evidence": [
+        {
+          "name": "《清史稿》卷15",
+          "url": "https://zh.wikisource.org/wiki/清史稿/卷15",
+          "locator": "高宗本纪，乾隆五十七年八月戊子、九月丙午；五十八年三月戊申、四月辛巳",
+          "supports": "1792战后议善后并送金奔巴瓶；1793在大昭寺、雍和宫掣签安排。",
+          "type": "primary"
+        },
+        {
+          "name": "《清史稿》卷525",
+          "url": "https://zh.wikisource.org/wiki/清史稿/卷525",
+          "locator": "西藏传，八世达赖段：乾隆五十六—五十七年廓尔喀战事、班师与善后（L185—186）；九世及琦善时期段",
+          "supports": "战争和财政军务背景；制度分工与后续实际调整。",
+          "type": "primary"
+        },
+        {
+          "name": "陈庆英等：金瓶掣签制度的制定，中国藏学研究中心",
+          "url": "https://www.tibetology.ac.cn/2022-08/07/content_42062341.htm",
+          "locator": "可检索正文，1793颁行总述及“（一）行政管理”“（二）宗教事务管理”段",
+          "supports": "二十九条与1793、驻藏大臣和达赖共同选官、金瓶掣签；已实读检索返回正文，直开页面超时。",
+          "type": "research"
+        }
+      ],
+      "changes": {
+        "dateLabel": "1793年（1792年战后议定善后，次年继续落实）",
+        "action": "1792年反击廓尔喀战事后，清廷命福康安等会商西藏善后，送金奔巴瓶入藏。1793年前后以藏内善后章程等安排调整驻藏大臣权限、军务、财政与转世认定规则。制定规范与各时期执行情况需要分开观察。"
+      },
+      "routeAssessment": "本节点不画1792战争路线，无军队标记；拉萨、日喀则与北京为制度关联地点，不能借章程节点假造一支军队南北移动。",
+      "uncertainty": "章程文本题名、汉藏版本与颁布过程存在版本考证问题，本次不声称已校勘二十九条原档全文；研究页面直开超时，仅已阅检索返回相关段落，核心时间顺序由已阅本纪交叉支持。"
+    },
+    {
+      "id": "late_white_lotus",
+      "status": "reviewed",
+      "findings": [
+        "1796湖北起事、1797扩至达州及入川，1802报平而后续仍搜捕至1804，原1796—1804范围有出处。",
+        "军费和民众损失有本纪实际记载，不能只用人口土地统计网页支撑战争细节。"
+      ],
+      "evidence": [
+        {
+          "name": "《清史稿》卷16",
+          "url": "https://zh.wikisource.org/wiki/清史稿/卷16",
+          "locator": "嘉庆元年正月二月、二年正月五月九月；四年二月；七年十二月、八年七月、九年八九月",
+          "supports": "起事与扩大战区、乡勇民堡、官军报捷杀伤平民的诏令、流民安置、1804继续搜捕和军需追查。",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "原不画路线或兵力固定点，符合各路力量长期流动的事实。襄阳山区、达州为不同阶段战区，北京仅财政决策关联点；没有据此画北京出发的军路。",
+      "uncertainty": "本纪“荡平”“余匪”等随奏报多次出现，不能把第一次报平当全部冲突结束；各地军民死亡和总费用未获得独立合计，保持定性表述。原土地压力解释需与事件过程证据分开，不能用其证明每支起事军动机。"
+    },
+    {
+      "id": "late_x_tianli",
+      "status": "reviewed",
+      "findings": [
+        "1813河南滑县与京师宫禁行动有同年本纪分列，并非起事军由滑县直接推进北京。",
+        "北京两方标记仅应指宫禁袭击和守备阶段，不能表示全国镇压军均集结京师。"
+      ],
+      "evidence": [
+        {
+          "name": "《清史稿》卷16",
+          "url": "https://zh.wikisource.org/wiki/清史稿/卷16",
+          "locator": "嘉庆十八年九月乙亥、戊寅至丙戌；十一月甲子戊子",
+          "supports": "滑县事起、陈爽等入紫禁城、健锐火器营应对、林清及内监受审；河南另行围剿。",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "forces": [
+          {
+            "name": "袭宫的天理教人员",
+            "place": "late_x_beijing",
+            "note": "1813年宫禁袭击局部，非河南全部起事力量"
+          },
+          {
+            "name": "京师守备及入援健锐、火器营",
+            "place": "late_x_beijing",
+            "note": "宫禁事件应对阶段，非滑县围剿军位置"
+          }
+        ]
+      },
+      "routeAssessment": "滑县—北京政策线可保留作组织行动的空间联系，标签须保持非军路。来源分列河南与宫禁行动，故不能改成军事进军箭头。",
+      "uncertainty": "本纪用“逆”“奸”等为政权称谓，不作中性群体描述；供词中的全盘组织计划尚未经不同档案互证，不补逐日跨省密线。"
+    },
+    {
+      "id": "late_x_sea1826",
+      "status": "reviewed",
+      "findings": [
+        "陶澍传明确1825筹办、亲赴上海雇商船，1826春兑粮、夏抵天津；不是松江县城发船经张家港海运入北京。",
+        "原张家港节点缺直接证据，北京为国家漕粮目的背景但并非海运航段终点。"
+      ],
+      "evidence": [
+        {
+          "name": "《清史稿》卷379",
+          "url": "https://zh.wikisource.org/wiki/清史稿/卷379",
+          "locator": "陶澍传，道光五年调江苏至六年春夏海运、七年再议章程段（L138）",
+          "supports": "苏松常镇太漕粮、上海雇商船、1826天津到达及次年未获永久施行。",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "place": "late_audit_shanghai",
+        "places": [
+          "late_audit_shanghai",
+          "late_x_tianjin"
+        ],
+        "routes": [],
+        "action": "运河运输受阻后，陶澍在1825年筹办苏、松、常、镇、太五府州部分漕粮海运，亲赴上海雇募商船。1826年春开兑，至夏抵天津。此为一次有明确起讫地的海运试办，翌年常设章程未获通过。",
+        "geography": "此段可确认的海运组织起点为上海、北方到达节点为天津。海路绕行沿海，港口接卸、船期与风浪共同影响成本。地图标起讫港口；因未逐段复核当时航行记录，不用穿越山东陆地的直线冒充海上航迹。",
+        "spatialRole": "海运起讫地点（港区概略，非航迹）"
+      },
+      "routeAssessment": "删除松江—张家港—天津—北京串联供给线，保留已证实上海、天津端点；没有船位和逐段航道材料，不新增虚构沿海经点。",
+      "uncertainty": "“无一漂损”等是传记据官报作总结，未独立核验全部船单；不以成功一次推论所有年份海运均安全或成本必低。天津之后内河或陆路转运未在本次复原。"
+    },
+    {
+      "id": "late_x_salt1831",
+      "status": "reviewed",
+      "findings": [
+        "陶澍传“十二年奏准开办”对应1832，原1831把前期整顿与票盐开办混为一年，修正时间轴。",
+        "传记明确海州中正、板浦、临兴三场设局给票；扬州—淮安不足作为一条运盐路径。"
+      ],
+      "evidence": [
+        {
+          "name": "《清史稿》卷379",
+          "url": "https://zh.wikisource.org/wiki/清史稿/卷379",
+          "locator": "陶澍传，道光十年任两江总督后淮盐整顿、“十二年奏准开办”及推行成效段（L140）",
+          "supports": "1832开办、三场给票、载明斤数运地、部分江运湖运岸初留商运以及后续扩展。",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "year": 1832,
+        "dateLabel": "1832年奏准开办（此前已整顿盐务）",
+        "place": "late_audit_banpu",
+        "places": [
+          "late_audit_banpu",
+          "late_x_yangzhou"
+        ],
+        "routes": [],
+        "action": "陶澍先整顿两淮盐务，再于道光十二年（1832）奏准淮北票盐，在海州所属中正、板浦、临兴三场择要设局给票，注明斤数与运地。初仍保留部分江运、湖运销岸的商运，后来才扩展，不是全国盐业同时自由经营。",
+        "geography": "板浦等淮北盐场是给票运销的生产端，扬州是两淮盐务管理关联地点。不同销岸有江运、湖运等安排，不能把管理地点之间连线当成同一批盐的实际运输道路。"
+      },
+      "routeAssessment": "原扬州→淮安供给线无具体盐货航程支持，撤去。新增板浦生产与办票区域，扬州只保留管理背景；未凭“运地”二字补出一条跨省盐路。",
+      "uncertainty": "改革前后税收改善为传记汇总，未独立核对盐课账册，故不填精确增长率；1831可指前期整顿，但开办节点采用传记明确道光十二年。"
+    },
+    {
+      "id": "late_x_humen1839",
+      "status": "reviewed",
+      "findings": [
+        "原主体事实无实质错误；销毁实际在虎门，应把主聚焦点从广州改为虎门。",
+        "博物馆展览支持1839年6月3日至25日；不照抄清史稿“焚”“四十余日”作为销烟方法或准确日程。"
+      ],
+      "evidence": [
+        {
+          "name": "《清史稿》卷369",
+          "url": "https://zh.wikisource.org/wiki/清史稿/卷369",
+          "locator": "林则徐传，道光十八年受命、十九年春赴粤查禁及虎门收缴段（L133—134）",
+          "supports": "受命、赴广东、与地方官协作及1839年的贸易执法交涉；传记销毁方式与日数不直接采用。",
+          "type": "primary"
+        },
+        {
+          "name": "鸦片战争博物馆：虎门销烟（Google艺术与文化馆方展览）",
+          "url": "https://artsandculture.google.com/story/wgVBx6zughcA8A?hl=zh-CN",
+          "locator": "“虎门销烟”后段，销烟池旧址展项（L283、297—299）",
+          "supports": "1839年6月3日至25日虎门销毁、林则徐邓廷桢关天培等主持；销烟池旧址实物资料。",
+          "type": "institution"
+        }
+      ],
+      "changes": {
+        "place": "late_x_humen",
+        "dateLabel": "1839年6月3—25日",
+        "action": "1839年，林则徐赴广东查禁鸦片，与邓廷桢、关天培等协作。6月3日至25日，在虎门海滩公开销毁所收鸦片。广州是查禁和交涉中心，虎门是本节点的销毁现场；此节点不叠加1840年后英军行动。"
+      },
+      "routeAssessment": "无路线、无军队固定点，保持正确；主点改虎门，不把广州城点误作销烟池所在地。来源不足以复原每一趸船或走私航路，不补线。",
+      "uncertainty": "所读传记与馆方对销毁日程、方法用语有差别，采用专题博物馆明确日程。战争原因属多因解释，不能用一次行动推定1840战争必然。"
+    }
+  ],
+  "places": {
+    "late_audit_linqing": {
+      "name": "临清（今山东临清一带）",
+      "coord": [
+        115.71,
+        36.84
+      ]
+    },
+    "late_audit_tongzhou": {
+      "name": "通州（今北京通州一带）",
+      "coord": [
+        116.65,
+        39.9
+      ]
+    },
+    "late_audit_yehuling": {
+      "name": "野狐岭（今河北张北南部，概略）",
+      "coord": [
+        114.7,
+        40.85
+      ]
+    },
+    "late_audit4_chongming": {
+      "name": "崇明（长江口崇明一带，概略）",
+      "coord": [
+        121.4,
+        31.6
+      ]
+    },
+    "late_audit4_luermen": {
+      "name": "鹿耳门（今台南鹿耳门一带，古海岸概略）",
+      "coord": [
+        120.13,
+        23.03
+      ]
+    },
+    "late_audit4_tongshan": {
+      "name": "铜山（今福建东山一带）",
+      "coord": [
+        117.53,
+        23.7
+      ]
+    },
+    "late_audit4_gubeikou": {
+      "name": "古北口（今北京密云古北口一带）",
+      "coord": [
+        117.16,
+        40.69
+      ]
+    },
+    "late_audit_bortala": {
+      "name": "博罗塔拉（今新疆博乐一带，会师区域概略）",
+      "coord": [
+        82.07,
+        44.9
+      ]
+    },
+    "late_audit_hezhou": {
+      "name": "河州（今甘肃临夏，城址区域概略）",
+      "coord": [
+        103.21,
+        35.6
+      ]
+    },
+    "late_audit_shanghai": {
+      "name": "上海（1826年漕粮海运筹办港区概略）",
+      "coord": [
+        121.49,
+        31.24
+      ]
+    },
+    "late_audit_banpu": {
+      "name": "板浦盐场区域（今江苏连云港板浦一带）",
+      "coord": [
+        119.27,
+        34.48
+      ]
+    }
+  },
+  "complete": true
+}

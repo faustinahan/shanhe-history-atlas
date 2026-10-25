@@ -1,0 +1,1580 @@
+{
+  "reviewedAt": "2026-10-25",
+  "events": [
+    {
+      "id": "anc_easternhan",
+      "status": "reviewed",
+      "findings": [
+        "事件的核心年代与行动可与所列具体段落对照；未据此推定同年全部区域已稳定控制。"
+      ],
+      "evidence": [
+        {
+          "name": "《后汉书·光武帝纪上》",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷1上",
+          "locator": "建武元年六月己未即位、九月洛阳降、冬十月癸丑入洛阳定都条",
+          "supports": "25年鄗即位与同年定都洛阳分属不同月份。",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "routes": [
+          {
+            "keys": [
+              "anc_hao",
+              "anc_luoyang"
+            ],
+            "type": "policy",
+            "label": "25年称帝地点与定都地点的政治中心变化，非同一军队直达路线"
+          }
+        ]
+      },
+      "routeAssessment": "鄗—洛阳只概括政权扩展；原文有吴汉等围洛阳，不能理解成刘秀一军由鄗直行攻城。",
+      "uncertainty": "古籍为后世编纂；地理及政治机制属于解释，不能当作原文直接证明的单一因果。"
+    },
+    {
+      "id": "anc_x_chimei_changan",
+      "status": "reviewed",
+      "findings": [
+        "事件的核心年代与行动可与所列具体段落对照；未据此推定同年全部区域已稳定控制。"
+      ],
+      "evidence": [
+        {
+          "name": "《后汉书·刘玄刘盆子列传》",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷11",
+          "locator": "刘盆子传：更始二年冬两道入关、三年正月弘农、六月郑北立刘盆子段；参光武纪建武元年九月",
+          "supports": "赤眉分道西进、25年刘盆子被立及入长安的先后。",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "action": "赤眉诸部于更始二年冬分别经武关、陆浑关入关，次年进至弘农、华阴。25年六月在郑一带立刘盆子为帝，九月进入长安，更始政权随之覆亡。这与同年刘秀称帝是不同的军队和政治过程。"
+      },
+      "routeAssessment": "洛阳—长安现为政治战略联系；不是赤眉同一部队实际入关路径。",
+      "uncertainty": "古籍为后世编纂；地理及政治机制属于解释，不能当作原文直接证明的单一因果。"
+    },
+    {
+      "id": "anc_x_dutian",
+      "status": "reviewed",
+      "findings": [
+        "补明39年发令、40年追责；删除本纪未直接支持的洛阳—南阳调查串线。"
+      ],
+      "evidence": [
+        {
+          "name": "《后汉书·光武帝纪下》",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷1下",
+          "locator": "建武十五年检核垦田户口诏；十六年秋九月坐度田不实及随后群盗起事段",
+          "supports": "39年调查命令与40年官员追责、地方冲突应分年。",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "routes": []
+      },
+      "routeAssessment": "洛阳—南阳仅表示中央地方关系，不是军队路线；所引本纪未独立证明南阳个案。",
+      "uncertainty": "古籍为后世编纂；地理及政治机制属于解释，不能当作原文直接证明的单一因果。"
+    },
+    {
+      "id": "anc_x_banchao",
+      "status": "reviewed",
+      "findings": [
+        "事件的核心年代与行动可与所列具体段落对照；未据此推定同年全部区域已稳定控制。"
+      ],
+      "evidence": [
+        {
+          "name": "《后汉书·班梁列传》",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷47",
+          "locator": "班超传：永平十六年随窦固、使鄯善；继使于阗、疏勒诸段",
+          "supports": "73年开始西域活动，鄯善、于阗、疏勒为分阶段行动。",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "routes": [
+          {
+            "keys": [
+              "anc_x_dunhuang",
+              "anc_x_shanshan",
+              "anc_x_shule"
+            ],
+            "type": "policy",
+            "label": "敦煌后方与鄯善、疏勒等多年交往节点；非73年连续行程，未显示于阗等中间节点"
+          }
+        ]
+      },
+      "routeAssessment": "原串线漏于阗；改为文献节点关系，并明确不是同期行军。",
+      "uncertainty": "古籍为后世编纂；地理及政治机制属于解释，不能当作原文直接证明的单一因果。"
+    },
+    {
+      "id": "anc_x_cailun",
+      "status": "reviewed",
+      "findings": [
+        "事件的核心年代与行动可与所列具体段落对照；未据此推定同年全部区域已稳定控制。"
+      ],
+      "evidence": [
+        {
+          "name": "《后汉书·宦者列传》",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷78",
+          "locator": "蔡伦传：尚方令及元兴元年奏上树肤、麻头、敝布、鱼网造纸段",
+          "supports": "105年奏报材料改进而非纸在该年第一次出现。",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "本条无军事路线，不从材料传播推造一条确定交通路线。",
+      "uncertainty": "古籍为后世编纂；地理及政治机制属于解释，不能当作原文直接证明的单一因果。"
+    },
+    {
+      "id": "anc_x_danggu",
+      "status": "reviewed",
+      "findings": [
+        "事件的核心年代与行动可与所列具体段落对照；未据此推定同年全部区域已稳定控制。"
+      ],
+      "evidence": [
+        {
+          "name": "《后汉书·党锢列传》",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷67",
+          "locator": "党锢列传序牢修告李膺至赦归禁锢段；两次纪年以桓帝纪延熹九年、灵帝纪建宁二年补核",
+          "supports": "结党指控、士人禁锢及群体名称的史籍背景；具体166、169两次纪年仍须与桓灵本纪交核。",
+          "type": "primary"
+        },
+        {
+          "name": "《后汉书》卷7·桓帝纪",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷7",
+          "locator": "延熹九年末李膺等受诬党人下狱条",
+          "supports": "166年初次党人逮捕纪年",
+          "type": "primary"
+        },
+        {
+          "name": "《后汉书》卷8·灵帝纪",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷8",
+          "locator": "建宁二年冬十月丁亥侯览讽奏李膺杜密等钩党、死者与五属禁锢条",
+          "supports": "169年再度党锢扩大范围",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "无军事路线；不把士人联系画成现代政党组织。",
+      "uncertainty": "已展开事件对应原文段落核对核心行动；具体兵数、古道和精确营地未据古籍概数复原，因果机制仍为有条件的解释。"
+    },
+    {
+      "id": "anc_yellowturban",
+      "status": "reviewed",
+      "findings": [
+        "事件的核心年代与行动可与所列具体段落对照；未据此推定同年全部区域已稳定控制。"
+      ],
+      "evidence": [
+        {
+          "name": "《后汉书·皇甫嵩朱儁列传》",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷71",
+          "locator": "皇甫嵩传：中平元年长社、仓亭、广宗与下曲阳战事段",
+          "supports": "184年镇压黄巾的代表战区和后续军事依赖。",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "广宗黄巾、长社汉军为不同战役节点；不表示当日完整部署。",
+      "uncertainty": "古籍斩获数字未核实，不据其制作精确兵力或伤亡；部队标记只为战区。"
+    },
+    {
+      "id": "anc_x_dongzhuo_move",
+      "status": "reviewed",
+      "findings": [
+        "事件的核心年代与行动可与所列具体段落对照；未据此推定同年全部区域已稳定控制。"
+      ],
+      "evidence": [
+        {
+          "name": "《后汉书·董卓列传》",
+          "url": "https://zh.wikisource.org/wiki/後漢書/卷72",
+          "locator": "董卓传：关东兵起、迁天子长安、焚洛阳；孙坚进洛及董卓还长安段",
+          "supports": "朝廷西迁与董卓本人后续军事行动应区分。",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "routes": [
+          {
+            "keys": [
+              "anc_x_luoyi",
+              "anc_x_changan"
+            ],
+            "type": "policy",
+            "label": "190年朝廷被迫西迁的起讫城市，非董卓本人同日行军路径"
+          }
+        ]
+      },
+      "routeAssessment": "删崤山这一未由当前原文直接确认的中途节点，保留洛阳—长安中心转移。",
+      "uncertainty": "古籍为后世编纂；地理及政治机制属于解释，不能当作原文直接证明的单一因果。"
+    },
+    {
+      "id": "anc_x_xudu",
+      "status": "reviewed",
+      "findings": [
+        "事件的核心年代与行动可与所列具体段落对照；未据此推定同年全部区域已稳定控制。"
+      ],
+      "evidence": [
+        {
+          "name": "《三国志·武帝纪》",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷01",
+          "locator": "武帝纪建安元年七月至九月：至洛阳、董昭劝都许、车驾出轘辕条",
+          "supports": "196年献帝迁许及曹操政治位置。",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "洛阳—许为朝廷迁移概略；不是曹军进攻路线。",
+      "uncertainty": "古籍为后世编纂；地理及政治机制属于解释，不能当作原文直接证明的单一因果。"
+    },
+    {
+      "id": "anc_guandu",
+      "status": "reviewed",
+      "findings": [
+        "事件的核心年代与行动可与所列具体段落对照；未据此推定同年全部区域已稳定控制。"
+      ],
+      "evidence": [
+        {
+          "name": "《三国志·武帝纪》",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷01",
+          "locator": "武帝纪建安五年秋冬相持、许攸来奔、夜袭淳于琼粮屯及裴注曹瞒传乌巢段",
+          "supports": "相持、粮运和夜袭粮屯后袁绍败退。",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "许—官渡与乌巢—官渡均为补给关系，不是两军同步行军；乌巢区域位置仍概略。",
+      "uncertainty": "乌巢具体古址与兵力数字未精确复原；原文与裴注记载层次分开。"
+    },
+    {
+      "id": "anc_x_wuhuan",
+      "status": "reviewed",
+      "findings": [
+        "事件的核心年代与行动可与所列具体段落对照；未据此推定同年全部区域已稳定控制。"
+      ],
+      "evidence": [
+        {
+          "name": "《三国志·武帝纪》",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷01",
+          "locator": "武帝纪建安十二年夏五月无终、秋七月大水出卢龙塞，经白檀平冈，八月白狼山、九月柳城还条",
+          "supports": "207年战役年代及北向多阶段行军。",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "forces": []
+      },
+      "routeAssessment": "柳城不能同时代替白狼山战场定位；移两军到白狼山区域参照。",
+      "uncertainty": "已展开本条对应的原文段落；具体古道、精确营地及兵数仍不据史籍概数复原。"
+    },
+    {
+      "id": "anc_chibi",
+      "status": "reviewed",
+      "findings": [
+        "事件的核心年代与行动可与所列具体段落对照；未据此推定同年全部区域已稳定控制。"
+      ],
+      "evidence": [
+        {
+          "name": "《三国志》卷35·诸葛亮传",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷35",
+          "locator": "诸葛亮传：刘备至夏口、孙权拥军柴桑、遣周瑜等合兵段；参卷54周瑜传建安十三年赤壁段",
+          "supports": "柴桑求援、合兵与赤壁作战支持。",
+          "type": "primary"
+        },
+        {
+          "name": "《三国志》卷54·周瑜传",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷54",
+          "locator": "建安十三年：刘备住夏口，权遣瑜等并力、遇于赤壁、火攻及曹军退保南郡段",
+          "supports": "合兵、交战、火攻及追击层次。",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "routes": [
+          {
+            "keys": [
+              "anc_xiangyang",
+              "anc_jiangling",
+              "anc_chibi"
+            ],
+            "type": "military",
+            "label": "曹军南进区域方向（概略）"
+          },
+          {
+            "keys": [
+              "anc_chaisang",
+              "anc_xiakou",
+              "anc_chibi"
+            ],
+            "type": "policy",
+            "label": "孙权所在柴桑、刘备所在夏口与赤壁合兵战区的联络关系；不表示周瑜军逐段行军记录"
+          }
+        ]
+      },
+      "routeAssessment": "柴桑—夏口—赤壁为多种记载关联的节点概览，不等于周瑜部队经夏口逐日航线；改政策关联避免伪精确。",
+      "uncertainty": "古籍为后世编纂；地理及政治机制属于解释，不能当作原文直接证明的单一因果。"
+    },
+    {
+      "id": "anc_x_jingzhou_change",
+      "status": "reviewed",
+      "findings": [
+        "219年使用武昌作军队起点缺乏依据；原文明确吕蒙至寻阳后伏精兵舟中上行。"
+      ],
+      "evidence": [
+        {
+          "name": "《三国志·陆逊陆抗传》",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷58",
+          "locator": "陆逊传建安二十四年十一月：陆口、潜军而上、克公安南郡段；参卷54吕蒙传寻阳伏兵、公安南郡降段",
+          "supports": "219年夺公安南郡与关羽败亡；武昌不是本次西上行动的已证起点。",
+          "type": "primary"
+        },
+        {
+          "name": "《三国志》卷54·吕蒙传",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷54",
+          "locator": "关羽攻樊后：蒙至寻阳伏兵舟中，江边屯候被收，士仁、麋芳降段",
+          "supports": "支持寻阳、公安、南郡行动节点；不支持武昌作起点。",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "places": [
+          "anc_r02_xunyang",
+          "anc_r02_gongan",
+          "anc_x_jingzhou"
+        ],
+        "routes": [
+          {
+            "keys": [
+              "anc_r02_xunyang",
+              "anc_r02_gongan",
+              "anc_x_jingzhou"
+            ],
+            "type": "military",
+            "label": "吕蒙部寻阳—公安—南郡的史籍行动节点，非精确河道或逐日位置"
+          }
+        ],
+        "forces": [
+          {
+            "name": "吕蒙所部",
+            "place": "anc_x_jingzhou",
+            "note": "南郡受降后节点；不表示完整兵力。"
+          }
+        ]
+      },
+      "routeAssessment": "改吕蒙部由寻阳至公安、南郡的原文节点，删除后来武昌起点。",
+      "uncertainty": "古籍为后世编纂；地理及政治机制属于解释，不能当作原文直接证明的单一因果。"
+    },
+    {
+      "id": "anc_x_shuhan",
+      "status": "reviewed",
+      "findings": [
+        "事件的核心年代与行动可与所列具体段落对照；未据此推定同年全部区域已稳定控制。"
+      ],
+      "evidence": [
+        {
+          "name": "《三国志·先主传》",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷32",
+          "locator": "先主传：章武元年即帝位于成都武担之南段",
+          "supports": "221年刘备在成都称帝、国号汉。",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "routes": []
+      },
+      "routeAssessment": "长安—汉中—成都只是汉统叙述，不是本次政权建立行程；取消无必要串线。",
+      "uncertainty": "已展开本条对应的原文段落；具体古道、精确营地及兵数仍不据史籍概数复原。"
+    },
+    {
+      "id": "anc_x_yiling",
+      "status": "reviewed",
+      "findings": [
+        "事件的核心年代与行动可与所列具体段落对照；未据此推定同年全部区域已稳定控制。"
+      ],
+      "evidence": [
+        {
+          "name": "《三国志·陆逊陆抗传》",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷58",
+          "locator": "陆逊传黄武元年：刘备自巫峡、建平至夷陵数十屯，吴军防守及火攻段；参先主传章武二年",
+          "supports": "222年战区、陆逊持重与刘备败退。",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "成都—白帝—猇亭跨阶段；不直接复原一条连续航线。",
+      "uncertainty": "猇亭古战场范围概略；夷陵时期营地数量与里数未作精密复原。"
+    },
+    {
+      "id": "anc_x_nanzhong",
+      "status": "reviewed",
+      "findings": [
+        "事件的核心年代与行动可与所列具体段落对照；未据此推定同年全部区域已稳定控制。"
+      ],
+      "evidence": [
+        {
+          "name": "《三国志》卷35·诸葛亮传",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷35",
+          "locator": "诸葛亮传建兴三年春南征、秋悉平；裴注汉晋春秋至滇池及用渠帅段",
+          "supports": "225年南征及地方首领安排；七擒细节来自裴注所引另一史籍。",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "routes": [
+          {
+            "keys": [
+              "anc_x_chengdu",
+              "anc_x_nanzhong"
+            ],
+            "type": "policy",
+            "label": "成都与南中相关区域的军政联系，曲靖仅作南中区域参照，非诸葛亮实际全程终点"
+          }
+        ],
+        "forces": []
+      },
+      "routeAssessment": "成都—曲靖仅表示南中战区方向，不能将区域参照当作全军路线终点。",
+      "uncertainty": "南中军事活动涉及多路部队与多地；本图不据七擒故事排列战斗轨迹。"
+    },
+    {
+      "id": "anc_x_jieting",
+      "status": "reviewed",
+      "findings": [
+        "事件的核心年代与行动可与所列具体段落对照；未据此推定同年全部区域已稳定控制。"
+      ],
+      "evidence": [
+        {
+          "name": "《三国志》卷35·诸葛亮传",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷35",
+          "locator": "诸葛亮传建兴六年：赵云邓芝箕谷疑军、亮攻祁山、三郡响应、街亭失利还汉中段",
+          "supports": "228年行动、分军、地方响应与败退。",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "routes": [
+          {
+            "keys": [
+              "anc_x_hanzhong",
+              "anc_x_tianshui"
+            ],
+            "type": "policy",
+            "label": "汉中后方与陇右响应地区的战略关系；不表示诸葛亮主力直达天水城"
+          }
+        ]
+      },
+      "routeAssessment": "原汉中直达天水省略祁山，可能把响应郡治当主力到达点；改为战区关联。",
+      "uncertainty": "古籍为后世编纂；地理及政治机制属于解释，不能当作原文直接证明的单一因果。"
+    },
+    {
+      "id": "anc_x_wu_emperor",
+      "status": "reviewed",
+      "findings": [
+        "事件的核心年代与行动可与所列具体段落对照；未据此推定同年全部区域已稳定控制。"
+      ],
+      "evidence": [
+        {
+          "name": "《三国志·吴主传》",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷47",
+          "locator": "吴主传黄龙元年四月即位、九月迁都建业条",
+          "supports": "229年称帝在武昌、迁都建业分月。",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "武昌—建业为政权迁都起讫，不是军队作战路线。",
+      "uncertainty": "已展开事件对应原文段落核对核心行动；具体兵数、古道和精确营地未据古籍概数复原，因果机制仍为有条件的解释。"
+    },
+    {
+      "id": "anc_x_wuzhang",
+      "status": "reviewed",
+      "findings": [
+        "事件的核心年代与行动可与所列具体段落对照；未据此推定同年全部区域已稳定控制。"
+      ],
+      "evidence": [
+        {
+          "name": "《三国志》卷35·诸葛亮传",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷35",
+          "locator": "诸葛亮传建兴十二年：由斜谷出、据武功五丈原、分兵屯田、八月卒段",
+          "supports": "234年五丈原驻军及屯田、诸葛亮卒。",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "forces": [
+          {
+            "name": "蜀汉军",
+            "place": "anc_x_wuzhang",
+            "note": "本事件相关部队的节点级标示；不是完整驻军、每日行军位置或兵力复原。"
+          }
+        ]
+      },
+      "routeAssessment": "汉中—五丈原概略跨秦岭，不等于斜谷古道线；魏军在渭水方面不与蜀军同点定位。",
+      "uncertainty": "已展开本条对应的原文段落；具体古道、精确营地及兵数仍不据史籍概数复原。"
+    },
+    {
+      "id": "anc_x_gaopingling",
+      "status": "reviewed",
+      "findings": [
+        "事件的核心年代与行动可与所列具体段落对照；未据此推定同年全部区域已稳定控制。"
+      ],
+      "evidence": [
+        {
+          "name": "《晋书·宣帝纪》",
+          "url": "https://zh.wikisource.org/wiki/晉書/卷001",
+          "locator": "宣帝纪嘉平元年正月甲午：天子谒高平陵、司马师屯司马门、高柔王观摄曹氏军营、洛水浮桥与曹爽归罪被杀段",
+          "supports": "249年高平陵事变的出城与都城控制关系。",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "陵区—洛阳是不同参与者的空间关系，保留policy而非行军。",
+      "uncertainty": "已展开事件对应原文段落核对核心行动；具体兵数、古道和精确营地未据古籍概数复原，因果机制仍为有条件的解释。"
+    },
+    {
+      "id": "anc_x_wei_shu",
+      "status": "reviewed",
+      "findings": [
+        "事件的核心年代与行动可与所列具体段落对照；未据此推定同年全部区域已稳定控制。"
+      ],
+      "evidence": [
+        {
+          "name": "《三国志·王毌丘诸葛邓钟传》",
+          "url": "https://zh.wikisource.org/wiki/三國志/卷28",
+          "locator": "邓艾传景元四年秋及冬十月：阴平邪径筹划、无人地、江由、绵竹、至雒受降段",
+          "supports": "263年邓艾走阴平、江油方向的核心战役。",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "阴平—江油—成都为关键节点，省略绵竹不等于不存在该战役；本图不能复原山道。",
+      "uncertainty": "已展开事件对应原文段落核对核心行动；具体兵数、古道和精确营地未据古籍概数复原，因果机制仍为有条件的解释。"
+    },
+    {
+      "id": "anc_x_jin_establish",
+      "status": "reviewed",
+      "findings": [
+        "事件的核心年代与行动可与所列具体段落对照；未据此推定同年全部区域已稳定控制。"
+      ],
+      "evidence": [
+        {
+          "name": "《晋书·武帝纪》",
+          "url": "https://zh.wikisource.org/wiki/晉書/卷003",
+          "locator": "武帝纪泰始元年：咸熙二年八月继相国晋王位、魏禅晋及即位段",
+          "supports": "晋代魏是265年年号归年中的政权节点，与280年平吴不同。",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "dateLabel": "魏咸熙二年末／晋泰始元年（通行265年归年）"
+      },
+      "routeAssessment": "无军事路线；不将禅让仪式画成战役。",
+      "uncertainty": "农历年末与公历跨年，本站265是年号归年参照，不声称禅让发生在公历265年的某一天；禅让文书有政治修辞。"
+    },
+    {
+      "id": "anc_jin-unify",
+      "status": "reviewed",
+      "findings": [
+        "原军事线将多路晋军战区压为同一条路线，改为policy关系。"
+      ],
+      "evidence": [
+        {
+          "name": "《晋书·武帝纪》",
+          "url": "https://zh.wikisource.org/wiki/晉書/卷003",
+          "locator": "武帝纪咸宁五年十一月六路伐吴、太康元年二月诸军推进与三月王濬到建业石头孙皓降条",
+          "supports": "279年部署至280年平吴为连续跨年军事过程。",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "dateLabel": "279年冬出兵；280年吴亡",
+        "routes": [
+          {
+            "keys": [
+              "anc_chengdu",
+              "anc_jiangling",
+              "anc_jiankang"
+            ],
+            "type": "policy",
+            "label": "蜀地造船后方、江陵战区与吴都的战略关系，非王濬或杜预同一部队逐段行军"
+          }
+        ]
+      },
+      "routeAssessment": "原成都—江陵—建业会把造船后方、多路战区和同军路线混合；改战略关联线。",
+      "uncertainty": "已展开事件对应原文段落核对核心行动；具体兵数、古道和精确营地未据古籍概数复原，因果机制仍为有条件的解释。"
+    },
+    {
+      "id": "anc_x_eight_princes",
+      "status": "reviewed",
+      "findings": [
+        "事件的核心年代与行动可与所列具体段落对照；未据此推定同年全部区域已稳定控制。"
+      ],
+      "evidence": [
+        {
+          "name": "《晋书·惠帝纪》",
+          "url": "https://zh.wikisource.org/wiki/晉書/卷004",
+          "locator": "惠帝纪元康元年三月诛杨骏、六月杀司马亮卫瓘及楚王玮；后续永康至光熙冲突条",
+          "supports": "291年宫廷宗室冲突的起点，战争多轮延续。",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "policy线只连接洛阳、邺、长安；不代表八王同日阵营或连续行军。",
+      "uncertainty": "八王为后世概括，291起始段已核对；306终点是多轮冲突分期，非一场战役结束日。"
+    },
+    {
+      "id": "anc_x_chenghan",
+      "status": "reviewed",
+      "findings": [
+        "事件的核心年代与行动可与所列具体段落对照；未据此推定同年全部区域已稳定控制。"
+      ],
+      "evidence": [
+        {
+          "name": "《晋书·李雄载记》",
+          "url": "https://zh.wikisource.org/wiki/晉書/卷121",
+          "locator": "李雄载记：罗尚委城、李雄克成都、永兴元年称成都王及后来即帝位段",
+          "supports": "304称成都王与随后称帝分阶段。",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "routes": [
+          {
+            "keys": [
+              "anc_x_hanzhong",
+              "anc_x_chengdu"
+            ],
+            "type": "policy",
+            "label": "成汉时期汉中与成都的人口、政治联系；不表示304年李雄的入城路线"
+          }
+        ]
+      },
+      "routeAssessment": "汉中—成都人口政治联系不应理解为304年李雄入成都的行军线；保留policy并加时期限制。",
+      "uncertainty": "古籍为后世编纂；地理及政治机制属于解释，不能当作原文直接证明的单一因果。"
+    },
+    {
+      "id": "anc_x_han_zhao",
+      "status": "reviewed",
+      "findings": [
+        "304年事件不宜以308年后的平阳中心代替初期离石节点。"
+      ],
+      "evidence": [
+        {
+          "name": "《晋书·刘元海刘聪载记》",
+          "url": "https://zh.wikisource.org/wiki/晉書/卷101",
+          "locator": "刘元海载记序与本传：永兴元年据离石称汉、五部所居汾涧；参怀帝纪永嘉二年平阳称帝",
+          "supports": "304年汉政权兴起与308年平阳称帝有时间差。",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "dateLabel": "304年称汉王；308年在平阳称帝",
+        "place": "anc_r02_lishi",
+        "places": [
+          "anc_r02_lishi"
+        ],
+        "routes": []
+      },
+      "routeAssessment": "原晋阳—平阳跨用后来都城；改离石区域定位，不绘多阶段中心的连续线。",
+      "uncertainty": "古籍为后世编纂；地理及政治机制属于解释，不能当作原文直接证明的单一因果。"
+    },
+    {
+      "id": "anc_x_yongjia",
+      "status": "reviewed",
+      "findings": [
+        "事件的核心年代与行动可与所列具体段落对照；未据此推定同年全部区域已稳定控制。"
+      ],
+      "evidence": [
+        {
+          "name": "《晋书·怀帝愍帝纪》",
+          "url": "https://zh.wikisource.org/wiki/晉書/卷005",
+          "locator": "怀帝纪永嘉五年六月丁酉刘曜王弥入京、怀帝出河阴藕池被追及、蒙尘平阳条",
+          "supports": "311年洛阳陷落与皇帝被俘；316长安陷落另属后续。",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "原平阳—洛阳—长安为战略联系，不能读作311年同军走完的行程。",
+      "uncertainty": "已展开事件对应原文段落核对核心行动；具体兵数、古道和精确营地未据古籍概数复原，因果机制仍为有条件的解释。"
+    },
+    {
+      "id": "anc_x_zuti",
+      "status": "reviewed",
+      "findings": [
+        "事件的核心年代与行动可与所列具体段落对照；未据此推定同年全部区域已稳定控制。"
+      ],
+      "evidence": [
+        {
+          "name": "《晋书·刘琨祖逖传》",
+          "url": "https://zh.wikisource.org/wiki/晉書/卷062",
+          "locator": "祖逖传：居京口、授豫州刺史、带流徙部曲渡江、屯江阴铸兵；进太丘取谯、镇雍丘诸段",
+          "supports": "祖逖组织北伐与地方动员。",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "京口—谯为跨年战区概览，不是一次直达；本次读到京口居住记载，未核完战区过程。",
+      "uncertainty": "本传支持京口、渡江、江阴及逐步北进，并非一次直达雍丘；313授职本年需与元愍二帝本纪对照，图不显示其后黄河南全属晋的稳定疆界。"
+    },
+    {
+      "id": "anc_jin-south",
+      "status": "reviewed",
+      "findings": [
+        "事件的核心年代与行动可与所列具体段落对照；未据此推定同年全部区域已稳定控制。"
+      ],
+      "evidence": [
+        {
+          "name": "《晋书·元帝纪》",
+          "url": "https://zh.wikisource.org/wiki/晉書/卷006",
+          "locator": "元帝纪永嘉初镇建邺、建武元年三月辛卯晋王位、太兴元年即帝位条",
+          "supports": "307经营江东在前、317称晋王在后，不能视为317当天从洛阳迁都。",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "routes": [
+          {
+            "keys": [
+              "anc_luoyang",
+              "anc_jiankang"
+            ],
+            "type": "policy",
+            "label": "西晋末至东晋初的政治重心及人口流动联系；司马睿早已在江东，非317年从洛阳直迁"
+          }
+        ]
+      },
+      "routeAssessment": "洛阳—建康为政权与人口重心变化，不是司马睿317年本人行程。",
+      "uncertainty": "古籍为后世编纂；地理及政治机制属于解释，不能当作原文直接证明的单一因果。"
+    },
+    {
+      "id": "anc_mogao",
+      "status": "reviewed",
+      "findings": [
+        "事件的核心年代与行动可与所列具体段落对照；未据此推定同年全部区域已稳定控制。"
+      ],
+      "evidence": [
+        {
+          "name": "联合国教科文组织世界遗产中心：莫高窟",
+          "url": "https://whc.unesco.org/en/list/440/",
+          "locator": "UNESCO Outstanding Universal Value → Brief synthesis首段：366AD开始营建、四至十四世纪艺术及洞窟遗存",
+          "supports": "莫高窟位于丝路交流节点，艺术跨多朝累积。",
+          "type": "institution"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "无军事路线；不把遗址文化联系画成某次使团路线。",
+      "uncertainty": "366为传统创建纪年；不意味着现存全部洞窟或壁画始于同年，不把乐僔传说当当时实录。"
+    },
+    {
+      "id": "anc_feishui",
+      "status": "reviewed",
+      "findings": [
+        "事件的核心年代与行动可与所列具体段落对照；未据此推定同年全部区域已稳定控制。"
+      ],
+      "evidence": [
+        {
+          "name": "《晋书·谢安谢玄传》",
+          "url": "https://zh.wikisource.org/wiki/晉書/卷079",
+          "locator": "谢玄传：苻坚项城集军、洛涧刘牢之战、寿阳临肥水布阵、秦军后退与晋军渡水交战段",
+          "supports": "383年洛涧与淝水战役层次。",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "本条未画连续进军路线；军队仅应为两方战区而非精确营地。",
+      "uncertainty": "兵号百万、斩获与死者比例为史籍叙述，非可直接验证的现代统计；淝水古河道、洛涧具体位置仍概略。"
+    },
+    {
+      "id": "anc_x_liuyu_north",
+      "status": "reviewed",
+      "findings": [
+        "事件的核心年代与行动可与所列具体段落对照；未据此推定同年全部区域已稳定控制。"
+      ],
+      "evidence": [
+        {
+          "name": "《宋书·武帝纪中》",
+          "url": "https://zh.wikisource.org/wiki/宋書/卷2",
+          "locator": "武帝纪中义熙十二年八月至十月：步军许洛、水军入河取滑台；十三年二月至九月：潼关、王镇恶浮渭、长安受降、刘裕抵达条",
+          "supports": "416起兵、417克长安，不是一年内同日路线。",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "建康—滑台—洛阳—长安为多军战略关联，policy保留，非刘裕本人一线通行。",
+      "uncertainty": "已区分416多军推进、417王镇恶先克长安与刘裕后到；417撤军和418关中丧失另段支持，未把攻克等同长久控制。"
+    },
+    {
+      "id": "anc_x_song_replace_jin",
+      "status": "reviewed",
+      "findings": [
+        "事件的核心年代与行动可与所列具体段落对照；未据此推定同年全部区域已稳定控制。"
+      ],
+      "evidence": [
+        {
+          "name": "《宋书·武帝纪下》",
+          "url": "https://zh.wikisource.org/wiki/宋書/卷3",
+          "locator": "武帝纪下永初元年受禅与其后制度诏令",
+          "supports": "420代晋建宋后有具体官制、户籍、刑政调整。",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "无军队路线；禅让文书是合法性叙述，不独立证明自愿权力移交。",
+      "uncertainty": "古籍为后世编纂；地理及政治机制属于解释，不能当作原文直接证明的单一因果。"
+    },
+    {
+      "id": "anc_x_wei_north",
+      "status": "reviewed",
+      "findings": [
+        "事件的核心年代与行动可与所列具体段落对照；未据此推定同年全部区域已稳定控制。"
+      ],
+      "evidence": [
+        {
+          "name": "《魏书·世祖纪上》",
+          "url": "https://zh.wikisource.org/wiki/魏書/卷4上",
+          "locator": "太延五年六月西讨沮渠牧犍、七月分军、八月至姑臧围城及受降段",
+          "supports": "439年北魏攻姑臧，河西后续并非同时完全整合。",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "平城—姑臧为北魏西征总体方向，原文明确分军及中途节点；不能当作直线古道。",
+      "uncertainty": "北凉残余活动延续；“统一北方”仅分期概括，不表示边地直接行政同质。"
+    },
+    {
+      "id": "anc_x_equal_fields",
+      "status": "reviewed",
+      "findings": [
+        "均田令事件连洛阳易引入494年之后都城关系，删去。"
+      ],
+      "evidence": [
+        {
+          "name": "《魏书·高祖纪上》",
+          "url": "https://zh.wikisource.org/wiki/魏書/卷7上",
+          "locator": "太和九年冬十月丁未：遣使州郡均给天下之田、还受以生死为断条",
+          "supports": "485年均田相关诏令，执行程度不能从法令直接推出。",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "places": [
+          "anc_x_pingcheng"
+        ],
+        "routes": []
+      },
+      "routeAssessment": "485年尚未迁都洛阳，取消平城—洛阳这种后来的中心关系。",
+      "uncertainty": "古籍为后世编纂；地理及政治机制属于解释，不能当作原文直接证明的单一因果。"
+    },
+    {
+      "id": "anc_wei-luoyang",
+      "status": "reviewed",
+      "findings": [
+        "事件的核心年代与行动可与所列具体段落对照；未据此推定同年全部区域已稳定控制。"
+      ],
+      "evidence": [
+        {
+          "name": "《魏书·高祖纪下》",
+          "url": "https://zh.wikisource.org/wiki/魏書/卷7下",
+          "locator": "太和十七年九月幸洛阳、定迁都计与十月经始洛京；十八年迁都相关条",
+          "supports": "493决策、494实施与后续改革分阶段。",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "平城—洛阳为迁都关系，不能把服饰姓氏等全压在494同日。",
+      "uncertainty": "古籍为后世编纂；地理及政治机制属于解释，不能当作原文直接证明的单一因果。"
+    },
+    {
+      "id": "anc_x_six_garrisons",
+      "status": "reviewed",
+      "findings": [
+        "事件的核心年代与行动可与所列具体段落对照；未据此推定同年全部区域已稳定控制。"
+      ],
+      "evidence": [
+        {
+          "name": "《魏书·肃宗纪》",
+          "url": "https://zh.wikisource.org/wiki/魏書/卷9",
+          "locator": "肃宗纪正光五年三月沃野破落汗拔陵起兵、五月五原战、七月还平城、八月镇改州诏",
+          "supports": "524沃野起兵和边镇身份政策的直接史料；523与524为相关不同起点。",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "沃野、平城、怀荒仅作分阶段危机区域，policy连线不是一支叛军次序路线。",
+      "uncertainty": "怀荒早期起事需与地形、军镇传记补核；本纪直接支持524沃野节点，523不可自动当成所有六镇同日起事。"
+    },
+    {
+      "id": "anc_x_heyin",
+      "status": "reviewed",
+      "findings": [
+        "事件的核心年代与行动可与所列具体段落对照；未据此推定同年全部区域已稳定控制。"
+      ],
+      "evidence": [
+        {
+          "name": "《魏书·孝庄纪》",
+          "url": "https://zh.wikisource.org/wiki/魏書/卷10",
+          "locator": "孝庄纪武泰元年二月与四月：尔朱荣赴京、河阳会帝、河阴杀王公条",
+          "supports": "528年河阴杀戮与皇位安排。",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "晋阳—河阴—洛阳为军政介入空间联系；policy不等于逐日路线。",
+      "uncertainty": "被害人数为官修史书数值，未用作精确统计；河阴集合场地不复原。"
+    },
+    {
+      "id": "anc_x_east_west_wei",
+      "status": "reviewed",
+      "findings": [
+        "将原534年的单年标签明确为534—535，避免东西魏同年同时建国的暗示。"
+      ],
+      "evidence": [
+        {
+          "name": "《周书·文帝纪上》",
+          "url": "https://zh.wikisource.org/wiki/周書/卷01",
+          "locator": "文帝纪上：永熙三年七月孝武帝入关、十月高欢立元善见迁邺、闰十二月孝武帝崩后尊元宝炬段",
+          "supports": "534东魏成立与535西魏建立分阶段。",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "dateLabel": "534—535年（东魏、西魏先后建立）",
+        "action": "534年北魏孝武帝从洛阳入关，宇文泰方面奉帝居长安；高欢另立元善见并迁朝廷至邺，形成东魏。孝武帝死后，宇文泰方面于535年立元宝炬，形成西魏。地方归属经历变化，不能把分裂画成一天内完成的整齐界线。"
+      },
+      "routeAssessment": "洛阳、长安、邺为两个集团分立的政治节点，不串作同一军队。",
+      "uncertainty": "古籍为后世编纂；地理及政治机制属于解释，不能当作原文直接证明的单一因果。"
+    },
+    {
+      "id": "anc_x_shayuan",
+      "status": "reviewed",
+      "findings": [
+        "事件的核心年代与行动可与所列具体段落对照；未据此推定同年全部区域已稳定控制。"
+      ],
+      "evidence": [
+        {
+          "name": "《周书·文帝纪下》",
+          "url": "https://zh.wikisource.org/wiki/周書/卷02",
+          "locator": "文帝纪下大统三年秋高欢渡河逼华州、宇文泰据渭南，冬十月壬辰沙苑、癸巳渭曲设阵交战条",
+          "supports": "537年沙苑东、西魏交战。",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "邺—洛阳—沙苑—长安仅为两方中心战区关联；非一军连续行程。",
+      "uncertainty": "芦苇、背水设阵为周朝官修史书的具体记述；其兵力及俘获悬殊未独立证实，不照抄为精确统计。"
+    },
+    {
+      "id": "anc_x_houjing",
+      "status": "reviewed",
+      "findings": [
+        "事件的核心年代与行动可与所列具体段落对照；未据此推定同年全部区域已稳定控制。"
+      ],
+      "evidence": [
+        {
+          "name": "《梁书·侯景传》",
+          "url": "https://zh.wikisource.org/wiki/梁書/卷56",
+          "locator": "侯景传太清二年八月反、十月历阳—采石渡江—慈湖、朱雀航围台城；次年三月城陷段",
+          "supports": "548起兵、549台城失陷与南下过程。",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "原文明确寿春、历阳、采石渡江、慈湖、朱雀航等；寿春—建康仅保留概略方向，不将当代江面或京口一处作实际渡口精定位。",
+      "uncertainty": "已展开事件对应原文段落核对核心行动；具体兵数、古道和精确营地未据古籍概数复原，因果机制仍为有条件的解释。"
+    },
+    {
+      "id": "anc_x_zhou_qi",
+      "status": "reviewed",
+      "findings": [
+        "事件的核心年代与行动可与所列具体段落对照；未据此推定同年全部区域已稳定控制。"
+      ],
+      "evidence": [
+        {
+          "name": "《周书·武帝纪下》",
+          "url": "https://zh.wikisource.org/wiki/周書/卷06",
+          "locator": "武帝纪下建德五年冬晋阳战；六年春正月壬辰至邺、癸巳围攻、甲午入城，尉迟勤青州擒齐主及二月诸镇降条",
+          "supports": "576出兵与577北齐主要政权覆亡分年。",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "dateLabel": "576年伐齐；577年北齐主要政权覆亡"
+      },
+      "routeAssessment": "长安—晋阳—邺为分阶段主要节点，省略平阳等中间战役，不代表唯一进攻路线。",
+      "uncertainty": "已展开事件对应原文段落核对核心行动；具体兵数、古道和精确营地未据古籍概数复原，因果机制仍为有条件的解释。"
+    },
+    {
+      "id": "anc_x_kaihuang",
+      "status": "reviewed",
+      "findings": [
+        "事件的核心年代与行动可与所列具体段落对照；未据此推定同年全部区域已稳定控制。"
+      ],
+      "evidence": [
+        {
+          "name": "《隋书·高祖纪上》",
+          "url": "https://zh.wikisource.org/wiki/隋書/卷01",
+          "locator": "高祖纪上开皇元年二月：周帝禅诏、杨坚即皇帝位及初年政令段",
+          "supports": "581代周建隋，不是581年灭陈。",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "无军队路线；关中为政权建立中心。",
+      "uncertainty": "古籍为后世编纂；地理及政治机制属于解释，不能当作原文直接证明的单一因果。"
+    },
+    {
+      "id": "anc_sui-unify",
+      "status": "reviewed",
+      "findings": [
+        "原军事线不是单一部队有据行程；改战区战略联系。"
+      ],
+      "evidence": [
+        {
+          "name": "《隋书·高祖纪下》",
+          "url": "https://zh.wikisource.org/wiki/隋書/卷02",
+          "locator": "高祖纪下开皇八年冬分军；九年正月辛未贺若弼拔京口、韩擒虎拔南豫州，丙子蒋山战与入建业获陈主条",
+          "supports": "588出兵、589陈亡与多路作战。",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "routes": [
+          {
+            "keys": [
+              "anc_jiangling",
+              "anc_jiankang"
+            ],
+            "type": "policy",
+            "label": "隋灭陈的上游与下游战区空间联系，非杨素、韩擒虎或贺若弼某军的连续路线"
+          }
+        ]
+      },
+      "routeAssessment": "江陵—建康会混同杨素上游与贺若弼韩擒虎下游战区，改policy关联。",
+      "uncertainty": "已展开事件对应原文段落核对核心行动；具体兵数、古道和精确营地未据古籍概数复原，因果机制仍为有条件的解释。"
+    },
+    {
+      "id": "anc_sui-canal",
+      "status": "reviewed",
+      "findings": [
+        "事件的核心年代与行动可与所列具体段落对照；未据此推定同年全部区域已稳定控制。"
+      ],
+      "evidence": [
+        {
+          "name": "联合国教科文组织世界遗产中心：大运河",
+          "url": "https://whc.unesco.org/en/list/1443/",
+          "locator": "UNESCO The Grand Canal：Description首段与Outstanding Universal Value",
+          "supports": "隋首次按帝国统一运输网络组织既有和新开河段；不能把全部河段视为605一次完工。",
+          "type": "institution"
+        },
+        {
+          "name": "《隋书》卷3·炀帝上",
+          "url": "https://zh.wikisource.org/wiki/隋書/卷03",
+          "locator": "大业元年三月开通济渠、八月幸江都；四年正月开永济渠通涿郡条",
+          "supports": "605通济渠与608永济渠分期工程及起讫水系",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "洛阳、扬州、杭州仅为空间联系，绝非实际渠线；杭州属于后续610江南河阶段。",
+      "uncertainty": "已补605通济渠与608永济渠具体年条；610江南河仍需水利志或地理志对应材料；所画城市连接绝非现成完整渠线。"
+    },
+    {
+      "id": "anc_x_sui_liaodong",
+      "status": "reviewed",
+      "findings": [
+        "事件的核心年代与行动可与所列具体段落对照；未据此推定同年全部区域已稳定控制。"
+      ],
+      "evidence": [
+        {
+          "name": "《隋书·炀帝纪下》",
+          "url": "https://zh.wikisource.org/wiki/隋書/卷04",
+          "locator": "大业八年三月渡辽水、围辽东；七月宇文述等九军败于萨水、班师；九年再征与杨玄感反段",
+          "supports": "612渡辽围城和远征失败，613再次征发及内乱。",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "涿郡—辽东为集结与境内攻城节点；海外战场被省略，不能用辽东一处代表全部败战。",
+      "uncertainty": "本纪兵数、损失数未经其他史料独立核算；陆海协同和气候影响不被当作唯一败因。"
+    },
+    {
+      "id": "anc_tang-establish",
+      "status": "reviewed",
+      "findings": [
+        "事件的核心年代与行动可与所列具体段落对照；未据此推定同年全部区域已稳定控制。"
+      ],
+      "evidence": [
+        {
+          "name": "《旧唐书·高祖纪》",
+          "url": "https://zh.wikisource.org/wiki/舊唐書/卷1",
+          "locator": "高祖纪：义宁元年十一月入京立代王；武德元年五月甲子即皇帝位条",
+          "supports": "617入长安、618建唐前后过程。",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "太原—长安保留军政集团实际进军起讫；省略霍邑、河东等具体行程不构成直线古道。",
+      "uncertainty": "古籍为后世编纂；地理及政治机制属于解释，不能当作原文直接证明的单一因果。"
+    },
+    {
+      "id": "anc_x_hulao",
+      "status": "reviewed",
+      "findings": [
+        "事件的核心年代与行动可与所列具体段落对照；未据此推定同年全部区域已稳定控制。"
+      ],
+      "evidence": [
+        {
+          "name": "《旧唐书·太宗纪上》",
+          "url": "https://zh.wikisource.org/wiki/舊唐書/卷2",
+          "locator": "太宗纪上武德四年四月至五月：窦建德板渚、太宗武牢、俘建德、世充降段",
+          "supports": "621虎牢阻援与洛阳受降为相继行动。",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "现有policy长安、洛阳、虎牢为战略关系，未把窦建德和唐军串一路。",
+      "uncertainty": "古籍为后世编纂；地理及政治机制属于解释，不能当作原文直接证明的单一因果。"
+    },
+    {
+      "id": "anc_x_xuanwu",
+      "status": "reviewed",
+      "findings": [
+        "事件的核心年代与行动可与所列具体段落对照；未据此推定同年全部区域已稳定控制。"
+      ],
+      "evidence": [
+        {
+          "name": "《旧唐书·太宗纪上》",
+          "url": "https://zh.wikisource.org/wiki/舊唐書/卷2",
+          "locator": "武德九年六月四日玄武门诛建成元吉、立太子及八月即位条",
+          "supports": "626宫廷政变、继承顺序改变。",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "无军队长途路线；玄武门宫城内现场不以全长安城市点的精度代替。",
+      "uncertainty": "古籍为后世编纂；地理及政治机制属于解释，不能当作原文直接证明的单一因果。"
+    },
+    {
+      "id": "anc_x_east_tujue",
+      "status": "reviewed",
+      "findings": [
+        "原节点注明汉代定襄，却用于630唐军事件，时代地名未交核，不能做战场坐标。"
+      ],
+      "evidence": [
+        {
+          "name": "《旧唐书·突厥传上》",
+          "url": "https://zh.wikisource.org/wiki/舊唐書/卷194上",
+          "locator": "突厥传上：贞观三年十一月分道进兵；四年正月恶阳岭袭定襄、二月铁山、三月沙钵罗营擒颉利段",
+          "supports": "629分路进攻、630东突厥颉利可汗败亡及唐安置降众。",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "routes": [],
+        "forces": [],
+        "places": [
+          "anc_x_changan",
+          "anc_x_pingcheng"
+        ],
+        "spatialRole": "长安与北部区域的参照，战场古址尚未精确定位"
+      },
+      "routeAssessment": "既有“汉代定襄区域”不是本次战场定位证据，平城串线无直接行军支持；删除连线和未定位部队，保留北边参照。",
+      "uncertainty": "恶阳岭、唐初定襄、铁山等实际战场的考古和历史地理定位尚未在本次核实，因而撤去假精度。"
+    },
+    {
+      "id": "anc_x_gaochang",
+      "status": "reviewed",
+      "findings": [
+        "事件的核心年代与行动可与所列具体段落对照；未据此推定同年全部区域已稳定控制。"
+      ],
+      "evidence": [
+        {
+          "name": "《旧唐书·西戎传》",
+          "url": "https://zh.wikisource.org/wiki/舊唐書/卷198",
+          "locator": "西戎高昌传：贞观十三年决定进讨；侯君集经柳谷取田地城、智盛降；置西州安西都护府段（并参焉耆传贞观十四年）",
+          "supports": "640破高昌与州县、安西府设置；原文同时载粮运艰难与魏征反对直辖。",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "河西—高昌只为宏观方向，实际原文有柳谷、田地城，不把敦煌直接至都城当作完整路径。",
+      "uncertainty": "里数、人口和城数未作考古统计复核；安西机构后续迁移不倒投640。"
+    },
+    {
+      "id": "anc_tubo-marriage",
+      "status": "reviewed",
+      "findings": [
+        "事件的核心年代与行动可与所列具体段落对照；未据此推定同年全部区域已稳定控制。"
+      ],
+      "evidence": [
+        {
+          "name": "《旧唐书·吐蕃传上》",
+          "url": "https://zh.wikisource.org/wiki/舊唐書/卷196上",
+          "locator": "吐蕃传上贞观十五年：妻以文成公主、江夏王道宗主婚、迎于河源段",
+          "supports": "641婚姻交涉与道宗送婚；不支持把唐蕃长期技术交流全系于公主个人。",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "长安—逻娑保留policy外交联系，不当作实际入蕃路线。",
+      "uncertainty": "原文贞观十五年送婚与高宗以后工匠交流分时；婚姻并未终止其后唐蕃战争。"
+    },
+    {
+      "id": "anc_xuanzang-return",
+      "status": "reviewed",
+      "findings": [
+        "事件的核心年代与行动可与所列具体段落对照；未据此推定同年全部区域已稳定控制。"
+      ],
+      "evidence": [
+        {
+          "name": "中国国家博物馆：玄奘译经",
+          "url": "https://www.chnmuseum.cn/yj/xscg/xslw/201812/t20181224_33185.shtml",
+          "locator": "《玄奘译经及其历史影响》正文第一节：贞观十九年645回国至麟德元年664译经段",
+          "supports": "645回国及有组织译经活动。",
+          "type": "institution"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "吐鲁番、龟兹为西行相关地点，不是645返程必经的已证路线；现未画军队或旅行连线。",
+      "uncertainty": "当前国博文章核实回国和译经，不以629/627出发纪年的差异改变本次645事件；返程节点需另据大慈恩寺三藏法师传复核。"
+    },
+    {
+      "id": "anc_x_wuzhou",
+      "status": "reviewed",
+      "findings": [
+        "事件的核心年代与行动可与所列具体段落对照；未据此推定同年全部区域已稳定控制。"
+      ],
+      "evidence": [
+        {
+          "name": "《旧唐书·则天皇后纪》",
+          "url": "https://zh.wikisource.org/wiki/舊唐書/卷6",
+          "locator": "则天皇后纪天授元年九月九日：改唐为周、立武氏宗庙于神都段",
+          "supports": "690改国号与洛阳政治宗教制度安排。",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "长安—洛阳为政治中心联系，非690才第一次赴洛阳或迁军。",
+      "uncertainty": "古籍为后世编纂；地理及政治机制属于解释，不能当作原文直接证明的单一因果。"
+    },
+    {
+      "id": "anc_x_bohai",
+      "status": "reviewed",
+      "findings": [
+        "原用后来的渤海上京代表698东牟山建国，属时期错置。"
+      ],
+      "evidence": [
+        {
+          "name": "《旧唐书·北狄传》",
+          "url": "https://zh.wikisource.org/wiki/舊唐書/卷199下",
+          "locator": "北狄渤海靺鞨传：大祚荣营州东奔、东牟山筑城；圣历中自立振国王；先天二年册渤海郡王段",
+          "supports": "698前后政权形成与713受唐册渤海郡王分阶段。",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "place": "anc_r02_dongmou",
+        "places": [
+          "anc_r02_dongmou",
+          "anc_x_liucheng"
+        ],
+        "routes": [],
+        "dateLabel": "698年前后建政权；713年受册为渤海郡王",
+        "spatialRole": "营州及东牟山相关区域，非后期上京都城"
+      },
+      "routeAssessment": "原上京宁安坐标为后期都城，撤去作为698建国中心；仅用敦化附近区域示意，不复原迁徙路径。",
+      "uncertainty": "东牟山与早期城址的精确对应存在考证问题，坐标仅指敦化附近区域；不将唐册封等同内部完全直辖。"
+    },
+    {
+      "id": "anc_nanzhao",
+      "status": "reviewed",
+      "findings": [
+        "同一事件联成都和逻娑易把后来南诏与唐蕃关系压成738同期；现撤线并说明分期。"
+      ],
+      "evidence": [
+        {
+          "name": "《旧唐书·南蛮西南蛮传》",
+          "url": "https://zh.wikisource.org/wiki/舊唐書/卷197",
+          "locator": "南蛮西南蛮传南诏：开元二十六年皮逻阁授越国公、其后策云南王兼并五诏；二十七年徙太和城段",
+          "supports": "738前后整合与封爵、739迁太和是连续过程。",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "routes": [],
+        "dateLabel": "738年前后整合六诏；739年迁太和城",
+        "action": "皮逻阁在738年前后推进对六诏的整合，获唐朝授爵；《旧唐书》记开元二十六年授越国公，其后策为云南王，并记次年徙居太和城。南诏的形成及与唐、吐蕃的和战关系经历长期变化，地图的大理点仅为洱海区域参照。"
+      },
+      "routeAssessment": "大理点为洱海相关区域；738不能倒用后来与吐蕃结盟的军政线，取消跨时期串线。",
+      "uncertainty": "史籍封爵叙述次序不等于每一步都能精确至同一公历年；六诏整合不是一日完成。"
+    },
+    {
+      "id": "anc_anlushan",
+      "status": "reviewed",
+      "findings": [
+        "事件的核心年代与行动可与所列具体段落对照；未据此推定同年全部区域已稳定控制。"
+      ],
+      "evidence": [
+        {
+          "name": "《旧唐书·安禄山传》",
+          "url": "https://zh.wikisource.org/wiki/舊唐書/卷200上",
+          "locator": "安禄山传：天宝十四载十一月范阳起兵、十二月陷陈留荥阳洛阳；次年潼关败长安失陷段",
+          "supports": "755起兵至756攻取两京的分期。",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "范阳—洛阳—潼关—长安是叛军多部总体行动，安禄山本人未全程亲临；玄宗入蜀属另线迁移。",
+      "uncertainty": "本纪、列传对兵数及战果有政治修辞，不据此复原完整兵力；763结局需史思明等后段支持。"
+    },
+    {
+      "id": "anc_x_tubo_changan",
+      "status": "reviewed",
+      "findings": [
+        "事件的核心年代与行动可与所列具体段落对照；未据此推定同年全部区域已稳定控制。"
+      ],
+      "evidence": [
+        {
+          "name": "《旧唐书·吐蕃传上》",
+          "url": "https://zh.wikisource.org/wiki/舊唐書/卷196上",
+          "locator": "吐蕃传上广德元年：入泾州、便桥、车驾幸陕与入京；郭子仪商州收兵、殷仲卿蓝田应援及蕃军退段",
+          "supports": "763短暂进入长安、唐帝东奔与吐蕃退军。",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "泾州—长安为本次进兵概略，实际经奉天、武功等节点；没有把逻娑当境内大本营。",
+      "uncertainty": "长安占领是短期行动；军队跨距、驻留日数与死亡数未另作统计核实。"
+    },
+    {
+      "id": "anc_x_two_taxes",
+      "status": "reviewed",
+      "findings": [
+        "事件的核心年代与行动可与所列具体段落对照；未据此推定同年全部区域已稳定控制。"
+      ],
+      "evidence": [
+        {
+          "name": "《旧唐书·杨炎传》",
+          "url": "https://zh.wikisource.org/wiki/舊唐書/卷118",
+          "locator": "杨炎传：建中元年两税法奏议，户无主客以见居、人无丁中以贫富、夏秋征收段",
+          "supports": "780两税法及战后财政户籍背景。",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "routes": []
+      },
+      "routeAssessment": "本段不能证明扬州—巩洛—长安具体税粮物流；删supply线，避免把财税制度当一条运输路线。",
+      "uncertainty": "法令条文不证明各地实践一致；货币折纳、税外加征与执行差异须地方材料。"
+    },
+    {
+      "id": "anc_x_huaixi",
+      "status": "reviewed",
+      "findings": [
+        "原战略串线与李愬夜袭实际节点无对应，删去以免误读。"
+      ],
+      "evidence": [
+        {
+          "name": "《旧唐书·李愬传》",
+          "url": "https://zh.wikisource.org/wiki/舊唐書/卷133",
+          "locator": "李愬传元和十二年十月：文成栅、张柴村、雪夜入蔡州、吴元济降段",
+          "supports": "817突袭与蔡州受降；原文有明确中途节点与雪夜条件。",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "routes": [],
+        "places": [
+          "anc_x_caizhou"
+        ]
+      },
+      "routeAssessment": "洛阳—蔡州—寿春不是李愬实证行程，撤去；蔡州保留战场节点。文成栅与张柴不在未核坐标上补点。",
+      "uncertainty": "雪夜与守备松弛为史籍叙述条件，不将其当战胜唯一原因；本次未精定位文成栅。"
+    },
+    {
+      "id": "anc_x_tang_tubo_treaty",
+      "status": "reviewed",
+      "findings": [
+        "原以鄯州替代会盟另一方中心易误导，改逻娑地区外交关系并说明非仪式场地定位。"
+      ],
+      "evidence": [
+        {
+          "name": "《旧唐书·吐蕃传下》",
+          "url": "https://zh.wikisource.org/wiki/舊唐書/卷196下",
+          "locator": "吐蕃传下长庆元年九月请盟、十月京师西郊会盟；二年刘元鼎至牙、五月六日会盟与悶懼盧川段",
+          "supports": "821长安盟与822吐蕃方面盟仪分期；盟文各守见管本界。",
+          "type": "primary"
+        }
+      ],
+      "changes": {
+        "places": [
+          "anc_x_changan",
+          "anc_lhasa"
+        ],
+        "routes": [
+          {
+            "keys": [
+              "anc_x_changan",
+              "anc_lhasa"
+            ],
+            "type": "policy",
+            "label": "821—822唐蕃会盟的长安与逻娑地区政治联系；非使者完整路线或822仪式准确地点"
+          }
+        ]
+      },
+      "routeAssessment": "改长安—逻娑地区政治联系；逻娑大昭寺盟碑址不冒充822举行仪式现场。",
+      "uncertainty": "《旧唐书》记夏衙在逻娑南悶懼盧川，不能直接将822仪式坐标放到后来盟碑所在寺前；本次未复原边界线。"
+    },
+    {
+      "id": "anc_x_guiyijun",
+      "status": "reviewed",
+      "findings": [
+        "事件的核心年代与行动可与所列具体段落对照；未据此推定同年全部区域已稳定控制。"
+      ],
+      "evidence": [
+        {
+          "name": "《旧唐书·宣宗纪》",
+          "url": "https://zh.wikisource.org/wiki/舊唐書/卷18下",
+          "locator": "宣宗纪大中五年八月张义潮兄义泽以十一州图籍来献、十一月沙州置归义军条",
+          "supports": "851图籍来献和设置归义军的直接纪年。",
+          "type": "primary"
+        },
+        {
+          "name": "《资治通鉴》卷249",
+          "url": "https://zh.wikisource.org/wiki/資治通鑑/卷249",
+          "locator": "大中五年二月张义潮遣使来降、回叙沙州起事逐守将、摄州事条",
+          "supports": "851朝廷获报及起事基本过程；回叙未明确给848起事年",
+          "type": "primary"
+        },
+        {
+          "name": "郑炳林、徐晓莉《晚唐五代敦煌归义军政权的婚姻关系研究》，《敦煌学》第25辑（2004）",
+          "url": "https://nhuwebfile.nhu.edu.tw/UploadedFiles/2023/3/bb8342bc-8efa-471c-8c42-09a5d67e4d15.pdf",
+          "locator": "纸本第560页（PDF第5页），一、晚唐张氏归义军时期的婚姻关系首段；注2指郑炳林《晚唐五代敦煌归义军疆域演变研究》第57—63页",
+          "supports": "研究论文将起事系于大中二年848，与851置归义军分期；该论文使用敦煌题记与文书分析地方家族政治",
+          "type": "research"
+        },
+        {
+          "name": "敦煌研究院《莫高窟第156窟》",
+          "url": "https://www.dha.ac.cn/info/1425/3631.htm",
+          "locator": "洞窟形制：848年张议潮起事与次段大中五年851设归义军；出行图说明中张议潮、子弟军段",
+          "supports": "机构专题明确区分848起事与851置军；出行图表现归义军节度使仪仗与武备，而非848某一场战斗即时图",
+          "type": "institution"
+        },
+        {
+          "name": "敦煌研究院《在字句的岸边》系列讲座第1期记录（2026-05-09）",
+          "url": "https://www.dha.ac.cn/info/1019/7584.htm",
+          "locator": "荣新江《带你穿越归义军时代的敦煌城》讲座内容第二正文段",
+          "supports": "研究院记录明确848张议潮率众起事、收复沙州，所据材料包括变文、碑记、进奏院状",
+          "type": "institution"
+        }
+      ],
+      "changes": {
+        "dateLabel": "848年起事；851年置归义军"
+      },
+      "routeAssessment": "敦煌—河西—长安policy只为政治联系，不表示848已稳定控制全部十一州或一队军全行程。",
+      "uncertainty": "848起事由敦煌研究院专题、荣新江讲座记录及所读敦煌研究论文互证；851置军有本纪年条。十一州图籍不等于同年逐地稳定控制；156窟出行图属其后权力仪仗展示，不能据其复原848战斗路线。"
+    },
+    {
+      "id": "anc_huangchao",
+      "status": "reviewed",
+      "findings": [
+        "事件的核心年代与行动可与所列具体段落对照；未据此推定同年全部区域已稳定控制。"
+      ],
+      "evidence": [
+        {
+          "name": "《旧唐书·黄巢传》",
+          "url": "https://zh.wikisource.org/wiki/舊唐書/卷200下",
+          "locator": "黄巢传：与王仙芝合流、南陷湖湘交广；广明元年北返、渡淮取洛阳、过潼关入京段",
+          "supports": "起事扩展、南下和880前后北返入关为多年连续不同阶段。",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "保留地域方向线，不能当黄巢个人精确行程；广州—洛阳略过五岭湖湘等重要原文节点。",
+      "uncertainty": "传中部分起事纪年与其他文献不合，875通行起点未据本传单独锁定；进长安的年尾、公历跨年需区别。"
+    },
+    {
+      "id": "anc_fivedyn",
+      "status": "reviewed",
+      "findings": [
+        "事件的核心年代与行动可与所列具体段落对照；未据此推定同年全部区域已稳定控制。"
+      ],
+      "evidence": [
+        {
+          "name": "《旧五代史·梁太祖纪三》",
+          "url": "https://zh.wikisource.org/wiki/舊五代史/卷3",
+          "locator": "梁太祖纪三开平元年四月受禅、即皇帝位条",
+          "supports": "907后梁建立；不证明十国同日俱立。",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "无军队线；开封洛阳及南方城市为跨时段区域中心，不能当907统一疆界。",
+      "uncertainty": "该卷直接核907后梁，其他九国各自建立、灭亡需要分别传纪；本条只是分期导览。"
+    },
+    {
+      "id": "late_liao_found",
+      "status": "reviewed",
+      "findings": [
+        "事件的核心年代与行动可与所列具体段落对照；未据此推定同年全部区域已稳定控制。"
+      ],
+      "evidence": [
+        {
+          "name": "故宫博物院：耶律阿保机",
+          "url": "https://www.dpm.org.cn/lemmas/241721.html",
+          "locator": "故宫博物院耶律阿保机词条：907部落联盟长、916称帝建国；在位期创文字制度等段",
+          "supports": "916契丹建国及制度逐渐发展。",
+          "type": "institution"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "临潢府作为后续都城参照已限定；916不能当作上京城市工程完成年。",
+      "uncertainty": "机构发展为统治期总述；南北面官制细部成熟时间不能全部放到916同年。"
+    },
+    {
+      "id": "late_x_yanyun",
+      "status": "reviewed",
+      "findings": [
+        "事件的核心年代与行动可与所列具体段落对照；未据此推定同年全部区域已稳定控制。"
+      ],
+      "evidence": [
+        {
+          "name": "《资治通鉴》卷二百八十：石敬瑭求援及割地",
+          "url": "https://zh.wikisource.org/wiki/資治通鑑/卷280",
+          "locator": "晋高祖天福元年：石敬瑭请契丹援与割地承诺；柳林即位后列十六州及岁帛条",
+          "supports": "936求援、割十六州约与岁帛安排。",
+          "type": "primary"
+        }
+      ],
+      "changes": {},
+      "routeAssessment": "无虚构军队线；太原是请援建政场景，幽州云州代表割地相关区域，并不构成划界全图。",
+      "uncertainty": "割地承诺、官署交割和实际接管需按地方分期；不以936条约直接代替后来宋辽国界。"
+    }
+  ],
+  "places": {
+    "anc_r02_xunyang": {
+      "name": "寻阳（今江西九江附近，古城址概略）",
+      "coord": [
+        115.97,
+        29.73
+      ]
+    },
+    "anc_r02_gongan": {
+      "name": "公安（今湖北公安一带，古城址概略）",
+      "coord": [
+        112.23,
+        30.06
+      ]
+    },
+    "anc_r02_lishi": {
+      "name": "离石一带（今山西吕梁，刘渊初期相关区域）",
+      "coord": [
+        111.14,
+        37.52
+      ]
+    },
+    "anc_r02_dongmou": {
+      "name": "东牟山一带（今吉林敦化附近，建国中心区域参照）",
+      "coord": [
+        128.24,
+        43.37
+      ]
+    }
+  }
+}

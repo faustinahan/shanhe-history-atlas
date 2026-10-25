@@ -2,7 +2,7 @@
 const {spawnSync}=require('node:child_process');
 const path=require('node:path');
 const root=path.resolve(__dirname,'..');
-for(const script of ['build-polities.py','build-history.py']){
+for(const script of ['build-polities.py','build-history.py','build-review-report.py']){
  const result=spawnSync('python3',[path.join(__dirname,script)],{cwd:root,stdio:'inherit',env:{...process.env,PYTHONUTF8:'1'}});
  if(result.error){console.error('Python 3 is required to assemble history sources:',result.error.message);process.exit(1);}
  if(result.status!==0)process.exit(result.status||1);
