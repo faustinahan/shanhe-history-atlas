@@ -33,7 +33,12 @@ for filename,prefix in [('expansion-early.json','anc'),('expansion-late.json','l
  for e in pack['events']:
   assert (prefix,e['id']) not in idmap,'Duplicate event: '+e['id']
   idmap[(prefix,e['id'])]=prefix+'_'+e['id']
-art=json.loads(Path(inputs[2]).read_text());(content/'illustrations.json').write_text(json.dumps(art,ensure_ascii=False,indent=2));photos={k:v for k,v in art.items()}
+art=json.loads(Path(inputs[2]).read_text());(content/'illustrations.json').write_text(json.dumps(art,ensure_ascii=False,indent=2));photos={k:{**v,'kind':'artifact','license':'CC0','licenseUrl':'https://creativecommons.org/publicdomain/zero/1.0/'} for k,v in art.items()}
+portraits=[]
+for filename in ['portraits-early.json','portraits-late.json']:
+ for image in json.loads((content/filename).read_text())['images']:
+  assert image['id'] not in photos
+  photos[image['id']]=image;portraits.append(image)
 TOPICS={
  '战争':('空间优势还需要组织、供给和信息配合。','讨论今天的交通与应急安排时，可以分别检查通道、备用资源、协作和中断后的恢复能力。'),
  '制度':('制度要通过人员、资源与地方执行发生作用。','讨论今天的公共治理时，可以追问规则怎样落实、谁承担成本、怎样获得反馈，以及调整机制是否有效。'),
@@ -66,6 +71,10 @@ for prefix,pack in packs:
   # A nearby-period object is a captioned comparison, never an event photograph.
   eligible=[(k,a) for k,a in art.items() if a['earliest']-100<=e['year']<=a['latest']+100]
   e['photo']=min(eligible,key=lambda ka:abs((ka[1]['earliest']+ka[1]['latest'])/2-e['year']))[0] if eligible else None
+  portrait_text=' '.join(str(e.get(k,'')) for k in ['title','short','action','summary'])
+  matches=[a for a in portraits if any(k in portrait_text for k in a['keywords'])]
+  matches.sort(key=lambda a:not any(k in e['title'] for k in a['keywords']))
+  e['portraits']=[a['id'] for a in matches[:2]]
   events.append(e)
 events.sort(key=lambda e:e['year']);periods.sort(key=lambda p:(p['start'],p['end']))
 lookup={e['id']:e for e in events}
@@ -94,5 +103,5 @@ for p in places.values():assert -180<=p['coord'][0]<=180 and -90<=p['coord'][1]<
 payload='/* Source-backed chronology; see content/ and THIRD_PARTY_NOTICES.md. */\n'
 for key,value in [('PERIODS',periods),('SOURCES',sources),('PLACES',places),('PHOTOS',photos),('EVENTS',events)]:payload+='window.ATLAS_'+key+'='+json.dumps(value,ensure_ascii=False,separators=(',',':'))+';\n'
 (ROOT/'dist/history.js').write_text(payload)
-report={'events':len(events),'periods':len(periods),'places':len(places),'sources':len(sources),'museumImages':len(photos),'forceRecords':sum(len(e['forces']) for e in events),'routeRecords':sum(len(e['routes']) for e in events),'yearRange':[events[0]['year'],events[-1]['year']],'byPeriod':dict(Counter(e['phase'] for e in events)),'byTopic':dict(Counter(e['kind'] for e in events))}
+report={'events':len(events),'periods':len(periods),'places':len(places),'sources':len(sources),'museumImages':len(art),'portraitImages':len(portraits),'eventsWithPortraits':sum(bool(e['portraits']) for e in events),'forceRecords':sum(len(e['forces']) for e in events),'routeRecords':sum(len(e['routes']) for e in events),'yearRange':[events[0]['year'],events[-1]['year']],'byPeriod':dict(Counter(e['phase'] for e in events)),'byTopic':dict(Counter(e['kind'] for e in events))}
 (ROOT/'content/coverage.json').write_text(json.dumps(report,ensure_ascii=False,indent=2));print(json.dumps(report,ensure_ascii=False,indent=2))

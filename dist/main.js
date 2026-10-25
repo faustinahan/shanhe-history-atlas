@@ -89,13 +89,31 @@
   function stop(){state.playing=false;clearInterval(timer);timer=null;$('#play').textContent='▶ 播放';$('#play').setAttribute('aria-pressed','false');}
   function jump(i,{pause=true}={}){if(pause)stop();state.index=Math.max(0,Math.min(E.length-1,i));if(state.period!=='all'&&cur().period!==state.period)state.period='all';state.step=state.tab==='politics'?3:0;state.focus=null;state.customPoint=null;state.mapYear='auto';state.polity=null;hideSelection();renderStory();resetMobileReading();renderTime();renderScene();if($('#follow-event').checked)focusScene(false);persist();}
   function setStep(i){state.step=i;$('#mobile-map-hint').textContent=stepNames[i]+' · '+cur().short;state.focus=null;state.customPoint=null;hideSelection();setFollow(true);updateStepCards();renderScene();focusScene(true);persist();}
+  function storyImages(){
+    const e=cur(),images=(e.portraits||[]).slice(0,1).map(id=>window.ATLAS_PHOTOS[id]);
+    if(e.photo)images.push(window.ATLAS_PHOTOS[e.photo]);
+    const map=referenceMap();
+    if(map?.file)images.push({...map,kind:'map',caption:yearText(map.year)+'史图；当前事件：'+dateLabel(e)+'。'+map.notes,source:map.url});
+    return images;
+  }
+  function galleryMarkup(){
+    const images=storyImages();
+    return images.length?`<section class="story-gallery" aria-label="相关图像"><div class="gallery-heading"><span class="section-label">图像参照</span><span>点击放大 · 查看年代与出处</span></div><div class="gallery-grid" style="--image-count:${images.length}">${images.map((image,i)=>`<button type="button" class="gallery-card" data-image="${i}" aria-label="放大：${escape(image.title)}"><span class="gallery-image"><img src="${assetURL(image.file)}" alt="${escape(image.caption)}" loading="lazy" decoding="async"></span><small>${image.kind==='portrait'?'人物图像':image.kind==='map'?yearText(image.year)+'史图':'文物 · 时代参照'}</small><strong>${escape(image.title)}</strong></button>`).join('')}</div></section>`:'';
+  }
+  function openStoryImage(index){
+    const image=storyImages()[index];if(!image)return;
+    $('#illustration-title').textContent=image.title;
+    $('#illustration-body').innerHTML=`<img src="${assetURL(image.file)}" alt="${escape(image.caption)}"><p>${escape(image.caption)}</p><p class="image-credit">${escape(image.credit)} · <a href="${escape(image.licenseUrl||image.source)}" target="_blank" rel="noopener noreferrer">${escape(image.license)}</a> · <a href="${escape(image.source)}" target="_blank" rel="noopener noreferrer">原始出处 ↗</a></p>`;
+    $('#illustration-dialog').showModal();
+  }
   function renderStory(){
     const e=cur();
-    $('#story').innerHTML=`<div class="story-time"><time>${escape(dateLabel(e))}</time><span class="kind">${e.kind}</span><span>${escape(e.actualPlace||P[e.place].name)}</span></div><h1 class="story-title">${escape(e.title)}</h1><p class="story-summary">${escape(e.summary)}</p>${e.spatialRole!=='发生地点'?`<p class="spatial-role">地图位置：${escape(e.spatialRole)}。${e.actualPlace?'实际发生地：'+escape(e.actualPlace)+'。':''}</p>`:''}<div class="story-tabs" role="tablist" aria-label="历史学习方式">${[['chain','因果导读'],['evidence','资料详读'],['politics','政治与今天']].map(([k,label])=>`<button type="button" id="tab-${k}" role="tab" aria-controls="story-content" aria-selected="${state.tab===k}" tabindex="${state.tab===k?'0':'-1'}" data-tab="${k}">${label}</button>`).join('')}</div><section id="story-content" role="tabpanel" aria-labelledby="tab-${state.tab}"></section>`;
+    $('#story').innerHTML=`<div class="story-time"><time>${escape(dateLabel(e))}</time><span class="kind">${e.kind}</span><span>${escape(e.actualPlace||P[e.place].name)}</span></div><h1 class="story-title">${escape(e.title)}</h1><p class="story-summary">${escape(e.summary)}</p>${e.spatialRole!=='发生地点'?`<p class="spatial-role">地图位置：${escape(e.spatialRole)}。${e.actualPlace?'实际发生地：'+escape(e.actualPlace)+'。':''}</p>`:''}<div class="story-tabs" role="tablist" aria-label="历史学习方式">${[['chain','因果导读'],['evidence','资料详读'],['politics','政治与今天']].map(([k,label])=>`<button type="button" id="tab-${k}" role="tab" aria-controls="story-content" aria-selected="${state.tab===k}" tabindex="${state.tab===k?'0':'-1'}" data-tab="${k}">${label}</button>`).join('')}</div>${galleryMarkup()}<section id="story-content" role="tabpanel" aria-labelledby="tab-${state.tab}"></section>`;
     $('#story').querySelectorAll('[data-tab]').forEach(b=>{
       b.addEventListener('click',()=>changeTab(b.dataset.tab));
       b.addEventListener('keydown',ev=>{if(!['ArrowLeft','ArrowRight','Home','End'].includes(ev.key))return;ev.preventDefault();const tabs=['chain','evidence','politics'];let n=tabs.indexOf(state.tab);n=ev.key==='Home'?0:ev.key==='End'?2:(n+(ev.key==='ArrowRight'?1:2))%3;changeTab(tabs[n]);$('#tab-'+state.tab).focus({preventScroll:true});});
     });
+    $('#story').querySelectorAll('[data-image]').forEach(b=>b.addEventListener('click',()=>openStoryImage(Number(b.dataset.image))));
     renderContent();$('.story-panel').scrollTop=0;
   }
   function changeTab(tab){state.tab=tab;if(tab==='politics')state.step=3;$('#story').querySelectorAll('[data-tab]').forEach(b=>{b.setAttribute('aria-selected',String(b.dataset.tab===tab));b.tabIndex=b.dataset.tab===tab?0:-1;});$('#story-content').setAttribute('aria-labelledby','tab-'+tab);renderContent();renderScene();if($('#follow-event').checked)focusScene(true);persist();}
@@ -114,8 +132,7 @@
     const e=cur(),panel=$('#story-content');
     if(state.tab==='chain')panel.innerHTML=`<p class="reading-hint">点选一环，右侧地图会突出对应地点、河流与联系。</p><div class="causal-chain">${e.steps.map((s,i)=>`<div class="causal-step"><button type="button" class="causal-card" data-step="${i}" aria-pressed="${i===state.step}"><span class="step-top"><span class="step-number">0${i+1}</span><span class="step-label">${stepNames[i]}</span><span class="step-badge ${s.interpretation?'analysis':''}">${i===4?'教学分析':s.interpretation?'历史解释':'资料事实'}</span></span><span class="step-title">${escape(s.title)}</span><span class="step-body">${escape(s.text)}</span></button><button type="button" class="step-map-link" data-map-step="${i}" aria-label="查看对应地图：${escape(s.title)}">查看对应地图 <span aria-hidden="true">→</span></button></div>`).join('')}</div><div id="active-anchors">${anchorMarkup()}</div><div class="source-links" id="active-sources">${refs(e.steps[state.step].refs)}</div><button type="button" class="text-button" id="open-politics">追踪政治后果与今天的启发 →</button>`;
     else if(state.tab==='evidence'){
-      const photo=window.ATLAS_PHOTOS[e.photo];
-      panel.innerHTML=`<p class="reading-hint">先看资料与年代，再区分史实、考古发现与历史解释。</p>${e.readings.map(r=>`<article class="evidence-card"><div class="evidence-kind">${r.interpretation?'历史解释 · 与事实区分':'史料阅读'}</div><h3>${escape(r.label)}</h3><p>${escape(r.text)}</p>${refs(r.refs)}</article>`).join('')}${photo?`<figure class="photo"><a href="${photo.source}" target="_blank" rel="noopener noreferrer"><img src="assets/${photo.file}" alt="${escape(photo.caption)}" width="640" height="340"></a><figcaption>${escape(photo.caption)} ${escape(photo.credit)} <a href="${photo.source}" target="_blank" rel="noopener noreferrer">馆藏入口 ↗</a></figcaption></figure>`:''}<div class="source-links"><span class="section-label">本事件全部资料</span>${refs(e.sources)}</div><p class="thought">${escape(e.question)}</p>`;
+      panel.innerHTML=`<p class="reading-hint">先看资料与年代，再区分史实、考古发现与历史解释。</p>${e.readings.map(r=>`<article class="evidence-card"><div class="evidence-kind">${r.interpretation?'历史解释 · 与事实区分':'史料阅读'}</div><h3>${escape(r.label)}</h3><p>${escape(r.text)}</p>${refs(r.refs)}</article>`).join('')}<div class="source-links"><span class="section-label">本事件全部资料</span>${refs(e.sources)}</div><p class="thought">${escape(e.question)}</p>`;
     }else panel.innerHTML=`<span class="section-label">当时的政治变化 · 历史解释</span><p class="politics-copy">${escape(e.politics)}</p><p class="reading-hint">关联不等于唯一原因。点击节点核对先后、行动与制度变化。</p>${linkMarkup()}${reflectionMarkup()}<div class="source-links">${refs(e.sources)}</div>`;
     if(state.tab==='chain')panel.insertAdjacentHTML('afterbegin',routeMarkup());
     wireContent();

@@ -58,3 +58,5 @@
 已连接 GitHub main 分支自动部署到 Vercel。Vercel 应用权限仅覆盖本仓库。DNS仍由DNSPod管理，history子域名指向Vercel。具体配置见 DEPLOYMENT.md。环境变量、登录凭据和 .vercel/ 不进入仓库。
 
 应用代码及派生历史矢量使用GPL-3.0-or-later；第三方地图、图片和绘图库保留各自许可。详见 LICENSE、THIRD_PARTY_NOTICES.md 及应用内资料说明。
+
+左侧「图像参照」在全部阅读标签中保留，含23幅人物图像（匹配48个事件）、11件时代文物与可用的独立历史地图；点击可查看大图、年代、出处和许可。画像按具体人名或事件匹配，文物用于时代参照。

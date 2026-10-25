@@ -1,0 +1,182 @@
+{
+  "images": [
+    {
+      "id": "portrait-early-qin-shihuang",
+      "title": "秦始皇传世像",
+      "kind": "portrait",
+      "file": "portrait-early-qin-shihuang.jpg",
+      "caption": "19世纪佚名秦始皇像，文件页说明其临摹自1609年画像。属于后世想象的帝王像，不能作为秦代容貌或服饰的直接证据。",
+      "credit": "佚名，19世纪；Wikimedia Commons／National Geographic 所载传世像",
+      "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_Qin_Shi_Huang.jpg",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "person": "秦始皇",
+      "keywords": [
+        "秦始皇",
+        "嬴政",
+        "秦统一六国"
+      ]
+    },
+    {
+      "id": "portrait-early-liu-xiu",
+      "title": "汉光武帝刘秀像",
+      "kind": "portrait",
+      "file": "portrait-early-liu-xiu.png",
+      "caption": "《圣君贤臣全身像册》中的汉光武帝刘秀像；作者及具体绘制年代不详。属于后世传世画像，并非东汉当时写真。",
+      "credit": "佚名，绘制年代不详；《圣君贤臣全身像册》／Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:Liu_Xiu_%28Emperor_Guangwu_of_Han%29.png",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "person": "刘秀",
+      "keywords": [
+        "刘秀",
+        "汉光武帝",
+        "光武帝"
+      ]
+    },
+    {
+      "id": "portrait-early-cao-cao",
+      "title": "清刊本中的曹操像",
+      "kind": "portrait",
+      "file": "portrait-early-cao-cao.jpg",
+      "caption": "清代《三国演义》刊本中的曹操插图，作者不详。它反映后世文学对人物的塑造，不能当作汉末实录画像。",
+      "credit": "佚名，清代《三国演义》刊本插图；Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:Cao_Cao_Portrait_ROTK.jpg",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "person": "曹操",
+      "keywords": [
+        "曹操"
+      ]
+    },
+    {
+      "id": "portrait-early-zhuge-liang",
+      "title": "张飌绘诸葛亮像",
+      "kind": "portrait",
+      "file": "portrait-early-zhuge-liang.jpg",
+      "caption": "张飌1654年所绘《诸葛亮像》，纸本水墨，台北故宫博物院藏。此为千余年后的文人画想象，可观察后世如何纪念诸葛亮。",
+      "credit": "张飌，1654年；台北故宫博物院藏，故画00067100000；Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:Zhuge_Liang_by_Zhang_Feng.jpg",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "person": "诸葛亮",
+      "keywords": [
+        "诸葛亮",
+        "孔明"
+      ]
+    },
+    {
+      "id": "portrait-early-xiaowen",
+      "title": "孝文帝礼佛图浮雕",
+      "kind": "portrait",
+      "file": "portrait-early-xiaowen.jpg",
+      "caption": "北魏龙门石窟宾阳中洞《孝文帝礼佛图》浮雕，约522—523年，今藏大都会艺术博物馆。作品晚于孝文帝去世，是理解皇室礼佛与政治表达的实物材料，不是现场记录。",
+      "credit": "佚名，北魏约522—523年；The Metropolitan Museum of Art，开放获取 CC0；Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:Emperor_Xiaowen_and_his_entourage_worshipping_the_Buddha_522-523_CE._Central_Binyang_Cave_%28also_known_as_Cave_3%29_in_the_Longmen_complex.jpg",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "person": "孝文帝",
+      "keywords": [
+        "孝文帝",
+        "拓跋宏",
+        "元宏"
+      ]
+    },
+    {
+      "id": "portrait-early-sui-yangdi",
+      "title": "传阎立本《历代帝王图》中的隋炀帝",
+      "kind": "portrait",
+      "file": "portrait-early-sui-yangdi.jpg",
+      "caption": "传为阎立本所绘《历代帝王图》（十三帝王卷）中的隋炀帝，Commons文件页将其断代为7世纪，今藏波士顿美术博物馆。属于传世帝王图像，不能仅凭画面确定人物真实容貌。",
+      "credit": "传阎立本，7世纪；波士顿美术博物馆藏，31.643；Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:Sui_Yangdi_Tang.jpg",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "person": "隋炀帝",
+      "keywords": [
+        "隋炀帝",
+        "杨广"
+      ]
+    },
+    {
+      "id": "portrait-early-tang-taizong",
+      "title": "明代唐太宗立像",
+      "kind": "portrait",
+      "file": "portrait-early-tang-taizong.jpg",
+      "caption": "明代佚名《唐太宗立像》，绢本设色，台北故宫博物院藏。绘制时间距唐代数百年，体现后世祭祀帝王的形象，并非唐太宗生前写真。",
+      "credit": "佚名，明代（1368—1644）；台北故宫博物院藏，中画000263N000000000；Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:TangTaizong.jpg",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "person": "唐太宗",
+      "keywords": [
+        "唐太宗",
+        "李世民"
+      ]
+    },
+    {
+      "id": "portrait-early-wu-zetian",
+      "title": "18世纪武则天像",
+      "kind": "portrait",
+      "file": "portrait-early-wu-zetian.jpg",
+      "caption": "18世纪中国帝王肖像册中的武则天像，作者不详，英国图书馆藏（Or.2231）。属于后世想象画像，不宜据此复原唐代服饰或面容。",
+      "credit": "佚名，18世纪；British Library，Or.2231；Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:Wuhou_%282%29.jpg",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "person": "武则天",
+      "keywords": [
+        "武则天",
+        "武曌"
+      ]
+    },
+    {
+      "id": "portrait-early-confucius",
+      "title": "明代孔子燕居像",
+      "kind": "portrait",
+      "file": "portrait-early-confucius.jpg",
+      "caption": "明代《孔子燕居像》，作者不详，孔子博物馆藏；照片由Gary Todd拍摄。此为后世纪念孔子的图像，不能视为春秋时期真实容貌。",
+      "credit": "佚名，明代（1368—1644）；孔子博物馆藏；摄影 Gary Todd；Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:Cropped_version_of_Confucius_Portrait%2C_Kongzi_%28Confucius%29_Family_Mansion%2C_Qufu_%2813044335945%29.jpg",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "person": "孔子",
+      "keywords": [
+        "孔子",
+        "孔丘"
+      ]
+    },
+    {
+      "id": "portrait-early-mencius",
+      "title": "《中国神话与传说》孟子插图",
+      "kind": "portrait",
+      "file": "portrait-early-mencius.jpg",
+      "caption": "1922年出版的《中国神话与传说》（Myths & Legends of China）中的孟子插图，绘者仅署“中国画家”。这是近代出版物中的后世想象像，不是战国时期画像。",
+      "credit": "中国画家（姓名未载），载E. T. C. Werner《Myths & Legends of China》，1922年；Wikimedia Commons／Project Gutenberg",
+      "source": "https://commons.wikimedia.org/wiki/File:Mencius.jpg",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "person": "孟子",
+      "keywords": [
+        "孟子",
+        "孟轲"
+      ]
+    },
+    {
+      "id": "portrait-early-han-wudi",
+      "title": "汉武帝刘彻传世像",
+      "kind": "portrait",
+      "file": "portrait-early-han-wudi.png",
+      "caption": "《圣君贤臣全身像册》中的汉武帝刘彻像，作者及具体绘制年代不详。属于后世传世画像，不能作为西汉人物真实容貌的直接证据。",
+      "credit": "佚名，绘制年代不详；《圣君贤臣全身像册》／Wikimedia Commons",
+      "source": "https://commons.wikimedia.org/wiki/File:Liu_Che_%28Emperor_Wu_of_Han%29.png",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "person": "汉武帝",
+      "keywords": [
+        "汉武帝",
+        "刘彻"
+      ]
+    }
+  ]
+}

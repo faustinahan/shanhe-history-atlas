@@ -15,9 +15,9 @@ for match in re.finditer(r'<script defer src="([^"]+)"></script>', html):
     filename = match.group(1).split('?', 1)[0]
     script = (root / filename).read_text()
     if filename == 'history.js':
-        for photo in sorted((root / 'assets').glob('art-*.jpg')):
+        for photo in sorted([*(root / 'assets').glob('art-*.jpg'), *(root / 'assets').glob('portrait-*')]):
             encoded = base64.b64encode(photo.read_bytes()).decode()
-            script = script.replace('"' + photo.name + '"', '"data:image/jpeg;base64,' + encoded + '"')
+            script = script.replace('"' + photo.name + '"', '"data:image/' + ('png' if photo.suffix=='.png' else 'jpeg') + ';base64,' + encoded + '"')
     if filename == 'assets/relief.js':
         for relief in ['relief-china.webp', 'relief-jingjin.webp']:
             encoded = base64.b64encode((root / 'assets' / relief).read_bytes()).decode()

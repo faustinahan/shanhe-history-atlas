@@ -23,6 +23,7 @@ E.forEach((e,i)=>{
  e.links.forEach(([target])=>assert(ids.has(target)));
  e.steps.forEach(step=>{step.scene.places.forEach(k=>assert(P[k]));step.scene.rivers.forEach(n=>assert(rivers.has(n)));highlightCount+=step.scene.rivers.length;step.scene.routes.forEach(r=>{assert(r.keys.length>=2);assert(['military','supply','policy','rail'].includes(r.type));r.keys.forEach(k=>assert(P[k]));routeCount++;});});
  e.forces.forEach(f=>{assert(P[f.place]);forceCount++;});
+ for(const id of e.portraits||[]){assert(A[id]?.kind==='portrait');assert(A[id].keywords.some(k=>['title','short','action','summary'].some(field=>(e[field]||'').includes(k))),e.id+' portrait mismatch');}
  if(e.photo)assert(fs.existsSync(path.join(root,'dist/assets',A[e.photo].file)));
 });
 for(const p of Object.values(P))assert(p.coord.length===2&&p.coord.every(Number.isFinite)&&Math.abs(p.coord[0])<=180&&Math.abs(p.coord[1])<=90);
@@ -38,5 +39,7 @@ assert.equal(select(H.safeSnapshots,0),null,'No year zero snapshot');
 const sui=select(H.safeSnapshots,600);assert(sui&&sui.year===600);
 const atTangFounding=select(H.safeSnapshots,618);assert(!atTangFounding||!atTangFounding.features.some(f=>/隋/.test(f.properties.nameZh)),'No Sui border borrowed for Tang founding');
 for(const m of H.safeSnapshots)assert.equal(select(H.safeSnapshots,m.year,m.id).id,m.id);
-for(const a of Object.values(A))assert(fs.existsSync(path.join(root,'dist/assets',a.file)));
+for(const a of Object.values(A)){assert(fs.existsSync(path.join(root,'dist/assets',a.file)));assert(a.caption&&a.credit&&a.license&&/^https:/.test(a.source)&&/^https:/.test(a.licenseUrl));}
+assert.equal(Object.values(A).filter(a=>a.kind==='portrait').length,coverage.portraitImages);
+assert(E.find(e=>e.id==='late_x_humen1839').portraits.includes('portrait-late-lin-zexu'));
 console.log(`PASS ${E.length} events; ${T.length} periods; ${Object.keys(P).length} places; ${Object.keys(S).length} sources; ${forceCount} force records; ${routeCount} route scenes; ${highlightCount} river highlights. BCE→CE: ${E[lastBCE].year} → ${E[lastBCE+1].year}; no year zero.`);

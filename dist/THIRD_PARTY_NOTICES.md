@@ -50,3 +50,7 @@ The Cleveland Museum of Art Open Access collection. The 11 selected images are m
 ## Mapzen / Tilezen terrain surface
 
 Modern hypsometric color and hillshade rasters derived from Terrarium elevation tiles hosted in the AWS Open Data Terrain Tiles registry. Full upstream provider attributions and processing/resolution notes: [TERRAIN_ATTRIBUTION.md](TERRAIN_ATTRIBUTION.md) in the deployed assets. Source registry: https://registry.opendata.aws/terrain-tiles/. Global GMTED2010 and SRTM terrain data courtesy of the U.S. Geological Survey; global ETOPO1 data courtesy of NOAA. Accessed 2026-10-22. See `scripts/build-relief.py` for reproducible processing.
+
+## 人物图像
+
+新增23幅公有领域及CC0人物图像，作者、绘制年代、来源和逐图许可见 [IMAGE_CREDITS.md](IMAGE_CREDITS.md) 及 content/portraits-early.json、content/portraits-late.json。

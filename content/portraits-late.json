@@ -1,0 +1,212 @@
+{
+  "images": [
+    {
+      "id": "portrait-late-lin-zexu",
+      "title": "林则徐像",
+      "kind": "portrait",
+      "file": "portrait-late-lin-zexu.jpg",
+      "caption": "关乔昌（Lam Qua）绘林则徐像，19世纪，具体年份未详。人物肖像参照，不能据此认定绘制于1839年虎门销烟当年。",
+      "credit": "关乔昌绘；Google Arts & Culture 来源；Wikimedia Commons · 公有领域",
+      "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_Lin_Zexu.jpeg",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "person": "林则徐",
+      "keywords": [
+        "林则徐",
+        "虎门销烟"
+      ]
+    },
+    {
+      "id": "portrait-late-song-taizu",
+      "title": "宋太祖赵匡胤像",
+      "kind": "portrait",
+      "file": "portrait-late-song-taizu.jpg",
+      "caption": "《宋代帝半身像册》中的宋太祖赵匡胤像，佚名，来源标为宋代，具体绘制年份未详。传世帝王肖像，并非陈桥兵变现场记录。",
+      "credit": "佚名；台北故宫博物院藏；Wikimedia Commons · 公有领域",
+      "source": "https://commons.wikimedia.org/wiki/File:Portrait_de_Song_Taizu.jpg",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "person": "赵匡胤",
+      "keywords": [
+        "赵匡胤",
+        "宋太祖",
+        "陈桥兵变"
+      ]
+    },
+    {
+      "id": "portrait-late-wang-anshi",
+      "title": "王安石传世像",
+      "kind": "portrait",
+      "file": "portrait-late-wang-anshi.jpg",
+      "caption": "《历代圣贤名人像》中的王安石像，清代，作者与具体年份未详。清宫旧藏的后世画像，不是熙宁变法时期的写生。",
+      "credit": "佚名；中国国家博物馆藏，清宫旧藏；Wikimedia Commons · 公有领域",
+      "source": "https://commons.wikimedia.org/wiki/File:Wang_Anshi.jpg",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "person": "王安石",
+      "keywords": [
+        "王安石",
+        "熙宁变法",
+        "王安石变法"
+      ]
+    },
+    {
+      "id": "portrait-late-yue-fei",
+      "title": "椿椿山绘岳飞像",
+      "kind": "portrait",
+      "file": "portrait-late-yue-fei.jpg",
+      "caption": "日本画家椿椿山绘《岳飞像》，19世纪。描绘南宋岳飞的后世想象像，反映后人纪念与塑造英雄形象的方式，并非宋代写真。",
+      "credit": "椿椿山（Tsubaki Chinzan）绘；洛杉矶郡艺术博物馆藏 M.80.215；Wikimedia Commons · 公有领域",
+      "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_Yue_Fei_LACMA_M.80.215.jpg",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "person": "岳飞",
+      "keywords": [
+        "岳飞",
+        "郾城之战",
+        "颍昌之战"
+      ]
+    },
+    {
+      "id": "portrait-late-genghis-khan",
+      "title": "成吉思汗传世像",
+      "kind": "portrait",
+      "file": "portrait-late-genghis-khan.jpg",
+      "caption": "《元代帝半身像册》中的成吉思汗像，佚名，14世纪。元代传世追绘肖像，绘制晚于成吉思汗生前，不能作为某次征战的现场图像。",
+      "credit": "佚名；台北故宫博物院藏；Wikimedia Commons · 公有领域",
+      "source": "https://commons.wikimedia.org/wiki/File:YuanEmperorAlbumGenghisPortrait.jpg",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "person": "成吉思汗",
+      "keywords": [
+        "成吉思汗",
+        "铁木真"
+      ]
+    },
+    {
+      "id": "portrait-late-kublai-khan",
+      "title": "忽必烈像",
+      "kind": "portrait",
+      "file": "portrait-late-kublai-khan.jpg",
+      "caption": "《元代帝半身像册》中的忽必烈像，来源归于阿尼哥，约1294年。身后绘制并将人物表现得较年轻，是宫廷肖像传统中的追绘形象。",
+      "credit": "阿尼哥（Araniko，来源归属）；台北故宫博物院藏；Wikimedia Commons · 公有领域",
+      "source": "https://commons.wikimedia.org/wiki/File:YuanEmperorAlbumKhubilaiPortrait.jpg",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "person": "忽必烈",
+      "keywords": [
+        "忽必烈",
+        "元世祖"
+      ]
+    },
+    {
+      "id": "portrait-late-hongwu",
+      "title": "明太祖朱元璋朝服像",
+      "kind": "portrait",
+      "file": "portrait-late-hongwu.jpg",
+      "caption": "明太祖朱元璋的宫廷朝服像，佚名，来源标为14世纪。绢本设色传世帝王肖像，可作人物与皇权礼仪参照，并非开国战争现场记录。",
+      "credit": "佚名宫廷画家；台北故宫博物院藏；Wikimedia Commons · 公有领域",
+      "source": "https://commons.wikimedia.org/wiki/File:Hongwu1.jpg",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "person": "朱元璋",
+      "keywords": [
+        "朱元璋",
+        "明太祖",
+        "洪武",
+        "胡惟庸案"
+      ]
+    },
+    {
+      "id": "portrait-late-yongle",
+      "title": "明成祖朱棣半身像",
+      "kind": "portrait",
+      "file": "portrait-late-yongle.jpg",
+      "caption": "《明代帝后半身像册（一）》中的太宗文皇帝朱棣像，台北故宫博物院藏。作者及具体绘制年代未详，属传世帝王肖像，不是靖难之役现场写生。",
+      "credit": "佚名；台北故宫博物院藏；Wikimedia Commons · 公有领域",
+      "source": "https://commons.wikimedia.org/wiki/File:太宗文皇帝.jpg",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "person": "朱棣",
+      "keywords": [
+        "朱棣",
+        "明成祖",
+        "永乐帝",
+        "靖难之役"
+      ]
+    },
+    {
+      "id": "portrait-late-kangxi",
+      "title": "康熙皇帝朝服像",
+      "kind": "portrait",
+      "file": "portrait-late-kangxi.jpg",
+      "caption": "佚名清宫画家绘康熙皇帝朝服像，康熙晚期。故宫博物院藏宫廷礼仪肖像，以服饰与姿态呈现皇权，不是平定三藩等战役的现场图像。",
+      "credit": "佚名清宫画家；故宫博物院藏 故00006396；Wikimedia Commons · 公有领域",
+      "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_the_Kangxi_Emperor_in_Court_Dress.jpg",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "person": "康熙",
+      "keywords": [
+        "康熙",
+        "玄烨",
+        "平定三藩",
+        "三藩之乱",
+        "雅克萨之战"
+      ]
+    },
+    {
+      "id": "portrait-late-yongzheng",
+      "title": "雍正皇帝朝服像",
+      "kind": "portrait",
+      "file": "portrait-late-yongzheng.jpg",
+      "caption": "佚名清宫画家绘雍正皇帝朝服像，雍正时期（1723—1735）。故宫博物院藏宫廷礼仪肖像，提供人物与朝服制度参照。",
+      "credit": "佚名清宫画家；故宫博物院藏 故00006431；Wikimedia Commons · 公有领域",
+      "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_the_Yongzheng_Emperor_in_Court_Dress.jpg",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "person": "雍正",
+      "keywords": [
+        "雍正",
+        "胤禛",
+        "摊丁入亩",
+        "改土归流",
+        "军机处"
+      ]
+    },
+    {
+      "id": "portrait-late-qianlong",
+      "title": "乾隆皇帝朝服像",
+      "kind": "portrait",
+      "file": "portrait-late-qianlong.png",
+      "caption": "郎世宁绘乾隆皇帝朝服像，1736年，故宫博物院藏。乾隆初年的宫廷礼仪肖像，不能据此表现数十年后战争或政治事件发生时的年龄。",
+      "credit": "郎世宁（Giuseppe Castiglione）绘；故宫博物院藏；Wikimedia Commons · 公有领域",
+      "source": "https://commons.wikimedia.org/wiki/File:乾隆皇帝朝服像轴.png",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "person": "乾隆",
+      "keywords": [
+        "乾隆",
+        "弘历",
+        "平定准噶尔",
+        "大小和卓"
+      ]
+    },
+    {
+      "id": "portrait-late-zhang-juzheng",
+      "title": "张居正传世像",
+      "kind": "portrait",
+      "file": "portrait-late-zhang-juzheng.jpg",
+      "caption": "张居正传世像，作者不详，来源标为16世纪，载于苏州市图书馆编《中国历代名人图鉴》。人物肖像参照，并非一条鞭法推行现场的图像。",
+      "credit": "作者不详；苏州市图书馆编《中国历代名人图鉴》来源；Wikimedia Commons · 公有领域",
+      "source": "https://commons.wikimedia.org/wiki/File:Zhang_Juzheng.jpg",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "person": "张居正",
+      "keywords": [
+        "张居正",
+        "一条鞭法",
+        "考成法"
+      ]
+    }
+  ]
+}
