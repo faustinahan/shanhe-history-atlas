@@ -5,6 +5,8 @@ The content files are retained in content/ for review and later extensions.
 from pathlib import Path
 from collections import Counter
 import json,sys
+from urllib.parse import urlsplit,unquote,urlunsplit
+import unicodedata
 ROOT=Path(__file__).resolve().parents[1]
 content=ROOT/'content';content.mkdir(exist_ok=True)
 places={};sources={};periods=[];events=[];idmap={}
@@ -33,6 +35,22 @@ for filename,prefix in [('expansion-early.json','anc'),('expansion-late.json','l
  for e in pack['events']:
   assert (prefix,e['id']) not in idmap,'Duplicate event: '+e['id']
   idmap[(prefix,e['id'])]=prefix+'_'+e['id']
+# Merge records that point at the same page; a repeated URL is not independent evidence.
+def canonical_source_url(url):
+ parts=urlsplit(url)
+ return urlunsplit((parts.scheme.lower(),parts.netloc.lower(),unicodedata.normalize('NFC',unquote(parts.path)).rstrip('/'),parts.query,''))
+source_aliases={};by_url={};unique_sources={}
+for key,value in sources.items():
+ url=canonical_source_url(value['url'])
+ if url in by_url:
+  canonical=by_url[url]
+  if value.get('locator') and not unique_sources[canonical].get('locator'):unique_sources[canonical]['locator']=value['locator']
+ else:
+  canonical=key;by_url[url]=key;unique_sources[key]=dict(value)
+  unique_sources[key]['canonicalUrl']=url
+ source_aliases[key]=canonical
+sources=unique_sources
+for value in sources.values():value['role']='background' if '目录' in value['name'] or '卷目入口' in value.get('type','') else 'source'
 art=json.loads(Path(inputs[2]).read_text());(content/'illustrations.json').write_text(json.dumps(art,ensure_ascii=False,indent=2));photos={k:{**v,'kind':'artifact','license':'CC0','licenseUrl':'https://creativecommons.org/publicdomain/zero/1.0/'} for k,v in art.items()}
 portraits=[]
 for filename in ['portraits-early.json','portraits-late.json']:
@@ -49,7 +67,7 @@ TOPICS={
 for prefix,pack in packs:
  for original in pack['events']:
   e=dict(original);e['id']=idmap[(prefix,e['id'])];e['period']=prefix+'_'+e['period'];e['place']=prefix+'_'+e['place'];e['places']=list(dict.fromkeys([e['place']]+[prefix+'_'+k for k in e['places']]))
-  e['sources']=[prefix+'_'+k for k in e['refs']];e['refs']=e['sources'];e['history']=e['action'];e['phase']=next(p['name'] for p in periods if p['id']==e['period']);e['date']=str(e['year']);e['spatialRole']=e.get('spatialRole','事件相关地点（概略）')
+  e['sources']=list(dict.fromkeys(source_aliases[prefix+'_'+k] for k in e['refs']));e['refs']=e['sources'];e['history']=e['action'];e['phase']=next(p['name'] for p in periods if p['id']==e['period']);e['date']=str(e['year']);e['spatialRole']=e.get('spatialRole','事件相关地点（概略）')
   routes=[{**r,'keys':[prefix+'_'+k for k in r['keys']]} for r in e.get('routes',[])]
   e['routes']=routes
   e['forces']=[{**f,'place':prefix+'_'+f['place']} for f in e.get('forces',[])]

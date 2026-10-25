@@ -68,7 +68,7 @@
     const gap=snap?Math.abs(snap.year-cur().year):0;
     const text=snap?`${yearText(snap.year)}地图参照${gap?'，与事件相差'+gap+'年':'，与事件同年'}。${manual?'当前为手动对照；切换事件后恢复跟随。':''}概略范围不等于直接行政控制或事件当日战线。`:(cur().year< -1600?'本阶段不将考古文化分布画成国家疆域。可选择后续年份地图作对照。':'本事件年段尚无通过核对的范围图。可选择已有地图年份作对照，地点与路线仍可阅读。');
     $('#polity-availability').textContent=text;$('#polity-status').textContent=text;$('#polity-year').value=state.mapYear;
-    $('#polity-summary').textContent=snap?`政权分布 · ${snap.year<0?'前'+Math.abs(snap.year):snap.year}年 · ${snap.features.length}个范围`:reference?`政权史图对照 · ${reference.year?yearText(reference.year):'元代资料'}`:'政权分布 · 选择地图年份';
+    $('#polity-summary').textContent=snap?`政权参照 · ${snap.year<0?'前'+Math.abs(snap.year):snap.year}年${gap?' · 相差'+gap+'年':''} · ${snap.features.length}个范围`:reference?`本年范围暂缺 · ${reference.year?yearText(reference.year)+'史图对照':'元代资料对照'}`:'政权范围暂缺 · 可选年份对照';
     $('#map-baseline').textContent=checked('polities')&&snap?`${yearText(snap.year)}政权范围参照 · ${gap?'非事件当日疆域':'概略边界'}`:'全国自然地理参考 · 事件位置为概略定位';
     $('#polity-legend').innerHTML=snap?snap.features.map((f,i)=>{const name=MAP_LOGIC.polityName(f);return `<button type="button" data-polity="${i}" aria-pressed="${state.polity===name}"><i style="background:${MAP_LOGIC.polityColor(name)}"></i>${escape(name)}</button>`;}).join(''):'';
     $('#polity-notes').textContent=snap?(Array.isArray(snap.notes)?snap.notes.join(' '):snap.notes||''):'尚未核实的势力不补造边界；空白不代表当时无人活动或无政治组织。';
@@ -85,7 +85,7 @@
   function inFrame(p,pad=15){return p[0]>-pad&&p[0]<width+pad&&p[1]>-pad&&p[1]<height+pad;}
   function persist(){try{history.replaceState(null,'','?'+new URLSearchParams({event:cur().id,view:state.view,tab:state.tab,lens:lensKeys[state.step],period:state.period,map:state.mapYear}));}catch{}}
   function setFollow(v){$('#follow-event').checked=v;$('#map-tip').textContent=v?'按住拖动 · 滚轮缩放 · 点击地点聚焦':'手动浏览中 · 点击“聚焦本事件”返回解读地点';}
-  function refs(keys){return [...new Set(keys)].map(k=>`<a href="${S[k].url}" target="_blank" rel="noopener noreferrer">${escape(S[k].name)} ↗</a>`).join('');}
+  function refs(keys){return [...new Set(keys)].map(k=>`<a href="${escape(S[k].url)}" target="_blank" rel="noopener noreferrer">${S[k].role==='background'?'目录入口 · ':''}${escape(S[k].name)} ↗${S[k].locator?`<small class="citation-location">核对位置：${escape(S[k].locator)}</small>`:''}</a>`).join('');}
   function stop(){state.playing=false;clearInterval(timer);timer=null;$('#play').textContent='▶ 播放';$('#play').setAttribute('aria-pressed','false');}
   function jump(i,{pause=true}={}){if(pause)stop();state.index=Math.max(0,Math.min(E.length-1,i));if(state.period!=='all'&&cur().period!==state.period)state.period='all';state.step=state.tab==='politics'?3:0;state.focus=null;state.customPoint=null;state.mapYear='auto';state.polity=null;hideSelection();renderStory();resetMobileReading();renderTime();renderScene();if($('#follow-event').checked)focusScene(false);persist();}
   function setStep(i){state.step=i;$('#mobile-map-hint').textContent=stepNames[i]+' · '+cur().short;state.focus=null;state.customPoint=null;hideSelection();setFollow(true);updateStepCards();renderScene();focusScene(true);persist();}
@@ -135,6 +135,7 @@
       panel.innerHTML=`<p class="reading-hint">先看资料与年代，再区分史实、考古发现与历史解释。</p>${e.readings.map(r=>`<article class="evidence-card"><div class="evidence-kind">${r.interpretation?'历史解释 · 与事实区分':'史料阅读'}</div><h3>${escape(r.label)}</h3><p>${escape(r.text)}</p>${refs(r.refs)}</article>`).join('')}<div class="source-links"><span class="section-label">本事件全部资料</span>${refs(e.sources)}</div><p class="thought">${escape(e.question)}</p>`;
     }else panel.innerHTML=`<span class="section-label">当时的政治变化 · 历史解释</span><p class="politics-copy">${escape(e.politics)}</p><p class="reading-hint">关联不等于唯一原因。点击节点核对先后、行动与制度变化。</p>${linkMarkup()}${reflectionMarkup()}<div class="source-links">${refs(e.sources)}</div>`;
     if(state.tab==='chain')panel.insertAdjacentHTML('afterbegin',routeMarkup());
+    if(e.evidenceNotes)panel.insertAdjacentHTML('afterbegin',`<p class="evidence-review"><strong>史料核对说明</strong>${escape(e.evidenceNotes)}</p>`);
     wireContent();
   }
   function wireContent(){
@@ -329,14 +330,14 @@
   }
   $('#catalog-period').addEventListener('change',e=>{setPeriod(e.target.value);renderCatalog();});$('#catalog-kind').addEventListener('change',renderCatalog);$('#catalog-region').addEventListener('change',renderCatalog);
   $('#catalog-open').addEventListener('click',()=>{stop();$('#event-search').value='';$('#catalog-kind').value='all';$('#catalog-region').value='all';renderCatalog();$('#catalog-dialog').showModal();});$('#event-search').addEventListener('input',renderCatalog);$('#source-open').addEventListener('click',()=>{stop();$('#sources-dialog').showModal();});document.querySelectorAll('[data-close]').forEach(b=>b.addEventListener('click',()=>document.getElementById(b.dataset.close).close()));document.querySelectorAll('dialog').forEach(d=>d.addEventListener('click',e=>{if(e.target!==d)return;const r=d.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)d.close();}));
-  $('#source-list').innerHTML=[...new Map(Object.values(S).map(s=>[s.url,s])).values()].map(s=>`<div class="source-item"><span>${escape(s.type||'历史资料')}</span><a href="${s.url}" target="_blank" rel="noopener noreferrer">${escape(s.name)} ↗</a></div>`).join('');
+  $('#source-list').innerHTML=[...new Map(Object.values(S).map(s=>[s.url,s])).values()].map(s=>`<div class="source-item"><span>${escape(s.role==='background'?'目录入口 · 用于检索，不作独立的逐句证据':s.type||'历史资料')}</span><a href="${s.url}" target="_blank" rel="noopener noreferrer">${escape(s.name)} ↗</a></div>`).join('');
   $('#map-gap-list').innerHTML=(window.ATLAS_HISTORY_MAPS.coverageGaps||[]).map(t=>`<li>${escape(t)}</li>`).join('');
   $('#reference-source-list').innerHTML=(window.ATLAS_HISTORY_MAPS.referenceMaps||[]).map(m=>`<div class="source-item"><a href="${escape(m.url)}" target="_blank" rel="noopener noreferrer">${escape(m.title)} ↗</a><p>${escape(m.credit)} · ${escape(m.license)}。${escape(m.notes)}</p></div>`).join('');
   $('#terrain-source-list').innerHTML=Object.values(window.ATLAS_TERRAIN?.sources||{}).map(s=>`<div class="source-item"><a href="${s.url}" target="_blank" rel="noopener noreferrer">${escape(s.name)} ↗</a></div>`).join('');
   const periodOptions='<option value="all">全部时期</option>'+PERIODS.map(p=>`<option value="${p.id}">${escape(p.name)}</option>`).join('');$('#period-select').innerHTML=periodOptions;$('#catalog-period').innerHTML=periodOptions;
   if(state.period!=='all'&&cur().period!==state.period)state.index=visibleIndices()[0];
   $('#coverage-description').textContent=`已纳入${PERIODS.length}个时期、${E.length}个专题节点和${Object.keys(P).length}处历史地理参照，覆盖史前至清前期。每个节点连接地理、行动、结果、政治与今天的提问。`;
-  $('#map-coverage-description').textContent=`已提供${MAPS.length}幅不同年份的政权范围参照。地图显示真实参照年，不把相近年份的图当作事件当日疆域；并存势力使用不同色彩。点击地图上的政权名称或展开“政权分布”可查范围说明和来源，也可独立选择地图年份对照。缺乏合格数据的阶段保留空缺，不插值、不补画。`;
+  $('#map-coverage-description').textContent=`已提供${MAPS.length}幅不同年份的政权范围参照。其中自动匹配${E.filter(e=>MAP_LOGIC.selectSnapshot(MAPS,e.year,'auto')).length}／${E.length}个事件，其他事件仍可查看地形、地点与行动线，部分另附独立史图。地图显示真实参照年，不把相近年份的图当作事件当日疆域；并存势力使用不同色彩。点击地图上的政权名称或展开“政权分布”可查范围说明和来源，也可独立选择地图年份对照。缺乏合格数据的阶段保留空缺，不插值、不补画。`;
   $('#polity-year').innerHTML='<option value="auto">跟随当前历史事件</option>'+MAPS.map(m=>`<option value="${escape(m.id)}">${escape(yearText(m.year)+' · '+m.label)}</option>`).join('');
   $('#polity-year').addEventListener('change',e=>{state.mapYear=e.target.value;state.polity=null;$('#layer-polities').checked=true;hideSelection();renderScene();persist();});
   $('#polity-readout').addEventListener('toggle',()=>requestAnimationFrame(drawScreen));

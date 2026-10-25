@@ -1,12 +1,12 @@
 {
   "events": 263,
   "periods": 9,
-  "places": 315,
-  "sources": 243,
+  "places": 317,
+  "sources": 227,
   "museumImages": 11,
   "portraitImages": 23,
   "eventsWithPortraits": 48,
-  "forceRecords": 279,
+  "forceRecords": 278,
   "routeRecords": 211,
   "yearRange": [
     -700000,

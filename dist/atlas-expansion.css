@@ -68,3 +68,6 @@ svg .force-anchor{fill:#536a54;stroke:#fffef9;stroke-width:1;pointer-events:none
 .illustration-dialog .image-credit{color:#64705c;border-top:1px solid var(--line);padding-top:12px}
 @media(max-width:600px){.gallery-image{height:104px}.story-gallery{margin:14px 0 18px}.gallery-card strong{font-size:11px}}
 @media(prefers-reduced-motion:reduce){.gallery-image img{transition:none}}
+
+.citation-location{display:block;font-size:10px;line-height:1.7;color:var(--muted);margin:3px 0 6px;font-weight:400}
+.evidence-review{padding:12px 14px;background:var(--paper);border-left:2px solid var(--green);font-size:11px;line-height:1.9;color:#596751;margin:0 0 16px}.evidence-review strong{display:block;color:var(--ink);font-weight:500;margin-bottom:4px}

@@ -43,3 +43,21 @@ for(const a of Object.values(A)){assert(fs.existsSync(path.join(root,'dist/asset
 assert.equal(Object.values(A).filter(a=>a.kind==='portrait').length,coverage.portraitImages);
 assert(E.find(e=>e.id==='late_x_humen1839').portraits.includes('portrait-late-lin-zexu'));
 console.log(`PASS ${E.length} events; ${T.length} periods; ${Object.keys(P).length} places; ${Object.keys(S).length} sources; ${forceCount} force records; ${routeCount} route scenes; ${highlightCount} river highlights. BCE→CE: ${E[lastBCE].year} → ${E[lastBCE+1].year}; no year zero.`);
+
+// Regression checks for the October source-and-map audit.
+const reviewed=id=>E.find(e=>e.id===id);
+const redCliffs=reviewed('anc_chibi');
+assert(!redCliffs.places.includes('anc_jiankang'),'Do not substitute later Jianye for the 208 base');
+assert.deepEqual(Array.from(redCliffs.routes[1].keys),['anc_chaisang','anc_xiakou','anc_chibi']);
+assert(redCliffs.evidenceNotes&&redCliffs.sources.some(k=>S[k].url.endsWith('/三國志/卷35')));
+assert(!reviewed('late_whip_tax').dateLabel.includes('全国推行节点'));
+assert(reviewed('late_whip_tax').action.includes('学术研究有不同解释'));
+assert(reviewed('late_jiaozi').sources.some(k=>S[k].url.endsWith('/宋史/卷009')));
+assert(reviewed('late_jiaozi').sources.some(k=>S[k].url.includes('/宋史/卷181')));
+assert(reviewed('late_x_toluid_war').sources.some(k=>S[k].url.endsWith('/元史/卷005')&&S[k].locator.includes('七月庚子')));
+assert(!reviewed('late_x_toluid_war').forces.some(f=>f.name.includes('阿里不哥')));
+assert(reviewed('late_x_yongxi').sources.some(k=>S[k].url.endsWith('/遼史/卷11')));
+const canonical=s=>new URL(s.canonicalUrl||s.url).href.split('#')[0];
+assert.equal(new Set(Object.values(S).map(canonical)).size,Object.keys(S).length,'Duplicate source records');
+for(const e of E)assert.equal(new Set(e.sources.map(k=>canonical(S[k]))).size,e.sources.length,e.id+' duplicate evidence');
+console.log('PASS audit regressions: Red Cliffs nodes; contested tax chronology; exact Jiaozi/Yuan/Liao citations; source URL deduplication.');
