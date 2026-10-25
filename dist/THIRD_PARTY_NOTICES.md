@@ -2,7 +2,16 @@
 
 ## Historical Basemaps
 
-André Ourednik and contributors: https://github.com/aourednik/historical-basemaps . Source pinned to commit da7a4b735ecef70aebdc9c73e409d8a2500d50f3, files world_600.geojson, world_800.geojson, world_1492.geojson. GPL-3.0; full license in LICENSE. Selected Sui, Tang and Ming continental main entities were simplified at 0.018° and rounded to four decimals. Original names/precision attributes and warnings are retained. Other snapshots with unresolved errors are withheld; no 1900 boundary is used in this edition. See HISTORY_MAP_NOTES.txt for audit and exact display limits. This prototype and derived history-map data are distributed under GPL-3.0-or-later.
+André Ourednik and contributors: https://github.com/aourednik/historical-basemaps . Source pinned to commit da7a4b735ecef70aebdc9c73e409d8a2500d50f3. GPL-3.0; full license in LICENSE. This edition includes screened entities from 18 actual-year snapshots (-300 through 1815), not an interpolated historical border series. Selected geometries were simplified, numeric coordinates rounded, and ring winding corrected for D3 without moving retained vertices. Mistimed and unverified features were withheld, not silently renamed to fit a date. Metadata preserves exact source year, original properties, narrow reference window, source links and feature-specific shortcomings. See [POLITY_SOURCES.md](POLITY_SOURCES.md) for the full audit, selection method, licensing and withheld datasets. A reference window does not assert unchanged borders within the whole interval. This prototype and derivative history-map data are distributed under GPL-3.0-or-later.
+
+## Independent historical reference maps
+
+These images are displayed separately, with their actual reference date, author and license. They are not georeferenced to the interactive terrain and are never used as coordinate or exact daily-control evidence. Images are redistributed without raster changes.
+
+- 秦帝国前210年独立史图 — Yeu Ninje / Itsmine，2006；Nguyen1310 于2014年更新；Wikimedia Commons — CC BY-SA 3.0（从双许可中采用） — https://commons.wikimedia.org/wiki/File:Qin_empire_210_BCE.png
+- 三国262年：郡及郡治独立参考图 — Zhoudadudu，2023；依据《中国历史地图集》及HydroSHEDS DEM — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:ThreeKingdoms262.png
+- 元时期全图：北京大学历史地理资料页 — 北京大学城市与环境学院地理数据平台 — 官方页面限制复制与传播；本包仅链接，不复制地图或GIS数据 — https://geodata.pku.edu.cn/lishidili/411.html
+- 宋、金、西夏与大理：绍兴和议后格局对照 — Yeu Ninje原图；Mozzan、Kanguole等矢量化及翻译；Wikimedia Commons，1280像素缩略图 — CC BY-SA 3.0 — https://commons.wikimedia.org/wiki/File:China_-_Southern_Song_Dynasty-en.svg
 
 ## Natural Earth
 

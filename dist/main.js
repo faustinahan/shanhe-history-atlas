@@ -1,21 +1,21 @@
 /* 山河纪 全国通史版 v4 — GPL-3.0-or-later. */
 (() => {
   'use strict';
-  const $=s=>document.querySelector(s),E=window.ATLAS_EVENTS,P=window.ATLAS_PLACES,S=window.ATLAS_SOURCES,PERIODS=window.ATLAS_PERIODS;
+  const $=s=>document.querySelector(s),E=window.ATLAS_EVENTS,P=window.ATLAS_PLACES,S=window.ATLAS_SOURCES,PERIODS=window.ATLAS_PERIODS,MAPS=window.ATLAS_HISTORY_MAPS?.safeSnapshots||[],MAP_LOGIC=window.ATLAS_MAP_LOGIC;
   if(!window.d3||!E||!window.ATLAS_GEO){$('.workspace').innerHTML='<p class="fatal">地图资料未能加载，请刷新重试。</p>';return;}
   const stepNames=['地理条件','行动选择','历史结果','政治变化','今天的启发'],lensKeys=['terrain','choice','result','politics','today'];
   const q=new URLSearchParams(location.search),idx=E.findIndex(e=>e.id===q.get('event'));
-  const state={index:idx<0?0:idx,step:Math.max(0,lensKeys.indexOf(q.get('lens'))),view:q.get('view')==='event'?'event':'china',period:PERIODS.some(p=>p.id===q.get('period'))?q.get('period'):'all',tab:['chain','evidence','politics'].includes(q.get('tab'))?q.get('tab'):'chain',playing:false,focus:null,customPoint:null};
+  const state={index:idx<0?Math.max(0,E.findIndex(e=>e.id==='late_x_yongxi')):idx,step:Math.max(0,lensKeys.indexOf(q.get('lens'))),view:q.get('view')==='event'?'event':'china',period:PERIODS.some(p=>p.id===q.get('period'))?q.get('period'):'all',tab:['chain','evidence','politics'].includes(q.get('tab'))?q.get('tab'):'chain',playing:false,focus:null,customPoint:null,mapYear:MAPS.some(m=>m.id===q.get('map'))?q.get('map'):'auto',polity:null};
   const svg=d3.select('#atlas-map'),el=svg.node(),base=svg.append('g').attr('class','base-layer'),screen=svg.append('g').attr('class','screen-layer'),defs=svg.append('defs');
   let projection,width=0,height=0,transform=d3.zoomIdentity,ready=false,timer=null,pan=null,suppressClickUntil=0;
   const reduced=matchMedia('(prefers-reduced-motion:reduce)').matches;
   const mobileLayout=matchMedia('(max-width:600px)'),compactTimeline=matchMedia('(max-width:1000px)');
   let mobileView='story',readingMemory=null,mapPageY=0,mobileFrame=0;
-  const periodControl=$('#period-select').closest('label'),speedControl=$('#speed').closest('label');
+  const periodControl=$('#period-select').closest('label'),speedControl=$('#speed').closest('label'),yearControl=$('#year-jump').closest('label');
   function syncMobileOptions(){
     const popover=$('#timeline-more');if(popover.matches(':popover-open'))popover.hidePopover();
-    if(compactTimeline.matches)$('#mobile-time-options').append(periodControl,speedControl);
-    else{$('#timeline-period-slot').append(periodControl);$('#timeline-speed-slot').append(speedControl);}
+    if(compactTimeline.matches)$('#mobile-time-options').append(yearControl,periodControl,speedControl);
+    else{$('#timeline-year-slot').append(yearControl);$('#timeline-period-slot').append(periodControl);$('#timeline-speed-slot').append(speedControl);}
     $('#timeline-more-open').setAttribute('aria-expanded','false');
   }
   function rememberReading(trigger){
@@ -58,18 +58,36 @@
   function visibleIndices(){return E.map((e,i)=>({e,i})).filter(({e})=>state.period==='all'||e.period===state.period).map(x=>x.i);}
   function periodName(id){return PERIODS.find(p=>p.id===id)?.name||id;}
   function yearText(year){return year<0?'公元前'+Math.abs(year)+'年':year+'年';}
-  function politySnapshot(){const period=PERIODS.find(p=>p.id===cur().period);if(!period)return null;return (window.ATLAS_HISTORY_MAPS?.safeSnapshots||[]).filter(m=>{const spans={600:[581,617],800:[618,907],1492:[1368,1643]},range=spans[m.year];return range&&cur().year>=range[0]&&cur().year<=range[1]&&Math.abs(m.year-cur().year)<=100;}).sort((a,b)=>Math.abs(a.year-cur().year)-Math.abs(b.year-cur().year))[0]||null;}
-  function updatePolityInfo(){const snap=politySnapshot(),input=$('#layer-polities');input.disabled=!snap;if(!snap)input.checked=false;$('#polity-availability').textContent=snap?`${snap.label}；与本事件相差${Math.abs(snap.year-cur().year)}年。仅作参考年份的主体概览，不是事件当日疆域。`:'本时期暂无可用的势力复原；只显示地形与历史地点。';$('#map-baseline').textContent=checked('polities')&&snap?`${snap.label} · 非事件当日疆域`:'全国自然地理参考 · 事件位置为概略定位';}
+  function referenceMap(){return (window.ATLAS_HISTORY_MAPS.referenceMaps||[]).filter(m=>cur().year>=m.validFrom&&cur().year<=m.validTo).sort((a,b)=>Math.abs((a.year??cur().year)-cur().year)-Math.abs((b.year??cur().year)-cur().year))[0]||null;}
+  function assetURL(file){return file.startsWith('data:')?file:'assets/'+file;}
+  function referenceMarkup(map){return map?`<div class="reference-preview"><strong>${escape(map.title)}</strong>${map.file?`<button type="button" class="reference-open" aria-label="放大独立史图：${escape(map.title)}"><img src="${assetURL(map.file)}" alt="${escape(map.title)}" loading="lazy"><span>放大史图对照 ↗</span></button>`:''}<p>${escape(map.notes)}</p><p>${escape(map.credit)} · ${escape(map.license)}</p><a href="${escape(map.url)}" target="_blank" rel="noopener noreferrer">原始史图与许可 ↗</a></div>`:'';}
+  function openReference(){const map=referenceMap();if(!map?.file)return;$('#reference-map-title').textContent=map.title;$('#reference-map-body').innerHTML=`<p>${map.year?escape(yearText(map.year)+'史图；当前事件：'+dateLabel(cur())):'原始资料页未标明代表年份。'}。独立阅读，不与主地图上的事件点配准。</p><img src="${assetURL(map.file)}" alt="${escape(map.title)}"><p>${escape(map.notes)}</p><p>${escape(map.credit)} · <a href="${escape(map.licenseUrl||map.url)}" target="_blank" rel="noopener noreferrer">${escape(map.license)}</a> · <a href="${escape(map.url)}" target="_blank" rel="noopener noreferrer">出处</a></p>`;$('#reference-map-dialog').showModal();}
+  function politySnapshot(){return MAP_LOGIC.selectSnapshot(MAPS,cur().year,state.mapYear);}
+  function updatePolityInfo(){
+    const snap=politySnapshot(),reference=referenceMap(),input=$('#layer-polities'),manual=state.mapYear!=='auto';input.disabled=!snap;
+    const gap=snap?Math.abs(snap.year-cur().year):0;
+    const text=snap?`${yearText(snap.year)}地图参照${gap?'，与事件相差'+gap+'年':'，与事件同年'}。${manual?'当前为手动对照；切换事件后恢复跟随。':''}概略范围不等于直接行政控制或事件当日战线。`:(cur().year< -1600?'本阶段不将考古文化分布画成国家疆域。可选择后续年份地图作对照。':'本事件年段尚无通过核对的范围图。可选择已有地图年份作对照，地点与路线仍可阅读。');
+    $('#polity-availability').textContent=text;$('#polity-status').textContent=text;$('#polity-year').value=state.mapYear;
+    $('#polity-summary').textContent=snap?`政权分布 · ${snap.year<0?'前'+Math.abs(snap.year):snap.year}年 · ${snap.features.length}个范围`:reference?`政权史图对照 · ${reference.year?yearText(reference.year):'元代资料'}`:'政权分布 · 选择地图年份';
+    $('#map-baseline').textContent=checked('polities')&&snap?`${yearText(snap.year)}政权范围参照 · ${gap?'非事件当日疆域':'概略边界'}`:'全国自然地理参考 · 事件位置为概略定位';
+    $('#polity-legend').innerHTML=snap?snap.features.map((f,i)=>{const name=MAP_LOGIC.polityName(f);return `<button type="button" data-polity="${i}" aria-pressed="${state.polity===name}"><i style="background:${MAP_LOGIC.polityColor(name)}"></i>${escape(name)}</button>`;}).join(''):'';
+    $('#polity-notes').textContent=snap?(Array.isArray(snap.notes)?snap.notes.join(' '):snap.notes||''):'尚未核实的势力不补造边界；空白不代表当时无人活动或无政治组织。';
+    const sources=snap?(snap.sourceIds||[]).map(k=>window.ATLAS_HISTORY_MAPS.sources?.[k]).filter(Boolean):[];
+    $('#polity-sources').innerHTML=sources.map(s=>`<a href="${escape(s.url)}" target="_blank" rel="noopener noreferrer">${escape(s.name||s.title)} ↗</a>`).join('');
+    $('#polity-reference').innerHTML=referenceMarkup(reference);$('#polity-reference .reference-open')?.addEventListener('click',openReference);
+    const panel=$('#polity-readout');if(panel.dataset.event!==cur().id){panel.dataset.event=cur().id;if(!snap&&reference?.file)panel.open=true;else panel.open=false;}
+    $('#polity-legend').querySelectorAll('[data-polity]').forEach(b=>b.addEventListener('click',()=>showPolity(Number(b.dataset.polity))));
+  }
   function human(d){const [y,m,day]=d.split('-').map(Number);return `${y}年${m}月${day}日`;}
   function dateLabel(e){return e.dateLabel||human(e.date);}
   function escape(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
   function coord(key){return P[key].coord;}function point(key){return transform.apply(projection(coord(key)));}
   function inFrame(p,pad=15){return p[0]>-pad&&p[0]<width+pad&&p[1]>-pad&&p[1]<height+pad;}
-  function persist(){try{history.replaceState(null,'','?'+new URLSearchParams({event:cur().id,view:state.view,tab:state.tab,lens:lensKeys[state.step],period:state.period}));}catch{}}
+  function persist(){try{history.replaceState(null,'','?'+new URLSearchParams({event:cur().id,view:state.view,tab:state.tab,lens:lensKeys[state.step],period:state.period,map:state.mapYear}));}catch{}}
   function setFollow(v){$('#follow-event').checked=v;$('#map-tip').textContent=v?'按住拖动 · 滚轮缩放 · 点击地点聚焦':'手动浏览中 · 点击“聚焦本事件”返回解读地点';}
   function refs(keys){return [...new Set(keys)].map(k=>`<a href="${S[k].url}" target="_blank" rel="noopener noreferrer">${escape(S[k].name)} ↗</a>`).join('');}
   function stop(){state.playing=false;clearInterval(timer);timer=null;$('#play').textContent='▶ 播放';$('#play').setAttribute('aria-pressed','false');}
-  function jump(i,{pause=true}={}){if(pause)stop();state.index=Math.max(0,Math.min(E.length-1,i));if(state.period!=='all'&&cur().period!==state.period)state.period='all';state.step=state.tab==='politics'?3:0;state.focus=null;state.customPoint=null;hideSelection();renderStory();resetMobileReading();renderTime();renderScene();if($('#follow-event').checked)focusScene(false);persist();}
+  function jump(i,{pause=true}={}){if(pause)stop();state.index=Math.max(0,Math.min(E.length-1,i));if(state.period!=='all'&&cur().period!==state.period)state.period='all';state.step=state.tab==='politics'?3:0;state.focus=null;state.customPoint=null;state.mapYear='auto';state.polity=null;hideSelection();renderStory();resetMobileReading();renderTime();renderScene();if($('#follow-event').checked)focusScene(false);persist();}
   function setStep(i){state.step=i;$('#mobile-map-hint').textContent=stepNames[i]+' · '+cur().short;state.focus=null;state.customPoint=null;hideSelection();setFollow(true);updateStepCards();renderScene();focusScene(true);persist();}
   function renderStory(){
     const e=cur();
@@ -84,6 +102,14 @@
   function anchorMarkup(){return `<div class="anchor-section"><span class="section-label">在地图上看 · 点击地点可聚焦</span><div class="anchor-chips">${[...new Set(scene().places)].map((key,i)=>`<button type="button" data-place="${key}">${i+1} · ${escape(P[key].name)}</button>`).join('')}</div></div>`;}
   function linkMarkup(){return cur().links.map(([id,type,note])=>{const e=E.find(x=>x.id===id);if(!e)return '';return `<button type="button" class="related-card" data-related="${id}"><small>${escape(type)} · ${escape(dateLabel(e))}</small><strong>${escape(e.title)} ↗</strong><p>${escape(note)}</p></button>`;}).join('');}
   function reflectionMarkup(){const r=cur().reflection;return `<div class="reflection-box"><h3>今天的启发 <span class="eyebrow">教学分析</span></h3><h4>可以比较的机制</h4><p>${escape(r.mechanism)}</p><h4>应用到公共治理，可以怎样提问</h4><p>${escape(r.application)}</p><h4>类比的边界</h4><p class="limit">${escape(r.limit)}</p><h4>留给你的问题</h4><p>${escape(r.question)}</p></div>`;}
+  function routeMarkup(){const routes=cur().routes||[];return routes.length?`<details class="route-reader"><summary>本事件 ${routes.length} 条行动与联系线路</summary><p>点选一条在地图上演示关键节点。播放速度不代表历史耗时，连线不等于精确古道。</p>${routes.map((r,i)=>`<button type="button" data-trace-route="${i}"><strong>${escape(r.label||'关键节点联系')}</strong><span>${r.keys.map(k=>escape(P[k].name.split(/[（(]/)[0])).join(' → ')}</span><small>在地图上演示 →</small></button>`).join('')}</details>`:'';}
+  function traceRoute(index,trigger){
+    const route=cur().routes[index];if(!route)return;setStep(1);$('#layer-routes').checked=true;setMobileView('map',trigger);renderScene();
+    const ps=route.keys.map(k=>projection(coord(k))),xs=ps.map(p=>p[0]),ys=ps.map(p=>p[1]),cx=(Math.min(...xs)+Math.max(...xs))/2,cy=(Math.min(...ys)+Math.max(...ys))/2,k=Math.max(.8,Math.min(12,(width-130)/Math.max(30,Math.max(...xs)-Math.min(...xs)),Math.max(130,height-300)/Math.max(30,Math.max(...ys)-Math.min(...ys))));
+    applyCamera(d3.zoomIdentity.translate(width*.5,height*.43).scale(k).translate(-cx,-cy));
+    base.selectAll('.route').filter(function(){return this.getAttribute('data-route-label')===route.label;}).each(function(){const path=d3.select(this),length=this.getTotalLength();path.classed('route-tracing',true);if(!reduced)path.attr('stroke-dasharray',`${length} ${length}`).attr('stroke-dashoffset',length).transition().duration(1600).ease(d3.easeLinear).attr('stroke-dashoffset',0).on('end',()=>path.attr('stroke-dasharray',null).attr('stroke-dashoffset',null));});
+    $('#selection-body').innerHTML=`<h3>${escape(route.label||'关键节点联系')}</h3><p>${route.keys.map(k=>escape(P[k].name)).join(' → ')}</p><p>${escape(cur().geography)}</p><p class="location-note">按已收录节点演示，不复原每日行军、精确道路或实时兵力。</p>${refs(cur().sources)}`;$('#map-selection').hidden=false;
+  }
   function renderContent(){
     const e=cur(),panel=$('#story-content');
     if(state.tab==='chain')panel.innerHTML=`<p class="reading-hint">点选一环，右侧地图会突出对应地点、河流与联系。</p><div class="causal-chain">${e.steps.map((s,i)=>`<div class="causal-step"><button type="button" class="causal-card" data-step="${i}" aria-pressed="${i===state.step}"><span class="step-top"><span class="step-number">0${i+1}</span><span class="step-label">${stepNames[i]}</span><span class="step-badge ${s.interpretation?'analysis':''}">${i===4?'教学分析':s.interpretation?'历史解释':'资料事实'}</span></span><span class="step-title">${escape(s.title)}</span><span class="step-body">${escape(s.text)}</span></button><button type="button" class="step-map-link" data-map-step="${i}" aria-label="查看对应地图：${escape(s.title)}">查看对应地图 <span aria-hidden="true">→</span></button></div>`).join('')}</div><div id="active-anchors">${anchorMarkup()}</div><div class="source-links" id="active-sources">${refs(e.steps[state.step].refs)}</div><button type="button" class="text-button" id="open-politics">追踪政治后果与今天的启发 →</button>`;
@@ -91,9 +117,11 @@
       const photo=window.ATLAS_PHOTOS[e.photo];
       panel.innerHTML=`<p class="reading-hint">先看资料与年代，再区分史实、考古发现与历史解释。</p>${e.readings.map(r=>`<article class="evidence-card"><div class="evidence-kind">${r.interpretation?'历史解释 · 与事实区分':'史料阅读'}</div><h3>${escape(r.label)}</h3><p>${escape(r.text)}</p>${refs(r.refs)}</article>`).join('')}${photo?`<figure class="photo"><a href="${photo.source}" target="_blank" rel="noopener noreferrer"><img src="assets/${photo.file}" alt="${escape(photo.caption)}" width="640" height="340"></a><figcaption>${escape(photo.caption)} ${escape(photo.credit)} <a href="${photo.source}" target="_blank" rel="noopener noreferrer">馆藏入口 ↗</a></figcaption></figure>`:''}<div class="source-links"><span class="section-label">本事件全部资料</span>${refs(e.sources)}</div><p class="thought">${escape(e.question)}</p>`;
     }else panel.innerHTML=`<span class="section-label">当时的政治变化 · 历史解释</span><p class="politics-copy">${escape(e.politics)}</p><p class="reading-hint">关联不等于唯一原因。点击节点核对先后、行动与制度变化。</p>${linkMarkup()}${reflectionMarkup()}<div class="source-links">${refs(e.sources)}</div>`;
+    if(state.tab==='chain')panel.insertAdjacentHTML('afterbegin',routeMarkup());
     wireContent();
   }
   function wireContent(){
+    $('#story-content').querySelectorAll('[data-trace-route]').forEach(b=>b.addEventListener('click',()=>traceRoute(Number(b.dataset.traceRoute),b)));
     $('#story-content').querySelectorAll('[data-step]').forEach(b=>b.addEventListener('click',()=>setStep(Number(b.dataset.step))));
     $('#story-content').querySelectorAll('[data-place]').forEach(b=>b.addEventListener('click',()=>openPlaceOnMap(b.dataset.place,b)));
     $('#story-content').querySelectorAll('[data-map-step]').forEach(b=>b.addEventListener('click',()=>{setStep(Number(b.dataset.mapStep));setMobileView('map',b);}));
@@ -145,11 +173,15 @@
     box.innerHTML=`<details ${innerWidth>900?'open':''}><summary>本节点相关力量 · ${f.length}组</summary>${f.map((x,i)=>`<button type="button" class="roster-force" data-force="${i}"><span class="roster-symbol ${x.side}">${x.side==='allied'?'◆':x.side==='qing'?'▲':'◇'}</span><span>${x.name}<small>${P[x.place].name}</small></span></button>`).join('')}${f[0]?.nations?.length?`<div class="nations">${f[0].nations.map(n=>`<span>${n}</span>`).join('')}</div>`:''}<p class="roster-note">点选部队：聚焦节点并查看依据</p></details>`;
     box.querySelectorAll('[data-force]').forEach(b=>b.addEventListener('click',()=>showForce(f[Number(b.dataset.force)])));
   }
-  function showForce(f){focusPlace(f.place,false);$('#selection-body').innerHTML=`<h3>${escape(f.name)}</h3><p>${escape(f.note)}</p><p class="location-note">${escape(P[f.place].name)} · 城市或战役节点级示意</p>`;$('#map-selection').hidden=false;}
+  function showForce(f){focusPlace(f.place,false);$('#selection-body').innerHTML=`<h3>${escape(f.name)}</h3><p>${escape(f.note)}</p><p class="location-note">${escape(P[f.place].name)} · 城市或战役节点级示意</p>${refs(cur().sources)}`;$('#map-selection').hidden=false;}
+  function showPolity(index){
+    const snap=politySnapshot(),f=snap?.features[index];if(!f)return;const name=MAP_LOGIC.polityName(f);state.polity=state.polity===name?null:name;renderScene();
+    $('#selection-body').innerHTML=`<h3>${escape(name)}</h3><p>${escape(yearText(snap.year))}范围参照，当前事件为${escape(dateLabel(cur()))}。这幅地图不能表示两个年份之间每次扩张、收缩或实际控制变化。</p><p>${escape(f.properties?.note||f.properties?.notes||'大陆尺度概略范围；相邻空白及缺少的岛屿不能解读为没有政治组织或不存在统治关系。')}</p><p class="location-note">完整精度与出处请展开“政权分布”。</p>`;$('#map-selection').hidden=false;
+  }
   function hideSelection(){$('#map-selection').hidden=true;}
   function showPlace(key){
-    const list=E.filter(e=>e.place===key||e.places.includes(key)||e.steps.some(s=>s.scene.places.includes(key))),p=P[key];
-    $('#selection-body').innerHTML=`<h3>${escape(p.name)}</h3><p>已聚焦此地点。${list.length?`共${list.length}个事件或解读与这里有关，可继续切换。`:'当前专题暂未收录此处的独立事件。'}</p>${list.map(e=>`<button type="button" class="selection-link" data-related="${e.id}"><small>${escape(dateLabel(e))} · ${e.place===key?escape(e.spatialRole):'解读关联地点'}</small>${escape(e.title)} →</button>`).join('')}`;
+    const p=P[key],list=E.filter(e=>e.place===key||e.places.includes(key)||e.places.some(k=>d3.geoDistance(p.coord,P[k].coord)*6371<20));
+    $('#selection-body').innerHTML=`<h3>${escape(p.name)}</h3><p>已聚焦此地点。${list.length?`此地及附近20公里内有${list.length}个已收录事件或解读，可继续切换。`:'当前专题暂未收录此处的独立事件。'}</p>${list.map(e=>`<button type="button" class="selection-link" data-related="${e.id}"><small>${escape(dateLabel(e))} · ${e.place===key?escape(e.spatialRole):'解读关联地点'}</small>${escape(e.title)} →</button>`).join('')}`;
     $('#map-selection').hidden=false;$('#selection-body').querySelectorAll('[data-related]').forEach(b=>b.addEventListener('click',()=>{setFollow(true);jump(E.findIndex(e=>e.id===b.dataset.related));}));
   }
   function showPoint(c){
@@ -182,10 +214,21 @@
   }
   function drawPolities(path){
     updatePolityInfo();const snap=politySnapshot();if(!checked('polities')||!snap)return;
-    base.selectAll('.historical-polity').data(snap.features).join('path').attr('class','historical-polity').attr('d',path);
+    base.selectAll('.historical-polity').data(snap.features).join('path').attr('class','historical-polity').attr('d',path).attr('fill',f=>MAP_LOGIC.polityColor(MAP_LOGIC.polityName(f))).attr('stroke',f=>MAP_LOGIC.polityColor(MAP_LOGIC.polityName(f))).attr('fill-opacity',f=>state.polity===MAP_LOGIC.polityName(f) ? .32 : state.polity ? .08 : .20).attr('stroke-opacity',f=>!state.polity||state.polity===MAP_LOGIC.polityName(f) ? .85 : .3);
   }
   function drawScreen(){
     if(!projection||!el.getBoundingClientRect().width)return;screen.selectAll('*').remove();const e=cur(),s=scene(),detailed=state.view==='event'||transform.k>2;
+    const snap=politySnapshot();
+    if(checked('polities')&&snap){
+      const occupied=[],cityPoints=scene().places.map(point);
+      snap.features.forEach((f,i)=>{
+        const name=MAP_LOGIC.polityName(f),c=f.properties?.labelCoord||d3.geoCentroid(f),origin=transform.apply(projection(c)),w=Math.min(170,name.length*12);
+        const candidates=[[0,0],[0,30],[30,-25],[-30,-25],[0,-48],[48,16],[-48,16],[0,52]].map(([x,y])=>[origin[0]+x,origin[1]+y]);
+        const p=candidates.find(p=>inFrame(p,-8)&&cityPoints.every(q=>Math.hypot(q[0]-p[0],q[1]-p[1])>23)&&!occupied.some(q=>Math.abs(q[0]-p[0])<(q[2]+w)/2+5&&Math.abs(q[1]-p[1])<24)&&d3.geoContains(f,projection.invert(transform.invert(p))));
+        if(!p)return;occupied.push([p[0],p[1],w]);
+        const g=screen.append('g').attr('class','map-pin polity-pin').attr('data-polity-index',i).attr('transform',`translate(${p})`);g.append('rect').attr('class','polity-hit').attr('x',-w/2-8).attr('y',-18).attr('width',w+16).attr('height',44).attr('fill','transparent');g.append('text').attr('class','polity-label').attr('text-anchor','middle').attr('fill',MAP_LOGIC.polityColor(name)).text(name.length>13?name.slice(0,12)+'…':name);g.append('title').text(name+' · '+yearText(snap.year)+'概略范围，点击查看说明');
+      });
+    }
     const sceneKeys=[...new Set(s.places)],visibleKeys=new Set([...sceneKeys,...(state.focus?[state.focus]:[])]);
     if(checked('cities'))for(const key of visibleKeys){const p=point(key);if(!inFrame(p,0))continue;const g=screen.append('g').attr('class','map-pin').attr('data-place',key).attr('transform',`translate(${p})`);g.append('circle').attr('class','city-hit').attr('r',17);g.append('circle').attr('class','place-dot').attr('r',2.4);const offsets={beijing:[-8,-14],tianjin:[-9,21],dagu:[10,5],langfang:[-9,-10],beicang:[-10,-9],yangcun:[-10,-10],tongzhou:[9,-6],shanghai:[10,12],nanjing:[-10,-9],wuchang:[-10,15]};let [dx,dy]=offsets[key]||[8,4];g.append('text').attr('class','place-label'+(state.focus===key?' focus':'')).attr('x',dx).attr('y',dy).attr('text-anchor',dx<0?'end':'start').text(P[key].name.split(/[（(]/)[0]);g.append('title').text(P[key].name+'，点击聚焦并查看关联事件');}
     if(checked('events')){
@@ -193,7 +236,7 @@
     }
     sceneKeys.forEach((key,i)=>{const p=point(key);if(!inFrame(p))return;const g=screen.append('g').attr('class','map-pin').attr('data-place',key).attr('transform',`translate(${p})`);g.append('circle').attr('class','scene-halo').attr('r',17);g.append('circle').attr('class','city-hit').attr('r',19);g.append('circle').attr('class','anchor-number').attr('cx',11).attr('cy',-13).attr('r',8);g.append('text').attr('class','anchor-text').attr('x',11).attr('y',-10).text(i+1);});
     if(state.focus){const p=point(state.focus);if(inFrame(p))screen.append('circle').attr('class','focus-ring').attr('cx',p[0]).attr('cy',p[1]).attr('r',27);}
-    if(checked('armies'))getForces().forEach((f,i)=>{const p=point(f.place);if(!inFrame(p))return;const dx=f.side==='allied'?0:f.side==='qing'?-80:65,dy=f.side==='allied'?-43:f.side==='qing'?26:39,g=screen.append('g').attr('class','map-pin').attr('data-force-index',i).attr('transform',`translate(${p[0]+dx},${p[1]+dy})`),symbol=f.side==='allied'?'◆':f.side==='qing'?'▲':'◇';g.append('circle').attr('class','city-hit').attr('r',17);if(detailed){const w=f.name.length*10+18;g.append('rect').attr('class','force-box '+f.side).attr('x',-w/2).attr('y',-11).attr('width',w).attr('height',22).attr('rx',3);}g.append('text').attr('class','force-label '+f.side).attr('text-anchor','middle').attr('y',4).text(detailed?symbol+' '+f.name:symbol);g.append('title').text(f.name+'，点击聚焦并查看国家与依据');});
+    if(checked('armies'))getForces().forEach((f,i)=>{const p=point(f.place);if(!inFrame(p))return;const dx=detailed?(f.side==='allied'?0:-80):(i%2?10:-10),dy=detailed?(f.side==='allied'?-43:26):-9,g=screen.append('g').attr('class','map-pin').attr('data-force-index',i).attr('transform',`translate(${p[0]+dx},${p[1]+dy})`),symbol=f.side==='allied'?'◆':f.side==='qing'?'▲':'◇';g.append('line').attr('class','force-leader').attr('x1',-dx).attr('y1',-dy).attr('x2',0).attr('y2',0);g.append('circle').attr('class','force-anchor').attr('cx',-dx).attr('cy',-dy).attr('r',2.5);g.append('circle').attr('class','city-hit').attr('r',17);if(detailed){const w=f.name.length*10+18;g.append('rect').attr('class','force-box '+f.side).attr('x',-w/2).attr('y',-11).attr('width',w).attr('height',22).attr('rx',3);}g.append('text').attr('class','force-label '+f.side).attr('text-anchor','middle').attr('y',4).text(detailed?symbol+' '+f.name:symbol);g.append('title').text(f.name+'，点击聚焦并查看军队与依据');});
     if(state.customPoint){const p=transform.apply(projection(state.customPoint));if(inFrame(p))screen.append('path').attr('class','point-mark').attr('d',`M${p[0]-10},${p[1]}h20M${p[0]},${p[1]-10}v20`);}
     drawTerrain();
   }
@@ -204,8 +247,8 @@
     const root=el.getBoundingClientRect(),sx=width/root.width,sy=height/root.height,blocked=[];
     const rectOf=node=>{const b=node.getBoundingClientRect();return {x:(b.left-root.left)*sx,y:(b.top-root.top)*sy,w:b.width*sx,h:b.height*sy};};
     // History, city labels, controls and reading panels always win a collision.
-    screen.selectAll('.place-label,.region-label,.scene-halo,.anchor-number,.force-box,.force-label,.event-ring,.focus-ring,.point-mark').each(function(){blocked.push(rectOf(this));});
-    for(const selector of ['.map-toolbar','.map-status','.zoom-tools','.lens-summary','.army-roster','.map-selection','.map-foot','.map-tip','.layer-menu']){
+    screen.selectAll('.place-label,.polity-label,.region-label,.scene-halo,.anchor-number,.force-box,.force-label,.event-ring,.focus-ring,.point-mark').each(function(){blocked.push(rectOf(this));});
+    for(const selector of ['.map-toolbar','.map-status','.polity-readout','.zoom-tools','.lens-summary','.army-roster','.map-selection','.map-foot','.map-tip','.layer-menu']){
       const node=$(selector);if(node&&!node.hidden&&getComputedStyle(node).display!=='none')blocked.push(rectOf(node));
     }
     if(checked('routes'))base.selectAll('.route').each(function(){const len=this.getTotalLength(),n=Math.min(180,Math.ceil(len*transform.k/18));for(let i=0;i<=n;i++){const p=this.getPointAtLength(len*i/Math.max(1,n)),t=transform.apply([p.x,p.y]);if(inFrame(t))blocked.push({x:t[0]-9,y:t[1]-9,w:18,h:18});}});
@@ -241,10 +284,10 @@
   }
   function localPoint(e){const r=el.getBoundingClientRect();return [(e.clientX-r.left)*width/r.width,(e.clientY-r.top)*height/r.height];}
   el.addEventListener('pointerdown',e=>{
-    if(e.button!==0||!e.isPrimary)return;svg.interrupt();const target=e.target.closest?.('[data-force-index],[data-place]');pan={id:e.pointerId,x:e.clientX,y:e.clientY,base:transform,moved:false,target:target?{place:target.dataset.place,force:target.dataset.forceIndex}:null};el.setPointerCapture(e.pointerId);e.preventDefault();
+    if(e.button!==0||!e.isPrimary)return;svg.interrupt();const target=e.target.closest?.('[data-force-index],[data-place],[data-polity-index]');pan={id:e.pointerId,x:e.clientX,y:e.clientY,base:transform,moved:false,target:target?{place:target.dataset.place,force:target.dataset.forceIndex,polity:target.dataset.polityIndex}:null};el.setPointerCapture(e.pointerId);e.preventDefault();
   });
   el.addEventListener('pointermove',e=>{if(!pan||e.pointerId!==pan.id)return;const dx=e.clientX-pan.x,dy=e.clientY-pan.y;if(!pan.moved&&Math.hypot(dx,dy)<4)return;if(!pan.moved){pan.moved=true;setFollow(false);hideSelection();el.classList.add('dragging');$('#map-announcement').textContent='地图已进入手动浏览，拖动位置已保留';}svg.call(zoom.transform,d3.zoomIdentity.translate(pan.base.x+dx,pan.base.y+dy).scale(pan.base.k));e.preventDefault();});
-  el.addEventListener('pointerup',e=>{if(!pan||e.pointerId!==pan.id)return;const done=pan;pan=null;el.classList.remove('dragging');if(el.hasPointerCapture(e.pointerId))el.releasePointerCapture(e.pointerId);if(done.moved){suppressClickUntil=Date.now()+220;return;}if(Date.now()<suppressClickUntil)return;if(done.target?.force!==undefined){const f=getForces()[Number(done.target.force)];if(f)showForce(f);}else if(done.target?.place)focusPlace(done.target.place);else{const c=projection.invert(transform.invert(localPoint(e)));if(c&&Number.isFinite(c[0])&&Number.isFinite(c[1]))showPoint(c);}});
+  el.addEventListener('pointerup',e=>{if(!pan||e.pointerId!==pan.id)return;const done=pan;pan=null;el.classList.remove('dragging');if(el.hasPointerCapture(e.pointerId))el.releasePointerCapture(e.pointerId);if(done.moved){suppressClickUntil=Date.now()+220;return;}if(Date.now()<suppressClickUntil)return;if(done.target?.force!==undefined){const f=getForces()[Number(done.target.force)];if(f)showForce(f);}else if(done.target?.polity!==undefined){showPolity(Number(done.target.polity));}else if(done.target?.place)focusPlace(done.target.place);else{const c=projection.invert(transform.invert(localPoint(e)));if(c&&Number.isFinite(c[0])&&Number.isFinite(c[1]))showPoint(c);}});
   el.addEventListener('pointercancel',()=>{pan=null;el.classList.remove('dragging');});
   el.addEventListener('dblclick',e=>{e.preventDefault();const c=projection.invert(transform.invert(localPoint(e)));if(c){setFollow(false);state.customPoint=c;applyCamera(cameraAt(c,transform.k*1.8),true);}});
   el.addEventListener('keydown',e=>{const delta={ArrowLeft:[75,0],ArrowRight:[-75,0],ArrowUp:[0,75],ArrowDown:[0,-75]}[e.key];if(delta){e.preventDefault();setFollow(false);applyCamera(d3.zoomIdentity.translate(transform.x+delta[0],transform.y+delta[1]).scale(transform.k));}else if(['+','='].includes(e.key)){e.preventDefault();svg.call(zoom.scaleBy,1.4);}else if(e.key==='-'){e.preventDefault();svg.call(zoom.scaleBy,1/1.4);}});
@@ -257,6 +300,8 @@
   $('#previous').addEventListener('click',()=>moveEvent(-1));$('#next').addEventListener('click',()=>moveEvent(1));$('#time-slider').addEventListener('input',e=>jump(visibleIndices()[Number(e.target.value)]));
   function setPeriod(id){state.period=id;setFollow(false);jump(visibleIndices()[0]);}
   $('#period-select').addEventListener('change',e=>setPeriod(e.target.value));
+  function jumpToYear(){const input=$('#year-jump'),year=Number(input.value);if(!input.value||!Number.isInteger(year)||year===0||year< -700000||year>1839){input.setCustomValidity('请输入史前至1839年的整数年份，公元前用负数，没有公元0年');input.reportValidity();return;}input.setCustomValidity('');const index=E.reduce((best,e,i)=>Math.abs(e.year-year)<Math.abs(E[best].year-year)?i:best,0);state.period='all';jump(index);if($('#timeline-more').matches(':popover-open'))$('#timeline-more').hidePopover();$('#map-announcement').textContent='已跳到最接近'+yearText(year)+'的收录节点：'+dateLabel(cur());}
+  $('#year-go').addEventListener('click',jumpToYear);$('#year-jump').addEventListener('input',e=>e.target.setCustomValidity(''));$('#year-jump').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();jumpToYear();}});
   function play(){if(state.playing){stop();return;}let list=visibleIndices();if(state.index===list.at(-1))jump(list[0]);state.playing=true;$('#play').textContent='Ⅱ 暂停';$('#play').setAttribute('aria-pressed','true');timer=setInterval(()=>{list=visibleIndices();if(state.index===list.at(-1)){stop();return;}moveEvent(1,{pause:false});if(state.index===list.at(-1))stop();},Number($('#speed').value));}$('#play').addEventListener('click',play);$('#speed').addEventListener('change',()=>{if(state.playing){stop();play();}});document.addEventListener('visibilitychange',()=>{if(document.hidden)stop();});
   const regionBoxes={north:[105,34,120,42],east:[117,23,123,35],south:[105,18,117,26],southwest:[97,24,108,34],northwest:[73,34,106,48],northeast:[118,39,136,54],plateau:[78,27,100,37]};
   function renderCatalog(){
@@ -267,11 +312,16 @@
   }
   $('#catalog-period').addEventListener('change',e=>{setPeriod(e.target.value);renderCatalog();});$('#catalog-kind').addEventListener('change',renderCatalog);$('#catalog-region').addEventListener('change',renderCatalog);
   $('#catalog-open').addEventListener('click',()=>{stop();$('#event-search').value='';$('#catalog-kind').value='all';$('#catalog-region').value='all';renderCatalog();$('#catalog-dialog').showModal();});$('#event-search').addEventListener('input',renderCatalog);$('#source-open').addEventListener('click',()=>{stop();$('#sources-dialog').showModal();});document.querySelectorAll('[data-close]').forEach(b=>b.addEventListener('click',()=>document.getElementById(b.dataset.close).close()));document.querySelectorAll('dialog').forEach(d=>d.addEventListener('click',e=>{if(e.target!==d)return;const r=d.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)d.close();}));
-  $('#source-list').innerHTML=Object.values(S).map(s=>`<div class="source-item"><span>${escape(s.type||'历史资料')}</span><a href="${s.url}" target="_blank" rel="noopener noreferrer">${escape(s.name)} ↗</a></div>`).join('');
+  $('#source-list').innerHTML=[...new Map(Object.values(S).map(s=>[s.url,s])).values()].map(s=>`<div class="source-item"><span>${escape(s.type||'历史资料')}</span><a href="${s.url}" target="_blank" rel="noopener noreferrer">${escape(s.name)} ↗</a></div>`).join('');
+  $('#map-gap-list').innerHTML=(window.ATLAS_HISTORY_MAPS.coverageGaps||[]).map(t=>`<li>${escape(t)}</li>`).join('');
+  $('#reference-source-list').innerHTML=(window.ATLAS_HISTORY_MAPS.referenceMaps||[]).map(m=>`<div class="source-item"><a href="${escape(m.url)}" target="_blank" rel="noopener noreferrer">${escape(m.title)} ↗</a><p>${escape(m.credit)} · ${escape(m.license)}。${escape(m.notes)}</p></div>`).join('');
   $('#terrain-source-list').innerHTML=Object.values(window.ATLAS_TERRAIN?.sources||{}).map(s=>`<div class="source-item"><a href="${s.url}" target="_blank" rel="noopener noreferrer">${escape(s.name)} ↗</a></div>`).join('');
   const periodOptions='<option value="all">全部时期</option>'+PERIODS.map(p=>`<option value="${p.id}">${escape(p.name)}</option>`).join('');$('#period-select').innerHTML=periodOptions;$('#catalog-period').innerHTML=periodOptions;
   if(state.period!=='all'&&cur().period!==state.period)state.index=visibleIndices()[0];
   $('#coverage-description').textContent=`已纳入${PERIODS.length}个时期、${E.length}个专题节点和${Object.keys(P).length}处历史地理参照，覆盖史前至清前期。每个节点连接地理、行动、结果、政治与今天的提问。`;
-  $('#map-coverage-description').textContent='可选择的已检查参考为600年隋、800年唐和1492年明的主体大陆概览，默认关闭；并非完整疆域。其他时期暂无足以直接展示的复原数据，保持自然地形与事件地点。参考年份必须与当前事件年份分别阅读。';
+  $('#map-coverage-description').textContent=`已提供${MAPS.length}幅不同年份的政权范围参照。地图显示真实参照年，不把相近年份的图当作事件当日疆域；并存势力使用不同色彩。点击地图上的政权名称或展开“政权分布”可查范围说明和来源，也可独立选择地图年份对照。缺乏合格数据的阶段保留空缺，不插值、不补画。`;
+  $('#polity-year').innerHTML='<option value="auto">跟随当前历史事件</option>'+MAPS.map(m=>`<option value="${escape(m.id)}">${escape(yearText(m.year)+' · '+m.label)}</option>`).join('');
+  $('#polity-year').addEventListener('change',e=>{state.mapYear=e.target.value;state.polity=null;$('#layer-polities').checked=true;hideSelection();renderScene();persist();});
+  $('#polity-readout').addEventListener('toggle',()=>requestAnimationFrame(drawScreen));
   new ResizeObserver(()=>resize()).observe($('.map-panel'));renderStory();renderTime();resize(true);if(state.view==='event'&&ready)focusScene(false);persist();
 })();

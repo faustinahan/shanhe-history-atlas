@@ -1,35 +1,101 @@
-历代地图来源与审核说明
-来源：https://github.com/aourednik/historical-basemaps
-固定来源提交：da7a4b735ecef70aebdc9c73e409d8a2500d50f3
-许可：GPL-3.0；完整 LICENSE 保存在应用根目录及源代码包；保留署名、许可和派生修改说明。
-数据定位：作者明确用于全球/大陆尺度，持续更新中，学术用途应与其他来源比对。
-字段：NAME 原始名称；SUBJECTO 上级/殖民权力或本区名称；PARTOF 文化区域关联；BORDERPRECISION 1=approximate，2=moderately precise，3=determined by international law。保留原字段；值3不等于该年份所有历史图元真实可靠。
-坐标：经度、纬度（EPSG:4326 / CRS84）。几何选择：与73–136°E、18–54°N矩形实际相交且具名的实体；保留原完整几何，不做按现代中国国界裁切。
-简化：Douglas–Peucker 0.018°，坐标四位小数；只用于全国显示。原始文件逐一与GitHub目录git blob SHA1核对，共23份，坐标范围及有限性通过。源文件年月与文件名逐一匹配。
-最终JSON：history-map-snapshots.json；18个年份metadata，只有600、800、1492候选含主要实体几何；其余仅metadata和错误说明。所有候选 defaultDisplay=false，默认自然地形。
-完整工作审核几何：history-map-snapshots-full-audit.json；全部原始下载 history-maps/*.geojson，只作为审计证据，不建议随站点包整体发布。
-不要把Great Khanate静默改名元、把Zhoa改名周、把700年的Sui改名唐，原始形状与年份错误不能靠改标签修正。
-建议呈现：标注“XX年主体概略参考”，淡透明填充/淡虚线边缘；绝不称精确国界或实际控制线。默认自然底图；仅相应政权适用年段且与快照相差不超过100年时可手动开启，并明确提示年份差；不插值，不当作事件当日疆域。
-自然河流、海岸和山地为现代物理参考；古今河道/湖泊/海岸迁移必须在故事证据中另行说明。
-逐年审核：
--4000 withheld world_bc4000.geojson：中国大陆文化区域覆盖很不完整，仅有台湾等少数具名图元，不能据此画新石器中国全图。
--2000 withheld world_bc2000.geojson：Xia 被当作有边界的政权多边形；夏代疆域和考古文化对应关系存在争议，不默认画夏疆域。；包含文化、语族与政权的混合分类，不是同一种政治单位。
--1000 withheld world_bc1000.geojson：原始名称 Zhoa、Sinic 含义/拼写不明确，不能直接改名成西周或商。
--400 withheld world_bc400.geojson：源数据只给 Zhou states 合并区域，不能表达齐楚燕韩赵魏秦。
--200 withheld world_bc200.geojson：西汉主体年代与区域大致相容，但 Min-Yue 等邻接范围仍需专门核实；本轮不展示边界。
-100 withheld world_100.geojson：存在 NAME="1" 无有效语义的图元，西域等地范围未完成复核。
-300 withheld world_300.geojson：原始图元出现 Han Zhao（汉赵），与300年不相容，属于明显年代错误。
-400 withheld world_400.geojson：Jin 多边形含长安点；400年长安属后秦，不能当东晋疆域。
-600 overview-candidate world_600.geojson：只展示 Sui Empire 主体的大陆尺度示意，不展示全部邻接国家。；原始 BORDERPRECISION=1；不能表达中央直接控制强度、内部制度或逐年边界变动。
-800 overview-candidate world_800.geojson：只展示 Tang Empire 主体的概略分布，核心节点抽查未发现明显年代冲突。；唐代地方军镇与中央权力关系不能用单一着色推定；不展示吐蕃、回鹘等尚未复核的图元。；源数据将海南另列；此主体图元不是完整唐朝疆域。
-900 withheld world_900.geojson：唐末藩镇的不同控制关系被概括成单一面，东北及边缘区域未充分核实，不展示。
-1000 withheld world_1000.geojson：原始数据使用 Xixia、Nan Chao；西夏1038年建国、南诏已亡，不把标签静默改为西夏前身或大理。
-1100 withheld world_1100.geojson：宋、辽核心节点位置与名称大致相容，但 Xixia 原始范围向西至约85°E，西部边界需要另行核证；不展示宋辽夏全图。
-1279 withheld world_1279.geojson：Great Khanate 把元朝、高丽等不同政治关系概括到一个区域，并另列 Tibet；不能直接当元朝直接控制线。
-1300 withheld world_1300.geojson：Great Khanate 把元朝、高丽等不同政治关系概括到一个区域，并另列 Tibet；不能直接当元朝直接控制线。
-1492 overview-candidate world_1492.geojson：只展示 Ming Empire 主体的大陆势力概略，主要大陆节点归属抽查相容。；岛屿覆盖不完整（海南南部不在主体图元），不能称完整明疆域，不能将空白解读为无统治关系。；使用作者原始边界，不静默加入朝贡、羁縻或其他控制区域。
-1650 withheld world_1650.geojson：原始图元将 Hong Kong 单列且 BORDERPRECISION=3，与清初历史语境不合。；清、南明及地方势力在1650年的具体分布需要专门核验，不展示。
-1800 withheld world_1800.geojson：Qing Empire 只有大陆与海南两个polygon，缺台湾；Hong Kong 另列。不能把它当完整清朝疆域。；源数据 BORDERPRECISION=3 不代表这张历史图已达到精确边界水平；本轮不展示。
-未选额外文件：world_bc1500（Zhoa/Sinic不明）、world_500（Jin Empire陈旧标签）、world_700（Sui Empire陈旧标签）、world_1200（Liao陈旧标签）、world_1400（Great Khanate陈旧标签而非明）。
-原作者README：https://github.com/aourednik/historical-basemaps#readme
-字段定义与局限：https://github.com/aourednik/historical-basemaps#polygons 和 #conceptual-limitations-and-disputed-territories
+政权范围参考的完整审核说明：
+请阅读 POLITY_SOURCES.md。各图以真实快照年显示，时间窗口不是边界在此期间恒定的断言。
+
+# 政权分布图：来源、审核与缺口
+
+更新：2026-10-25。当前 `polity-expansion.json` 有 **18 个实际年份断面、38 个政权主体面、110 项核心城址点检查**。另提供秦前210年、三国262年和宋金西夏1142年格局的独立史图，以及元代北大学术资料入口。**这些不是各朝代完整疆域或精确逐年控制图。**
+
+## 已采用的矢量来源
+
+André Ourednik 与贡献者，Historical Basemaps：
+
+https://github.com/aourednik/historical-basemaps/tree/da7a4b735ecef70aebdc9c73e409d8a2500d50f3
+
+固定提交：`da7a4b735ecef70aebdc9c73e409d8a2500d50f3`。许可证 GPL-3.0，应用根目录及部署目录保留完整 LICENSE。每个断面保留原文件名、对应固定版本链接、原 NAME 和全部原属性。作者将数据定位为全球或大陆尺度的历史概览，不能将原 `BORDERPRECISION=3` 当作古代疆界已精确核定。
+
+处理只包括：逐图元筛选；同一年、相同原政权名称图元合并；Douglas–Peucker 约0.018度简化；经纬度四位小数；为 D3 绘图统一环方向。没有用现代省份拼接古代国界、用城市凸包造疆域、把后朝面改名为前朝，或在两张历史图之间插值。原多边形和简化后的面仍只适合全国概览。
+
+城址点归属以相关史籍本纪、地理志等核对，来源链接列在 JSON `sources`。核心点检查只能发现部分明显错误，**不能证明该面的每一段边界均准确**。快照窗口用于挑选相近参考图，绝不表示该时间窗内边界不变。
+
+## 断面范围
+
+| 实际年份 | 保留的图元 | 必须显示的说明 |
+|---|---|---|
+| 前300 | 周列国合并区 | 不能区分七国。原秦面提前包含河套，剔除秦面。 |
+| 前100 | 西汉、匈奴 | 剔除已灭的南越和闽越；边疆与福建有原图缺绘。 |
+| 前1 | 西汉、匈奴 | 部族、属国和直接行政关系不同；剔除过早扩到平壤的高句丽。 |
+| 100 | 东汉主体 | 南匈奴等关系未完整表达，不是现代国家等价图。 |
+| 200 | 东汉名义范围 | 不是曹操、袁绍、刘表、孙氏等军阀实际控制线。 |
+| 300 | 西晋主体 | 删除304年才建国的汉赵；造成的北部缺绘不补造。 |
+| 400 | 北凉、柔然局部 | 东晋原面误含长安与成都，删除；不是全国完整图。 |
+| 500 | 北魏、高句丽 | 南方仍标晋帝国，不能改名南齐，故删除。 |
+| 600 | 隋、突厥、高句丽 | 草原附属关系、东西突厥和边地治理不是单一实控面。 |
+| 800 | 唐主体 | 南诏、吐蕃、回鹘、渤海原面有核心位置与相互关系问题，未使用。 |
+| 900 | 唐末名义范围 | 不是藩镇实际分界；不沿用到907年后。 |
+| 1000 | 北宋、辽、高丽 | 辽上京一带原图漏绘；西夏国名错年、南诏已亡，相关面删除。 |
+| 1100 | 北宋、辽、高丽、大越 | 辽上京原图漏绘；西夏向塔里木扩张、大理错称南诏，相关面删除。 |
+| 1492 | 明、朝鲜、大越 | 明的岛屿与边地治理覆盖不全；察合台面跨入漠北东北，删除。 |
+| 1715 | 清主体、朝鲜、大越 | 台湾及准噶尔青藏等关系未完整绘出；不把香港另列为当时政权。 |
+| 1783 | 清主体、朝鲜、大越 | 台湾与南疆西部有缺绘，不能当完整清疆域。 |
+| 1800 | 清主体、朝鲜、大越 | 与1783相同，岛屿和边疆覆盖不全。 |
+| 1815 | 清大陆与海南、朝鲜 | 同名清面合并；台湾与珠江口的小范围缺口仍保留说明。 |
+
+所有断面以 `notes` 显示其具体缺口；未涂色不意味着没有国家、人口或治理关系。即使某些核心城市通过检查，也不把名义政区自动视为直接驻军和实际控制。
+
+## 未采用的矢量
+
+- 前200年汉面已经包含广州，但彼时南越仍存，不能给其改标签后当秦疆域。
+- 1200年的原宋面仍包含开封、洛阳、长安，且北方原名仍是 Liao；不能将其改为南宋和金。
+- 1279/1300年的 Great Khanate 概括蒙古帝国的不同政治关系，并混入高丽；不称元朝直接控制线。
+- 1530/1600年的明面把河套和临潢等纳入，不能仅凭北京南京等核心点通过就认定全图可用。
+- 1650/1700的南明、满洲与荷属台湾等面有错年或不清晰的残留，不补造明清鼎革控制线。
+
+## 独立历史地图
+
+这类图片保持自己的图例与投影，只作图文对照，不与主地图强行配准，不提取虚构的精确国界。
+
+### 秦前210年
+
+来源：https://commons.wikimedia.org/wiki/File:Qin_empire_210_BCE.png
+
+Yeu Ninje / Itsmine，2006；Nguyen1310 于2014年更新。采用 CC BY-SA 3.0（原文件另提供 GFDL 双许可）。
+
+许可：https://creativecommons.org/licenses/by-sa/3.0/
+
+原文件已下载为 `dist/assets/reference-qin-210.png`，555×545，无内容改动。表示约前210年的秦政治控制大致范围，黄河与郡治参考谭其骧主编《中国历史地图集》。不把它作为前221年或前207年当天的精确疆域。
+
+### 三国262年
+
+来源：https://commons.wikimedia.org/wiki/File:ThreeKingdoms262.png
+
+Zhoudadudu，2023，依据《中国历史地图集》与 HydroSHEDS DEM，CC BY-SA 4.0。
+
+许可：https://creativecommons.org/licenses/by-sa/4.0/
+
+Commons 1280像素缩略版本下载为 `dist/assets/reference-three-kingdoms-262.png`。只缩小显示，没有改动内容。原图通过州、郡及郡治展示具体历史断面；不能在蜀灭亡后继续称三国同时存在。
+
+### 元代资料入口
+
+北京大学城市与环境学院地理数据平台，“元时期全图”：https://geodata.pku.edu.cn/lishidili/411.html
+
+该页未标清代表年份，JSON 中 `year=null`，仅作元代学术文献入口，不能伪称1330年图。官方页面限制复制传播，**本项目只链接，不拷贝其图片或数据**。
+
+### 宋金西夏：1142年格局的独立对照
+
+来源：https://commons.wikimedia.org/wiki/File:China_-_Southern_Song_Dynasty-en.svg
+
+原型为 Yu Ninjie / Yeu Ninje 依据《中国历史地图集》制作的1142年格局图；Mozzan、Kanguole等矢量化与翻译，采用 CC BY-SA 3.0：https://creativecommons.org/licenses/by-sa/3.0/ 。本项目下载 Commons 提供的1280像素PNG缩略图为 `dist/assets/reference-song-jin-1142.png`，没有修改图像内容。
+
+目视检查：开封在金、临安及成都在南宋、兴庆在西夏、大理在大理；图中已修正旧版把大理误称南诏的问题。此图只作绍兴和议后格局的独立对照，实际边界会因战争与议和改变，不能套用为靖康之变、开禧北伐或蒙古灭金当日控制线。不与现代地图强行配准。
+
+另核对的旧 `Map of China 1142.jpg` 和 `China vèrs 1200.png` 均仍把云南标作 Nanzhao，未采用。
+
+## 学术数据调查
+
+- Harvard CHGIS 项目说明：https://gis.harvard.edu/china-historical-gis 。官方全国覆盖主要有1820/1911以及行政时序数据，这不是现成的所有古代国家逐年边界。
+- 复旦 CHGIS 版权声明：https://yugong.fudan.edu.cn/CHGIS/bqsm.htm 。页面限制电子数据再发布，未确认其他版本有明确可再分发许可前，不把第三方转传的 CHGIS GeoJSON 放入公开网站。
+- Hartwell 官方方法说明：https://chgis.fas.harvard.edu/data/hartwell/ 。以现代县级单元的 co-location 近似唐宋元明行政面，不能当作古代精确国界。未将它当作解决秦、三国或元边界缺口的无条件替代品。
+
+## 仍待补充
+
+秦统一后的配准矢量、三国各国和南朝、五代十国、南宋金西夏、元代各类控制关系仍没有完整合格矢量。本版明确这些空缺，并以独立史图/学术入口辅助阅读，不靠改名和不可靠几何堆数量。

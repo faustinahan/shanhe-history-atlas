@@ -7,7 +7,7 @@
 - Vercel 项目：shanhe-history-atlas
 - 项目设置：https://vercel.com/tinanait/shanhe-history-atlas
 - 首次部署：2026-10-23，生产状态 READY
-- 发布目录：dist/；验证命令：node scripts/validate-history.cjs
+- 发布目录：dist/；汇编与验证命令：node scripts/build-site.cjs
 
 ## DNSPod
 
@@ -22,7 +22,7 @@ Vercel 已连接 faustinahan/shanhe-history-atlas。GitHub 官方 Vercel 应用�
 手动发布命令：
 
 ```sh
-node scripts/validate-history.cjs
+node scripts/build-site.cjs
 vercel link --yes --project shanhe-history-atlas --scope tinanait
 vercel deploy --prod --yes --scope tinanait
 ```
